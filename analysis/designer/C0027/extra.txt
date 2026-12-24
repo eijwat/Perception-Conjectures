@@ -1,0 +1,20 @@
+mixed reliability 120 (0.5, 0.1) {'sd': 0.092, 'coverage': 0.948, 'adopt': 0.985, 'reject': 0.0, 'point_over_threshold': 0.995}
+mixed reliability 120 (0.35, 0.1) {'sd': 0.091, 'coverage': 0.953, 'adopt': 0.772, 'reject': 0.003, 'point_over_threshold': 0.87}
+mixed reliability 120 (0.1, 0.1) {'sd': 0.084, 'coverage': 0.958, 'adopt': 0.013, 'reject': 0.43, 'point_over_threshold': 0.025}
+mixed reliability 200 (0.5, 0.1) {'sd': 0.073, 'coverage': 0.94, 'adopt': 1.0, 'reject': 0.0, 'point_over_threshold': 1.0}
+mixed reliability 200 (0.35, 0.1) {'sd': 0.073, 'coverage': 0.925, 'adopt': 0.907, 'reject': 0.0, 'point_over_threshold': 0.915}
+mixed reliability 200 (0.1, 0.1) {'sd': 0.067, 'coverage': 0.95, 'adopt': 0.02, 'reject': 0.6, 'point_over_threshold': 0.02}
+mixed reliability 300 (0.5, 0.1) {'sd': 0.058, 'coverage': 0.95, 'adopt': 1.0, 'reject': 0.0, 'point_over_threshold': 1.0}
+mixed reliability 300 (0.35, 0.1) {'sd': 0.059, 'coverage': 0.948, 'adopt': 0.968, 'reject': 0.0, 'point_over_threshold': 0.968}
+mixed reliability 300 (0.1, 0.1) {'sd': 0.055, 'coverage': 0.96, 'adopt': 0.005, 'reject': 0.755, 'point_over_threshold': 0.005}
+n 120 rel (0.35, 0.5) SD of r(10 ms) 0.104 SD of r(500 ms) 0.068
+n 120 rel (0.5, 0.6) SD of r(10 ms) 0.079 SD of r(500 ms) 0.061
+n 120 rel (0.65, 0.75) SD of r(10 ms) 0.062 SD of r(500 ms) 0.049
+n 200 rel (0.35, 0.5) SD of r(10 ms) 0.075 SD of r(500 ms) 0.054
+n 200 rel (0.5, 0.6) SD of r(10 ms) 0.056 SD of r(500 ms) 0.045
+n 200 rel (0.65, 0.75) SD of r(10 ms) 0.044 SD of r(500 ms) 0.041
+covariate reliability 0.5 spurious residual correlation 0.33
+covariate reliability 0.7 spurious residual correlation 0.23
+covariate reliability 0.8 spurious residual correlation 0.17
+covariate reliability 0.9 spurious residual correlation 0.09
+covariate reliability 0.95 spurious residual correlation 0.05

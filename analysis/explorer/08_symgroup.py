@@ -5,7 +5,7 @@ from common import *
 f2=importlib.import_module('02_features'); from scipy import ndimage as nd
 from skimage.feature import match_template
 X,S,m=f2.X,f2.S,f2.m
-T,Wn=64,144
+T,Wn=int(os.environ.get('SG_T',64)),int(os.environ.get('SG_W',144)) # 頑健性の確認で変える
 yy,xx=np.mgrid[:Wn,:Wn]-(Wn-1)/2
 def one(L,rng,nt=8):
     H,W=L.shape; Q=nd.gaussian_filter(L,1)-nd.gaussian_filter(L,24); gx,gy=f2.gr(L,1.0)
@@ -14,7 +14,7 @@ def one(L,rng,nt=8):
     c=[c[k] for k in rng.permutation(len(c))]; out=[]
     for y,x in c:
         if len(out)>=nt: break
-        a,b=gx[y-32:y+32,x-32:x+32],gy[y-32:y+32,x-32:x+32]; e=(a*a+b*b).mean()
+        a,b=gx[y-T//2:y+T//2,x-T//2:x+T//2],gy[y-T//2:y+T//2,x-T//2:x+T//2]; e=(a*a+b*b).mean()
         if e<.3: continue
         A,B=(a*a-b*b).mean(),2*(a*b).mean(); th=.5*np.arctan2(B,A); cs,sn=np.cos(th),np.sin(th)
         w=nd.map_coordinates(Q,[y+xx*sn+yy*cs,x+xx*cs-yy*sn],order=1,mode='reflect').astype(np.float32); o0=(Wn-T)//2; p=w[o0:o0+T,o0:o0+T]
@@ -38,4 +38,4 @@ if __name__=='__main__':
     import sys; os.nice(10); from multiprocessing import Pool
     sh,ns=int(sys.argv[1]),int(sys.argv[2])
     with Pool(int(sys.argv[3]) if len(sys.argv)>3 else 4) as P: R=P.map(job,[k for k in range(sh,len(m),ns) if m.grp[k]!='trick' and m.frames[k]<=1],chunksize=20)
-    pd.DataFrame(R).to_csv(OUT+f'symg_{sh:02d}.csv',index=False); print(sh,len(R))
+    pd.DataFrame(R).to_csv(OUT+('symg' if T==64 else f'symT{T}')+f'_{sh:02d}.csv',index=False); print(sh,len(R))

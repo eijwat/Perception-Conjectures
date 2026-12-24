@@ -29,3 +29,18 @@ R=pd.DataFrame(R); R.round(3).to_csv(HERE+'symmetry_by_family.csv',index=False)
 print(R[['fam','n_all','n','pages','nK0']+C].round(2).to_string())
 for c in C[:4]+['反転あり']:
     print(c); print(' '.join(f"{a}={b:.2f}[{l:.2f},{h:.2f}] h{x:.2f}/{y:.2f} K0/1 {u:.2f}/{v:.2f};" for a,b,l,h,x,y,u,v in R.sort_values(c,ascending=False)[['fam',c,c+'_lo',c+'_hi',c+'_h0',c+'_h1',c+'_K0',c+'_K1']].head(9).values))
+# ---- しきい値を使わない版: 同じ絵の中での差(絵の複雑さが打ち消される)。Ip>=.6
+d['DT']=d.Rp-d[['P1p','P2p']].max(axis=1)   # +: 鏡に写すと合わないが180度回転では合う(傾きの擬スカラー)
+d['DM']=d.P2p-d[['P1p','Rp']].max(axis=1)   # +: 主軸の向きだけが破れる(運動の極性ベクトル)
+d['DL']=d[['P1p','P2p','Rp']].max(axis=1)-d[['Im','P1m','P2m','Rm']].max(axis=1)  # +: 明暗反転だけが破れる(スカラー)
+S=[]
+for s in ['not']+fam:
+    x0=d[(d.grp=='not')] if s=='not' else d[(d.grp=='illusion')&(d.fam==s)]
+    for K in(-1,0,1):
+        x=x0[(x0.Ip>=.6)&((x0.K==K)|(K<0))]
+        if len(x)<15 or x.page.nunique()<8: continue
+        r=dict(fam=s,K={-1:'all',0:'nonK',1:'K'}[K],n=len(x),pages=x.page.nunique())
+        for c in('DT','DM','DL','inv'): v=ci(x,c); r[c]=round(v[0],3); r[c+'_ci']=f'[{v[1]:+.3f},{v[2]:+.3f}]'; r[c+'_h']='/'.join(f'{x[x.half==h][c].mean():+.2f}' for h in(0,1))
+        S.append(r)
+S=pd.DataFrame(S); S.to_csv(HERE+'symmetry_contrasts.csv',index=False)
+for c in('DT','DM','DL','inv'): print('\n==',c); print(S[S.K=='all'].sort_values(c,ascending=False)[['fam','n','pages',c,c+'_ci',c+'_h']].to_string(index=False)); print('  K / nonK:', '; '.join(f"{f} {a:+.2f}/{b:+.2f}" for f,a,b in S.pivot(index='fam',columns='K',values=c)[['K','nonK']].dropna().itertuples()))
