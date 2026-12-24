@@ -3,6 +3,7 @@ import json, glob, os, collections
 L=lambda p: json.load(open(p)) if os.path.exists(p) else None
 D=L('conjectures/decisions.json')
 TIER={'A':'A(このプロジェクトの解析が支持)','B':'B(既存の実験結果の組み合わせから導かれる)','C':'C(理論からの推測。直接の証拠はまだない)'}
+H={'status_ja':'状態','stimulus_ja':'刺激','why_motion_ja':'なぜ運動か','conditions':'条件','selection_ja':'図の選び方','procedure_ja':'手順','fixation_ja':'固視','instruction_ja':'教示','measure_ja':'測るもの','analysis_ja':'解析','pilot_ja':'予備実験','predicted_result_ja':'予想どおりなら','rival_result_ja':'対立する理論が正しければ','rejection_ja':'判定','n_and_power_ja':'人数と検出力(模擬計算)','biggest_threat_ja':'一番の弱点','controls_ja':'統制','limitations_ja':'設計の限界','references':'文献','display_ja':'画面'}
 def val(v):
     if isinstance(v,list): return '\n'.join('- '+val(x) for x in v)
     if isinstance(v,dict): return ' / '.join(f'{k}: {val(x)}' for k,x in v.items())
@@ -20,7 +21,7 @@ def page(a):
     o+=['','## 審査',f"重要度 {r['importance']}/5。{r['novelty_ja']}",'','**最も近い先行研究**']
     o+=[f"- [{p['citation']}]({p['url']}) — {p['difference_ja']}" for p in r['nearest_prior']]
     o+=['','**不利な点**: '+r['counterexamples_ja'],'','**メインの判断**: '+a['note_ja'],'','**検索した言葉**(見つからなかったことは、存在しない証明ではない)']+[f'- `{q}`' for q in r['search_queries']]
-    o+=['','## 実験の設計']+([f'### {k}\n{val(v)}' for k,v in d.items() if k!='id'] if d else ['まだ作っていない。'])
+    o+=['','## 実験の設計']+([f'### {H.get(k,k)}\n{val(v)}' for k,v in d.items() if k!='id'] if d else ['まだ作っていない。'])
     open(f"conjectures/{a['pc']}.md",'w').write('\n'.join(o)+'\n'); return c,r,d
 rows=[]
 for a in D['accepted']:
