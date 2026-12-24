@@ -1,0 +1,47 @@
+One deciding contrast, margin 0.032: % 'positive' at true effect 0.032 / 0.05 / 0.07, and % 'zero' at 0
+  SD 0.030  n 120    97   100   100   100
+  SD 0.030  n 160    98   100   100   100
+  SD 0.030  n 240    98   100   100   100
+  SD 0.030  n 320    98   100   100   100
+  SD 0.089  n 120    96   100   100    95
+  SD 0.089  n 160    98   100   100    99
+  SD 0.089  n 240    98   100   100   100
+  SD 0.089  n 320    98   100   100   100
+  SD 0.125  n 120    72    98   100    60
+  SD 0.125  n 160    84   100   100    79
+  SD 0.125  n 240    95   100   100    95
+  SD 0.125  n 320    97   100   100    99
+  SD 0.175  n 120    40    80    99     6
+  SD 0.175  n 160    52    92   100    26
+  SD 0.175  n 240    72    98   100    60
+  SD 0.175  n 320    84   100   100    80
+  SD 0.250  n 120    19    49    82     0
+  SD 0.250  n 160    27    61    89     0
+  SD 0.250  n 240    40    81    99     3
+  SD 0.250  n 320    51    91    99    26
+
+Whole plan, n = 240: % of each verdict (100 simulated experiments per line)
+ SD 0.089
+  nothing moves                                                 replicated 0  architecture-dependent 100  undecided 0
+  both effects 0.05                                             replicated 100  architecture-dependent 0  undecided 0
+  both effects 0.07 (same share of contrast as experiment 1)    replicated 100  architecture-dependent 0  undecided 0
+  only with a surface, 0.07                                     replicated 0  architecture-dependent 100  undecided 0
+  only without a surface, 0.07                                  replicated 0  architecture-dependent 100  undecided 0
+  pure shrinkage by 40 %, White -0.12                           replicated 0  architecture-dependent 0  undecided 100
+  opposite direction, -0.07                                     replicated 0  architecture-dependent 100  undecided 0
+ SD 0.125
+  nothing moves                                                 replicated 0  architecture-dependent 99  undecided 1
+  both effects 0.05                                             replicated 100  architecture-dependent 0  undecided 0
+  both effects 0.07 (same share of contrast as experiment 1)    replicated 100  architecture-dependent 0  undecided 0
+  only with a surface, 0.07                                     replicated 2  architecture-dependent 93  undecided 5
+  only without a surface, 0.07                                  replicated 1  architecture-dependent 98  undecided 1
+  pure shrinkage by 40 %, White -0.12                           replicated 0  architecture-dependent 0  undecided 100
+  opposite direction, -0.07                                     replicated 0  architecture-dependent 100  undecided 0
+ SD 0.175
+  nothing moves                                                 replicated 0  architecture-dependent 57  undecided 43
+  both effects 0.05                                             replicated 96  architecture-dependent 0  undecided 4
+  both effects 0.07 (same share of contrast as experiment 1)    replicated 100  architecture-dependent 0  undecided 0
+  only with a surface, 0.07                                     replicated 1  architecture-dependent 57  undecided 42
+  only without a surface, 0.07                                  replicated 3  architecture-dependent 64  undecided 33
+  pure shrinkage by 40 %, White -0.12                           replicated 0  architecture-dependent 0  undecided 100
+  opposite direction, -0.07                                     replicated 0  architecture-dependent 100  undecided 0
