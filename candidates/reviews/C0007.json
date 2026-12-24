@@ -1,0 +1,35 @@
+{
+ "id": "C0007",
+ "verdict": "reject",
+ "novelty_ja": "多義図形の履歴効果は既知。錯視を履歴の有無で二つの山に分ける主張は見つからないが、分類の基準(解釈を選ぶ/量をずらす)が、答えをほぼ含んでいる。",
+ "nearest_prior": [
+  {
+   "citation": "Redepenning T, Porta-García MÁ, Schütz C (2026). Hysteresis effects in visual and auditory perception and the comparison of underlying neural mechanisms - an EEG study. NeuroImage.",
+   "url": "https://doi.org/10.1016/j.neuroimage.2026.122086",
+   "difference_ja": "ネッカーの立方体と無限音階で、順に変えると履歴効果が出ることを、視覚と聴覚で並べて示した。文脈の錯視は含まない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Schwiedrzik CM, Ruff CC, Lazar A, Leitner FC, Singer W, Melloni L (2014). Untangling perceptual memory: hysteresis and adaptation map into separate cortical networks. Cerebral cortex (New York, N.Y. : 1991).",
+   "url": "https://doi.org/10.1093/cercor/bhs396",
+   "difference_ja": "履歴を保つ効果と順応による反対向きの効果が、同時に別々の脳領域で働くことを示した。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Cicchini GM, Benedetto A, Burr DC (2021). Perceptual history propagates down to early levels of sensory analysis. Current biology : CB.",
+   "url": "https://doi.org/10.1016/j.cub.2020.12.004",
+   "difference_ja": "傾き錯視の刺激でも、直前の見えに引き寄せられる系列依存が働く。「量の錯視には履歴が残らない」に不利。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(hysteresis AND (illusion OR bistable OR \"perceptual organization\" OR \"hollow\"))",
+  "Europe PMC: TITLE_ABS:(hysteresis AND adaptation AND perceptual AND (attractive OR contrastive OR priming)) AND TITLE_ABS:(visual)",
+  "Europe PMC: TITLE_ABS:(hysteresis AND (\"figure-ground\" OR \"Necker\" OR \"hollow\" OR \"ambiguous figure\" OR \"ambiguous figures\" OR multistable))",
+  "Europe PMC: TITLE_ABS:(\"serial dependence\" AND illusion)",
+  "Web: hysteresis geometric illusions Ebbinghaus Müller-Lyer increasing decreasing sequence compared with ambiguous figures"
+ ],
+ "counterexamples_ja": "(1) 量をずらす判断でも、直前の刺激に引き寄せられる系列依存が広く報告されている。傾き錯視の図を使った実験もある(Cicchini ら 2021)。(2) 引き寄せと順応が同時に働くなら、差し引きがゼロでも「履歴がない」とは言えず、二つの山は操作の速さ次第で作れる。(3) 二つの見えの間を跳ぶ図形で行きと帰りがずれるのは、二つの安定点をもつことの言い換え。",
+ "importance": 2,
+ "required_changes_ja": "採用しない。"
+}

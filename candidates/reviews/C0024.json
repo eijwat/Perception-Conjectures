@@ -1,0 +1,41 @@
+{
+ "id": "C0024",
+ "verdict": "reject",
+ "novelty_ja": "「短い光の変化が、多義図形の交替と消失の両方を引き起こし、性質が似ている」ことは、2005年に既に論じられている。",
+ "nearest_prior": [
+  {
+   "citation": "Kanai R, Moradi F, Shimojo S, Verstraten FA (2005). Perceptual alternation induced by visual transients. Perception.",
+   "url": "https://doi.org/10.1068/p5245",
+   "difference_ja": "4種の多義図形で、近くの短い光が時刻のそろった交替を起こすことを示し、同じ光による消失との類似と、共通の仕組みを論じた。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kanai R, Kamitani Y (2003). Time-locked perceptual fading induced by visual transients. Journal of cognitive neuroscience.",
+   "url": "https://doi.org/10.1162/089892903322307384",
+   "difference_ja": "短い光が、固視している物を消すことを示した。本案の「消えた物が再び現れる」とは逆の向き。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kanai R, Verstraten FA (2006). Visual transients reveal the veridical position of a moving object. Perception.",
+   "url": "https://doi.org/10.1068/p5443",
+   "difference_ja": "光の変化が、動く物の本当の位置を見せる。位置のずれの「初期化」に近い。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "'t Hart BM, Henriques DYP, Cavanagh P (2022). Measuring the double-drift illusion and its resets with hand trajectories. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.22.2.16",
+   "difference_ja": "二重ドリフトの戻りは、決まった時間や距離ではなく、平均約1.3秒に1回の偶然の時刻に起きる。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((transient OR transients OR flash OR blink*) AND (\"bistable\" OR ambiguous OR rivalry) AND (switch* OR reversal* OR alternation*) AND (trigger* OR induce*))",
+  "Europe PMC: TITLE_ABS:((transient* OR blink* OR microsaccade*) AND (fading OR Troxler OR \"motion-induced blindness\") AND (rivalry OR bistable))",
+  "Europe PMC: TITLE_ABS:((reset OR resets) AND (illusory OR illusion) AND (position OR percept) AND (visual))",
+  "Europe PMC: TITLE_ABS:((\"motion-induced blindness\" OR \"perceptual fading\" OR Troxler) AND (transient* OR cue OR flash) AND (reappear* OR return))",
+  "Europe PMC: AUTH:\"Kanai R\" AND TITLE:(transient* OR fading OR reversal*)"
+ ],
+ "counterexamples_ja": "同じ光の変化が、物を消すことも(Kanai & Kamitani 2003)、現れさせることもある。「たまった見えを初期化する」の一語では、消す向きを説明できない。棄却条件の「150ミリ秒以上違えば」も、予想の±50ミリ秒に比べて甘い。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。C0015 とは別の話なので、重なりを理由にした不採用ではない。残すなら「同じ光が、ある条件では消し、別の条件では戻す。その分かれ目は何か」を問うほうが新しい。"
+}

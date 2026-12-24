@@ -1,0 +1,23 @@
+{
+ "id": "C0005",
+ "verdict": "reject",
+ "novelty_ja": "記憶の反復再生で終点に集まることは既知。「見ながら写す」版は見つからないが、主張は、写像を繰り返せば不動点に集まるという数学そのものに近い。",
+ "nearest_prior": [
+  {
+   "citation": "Langlois TA, Jacoby N, Suchow JW, Griffiths TL (2021). Serial reproduction reveals the geometry of visuospatial representations. Proceedings of the National Academy of Sciences of the United States of America.",
+   "url": "https://doi.org/10.1073/pnas.2012938118",
+   "difference_ja": "位置の記憶を人から人へ写し、終点の地図を得た。本案は記憶なしの同時比較に置き換えたもの。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"serial reproduction\" OR \"iterated learning\" OR \"transmission chain\") AND TITLE_ABS:(visual OR perception OR illusion)",
+  "Europe PMC: TITLE_ABS:(illusion AND iterat* AND (adjustment OR reproduction OR copying)) AND TITLE_ABS:(angle OR orientation OR drawing)",
+  "Europe PMC: TITLE_ABS:(illusion AND iterat* AND (adjustment OR reproduction OR copying))",
+  "Europe PMC: TITLE_ABS:(\"serial reproduction\" AND (spatial OR orientation OR prior*))",
+  "Web: serial reproduction iterated perceptual illusion convergence fixed points simultaneous stimulus visible"
+ ],
+ "counterexamples_ja": "終点が「一回だけの錯視量がゼロになる点(傾きが安定な側)」に一致するのは、同じ条件で繰り返すかぎり定義からほぼ必然で、当たっても錯視について何もわからない。外れるのは、一回の測定が繰り返しに一般化しないときだけ。",
+ "importance": 2,
+ "required_changes_ja": "採用しない。残せるとすれば「同化が起きる図で、縮み方が一回の測定から外れる」など、不動点の数学では出ない予測を立て直した場合だけ。"
+}

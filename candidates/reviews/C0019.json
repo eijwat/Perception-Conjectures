@@ -1,0 +1,37 @@
+{
+ "id": "C0019",
+ "verdict": "revise",
+ "novelty_ja": "錯視どうしの弱い相関を「視野の場所ごとの差」で説明し、分散の内訳で試すという主張は見つからなかった。場所ごとに安定した個人の偏りがあることは既知。",
+ "nearest_prior": [
+  {
+   "citation": "Finlayson NJ, Papageorgiou A, Schwarzkopf DS (2017). A new method for mapping perceptual biases across visual space. Journal of vision.",
+   "url": "https://doi.org/10.1167/17.9.5",
+   "difference_ja": "5人で、エビングハウス錯視の強さを4か所で測った。2つの測り方の間で、同じ人の中の場所のパターンは一致したが(r=0.56)、人どうしの平均は一致しなかった(r=0.10)。本案を支持する小さな先例で、著者は挙げていない。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Wang Z, Murai Y, Whitney D (2020). Idiosyncratic perception: a link between acuity, perceived position and apparent size. Proceedings. Biological sciences.",
+   "url": "https://doi.org/10.1098/rspb.2020.0825",
+   "difference_ja": "位置の感じ方のゆがみが、場所ごとに人に固有で、視力や見かけの大きさと結びつくことを示した。錯視は測っていない。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Moutsiana C, de Haas B, Papageorgiou A, van Dijk JA, Balraj A, Greenwood JA et al (2015). Cortical idiosyncrasies predict the perception of object size. bioRxiv.",
+   "url": "https://doi.org/10.1101/026989",
+   "difference_ja": "大きさ判断の偏りが、同じ偏心度の中でも場所ごとに安定して違うことを示した(13人)。錯視どうしの同じ場所での相関は、要旨と検索結果の範囲では報告がない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(illusion AND (\"visual field\" OR location OR locations) AND (\"individual differences\" OR idiosyncratic OR within-observer))",
+  "Europe PMC: TITLE_ABS:(idiosyncratic AND bias* AND (\"visual field\" OR location*) AND (perceived OR perception)) ",
+  "Europe PMC: TITLE_ABS:((\"tilt illusion\" OR \"Ebbinghaus\" OR \"size illusion\" OR \"simultaneous contrast\") AND (\"visual field\" OR \"polar angle\" OR meridian OR asymmetr*))",
+  "Europe PMC: TITLE:(\"mapping perceptual biases\" OR \"perceptual biases across visual space\")",
+  "Web: individual differences visual illusions vary with visual field location within observer variance Ebbinghaus tilt illusion",
+  "Web: tilt illusion or size illusion individual differences across visual field quadrants same location correlation",
+  "Web: Balraj Greenwood Schwarzkopf heterogeneity size judgments across visual field perceptual fingerprint isoeccentric"
+ ],
+ "counterexamples_ja": "(1) 錯視どうしの相関が弱いという結果の多くは、眼を自由に動かして中心近くで見た課題から来ている。周辺8か所のばらつきでは、それを直接説明できない。(2) 予想3は、偏心度4°の8か所平均と、中心視の1か所とを比べており、同じ物差しではない。(3) 場所の差の一部は、全員に共通の偏り(上下・左右の違い)で、個人差ではない。",
+ "importance": 4,
+ "required_changes_ja": "(a) 主張の範囲を「固視して周辺で測った錯視」に限るか、自由視の弱い相関にどうつながるかを1文で書く。(b) 全員に共通する場所の効果を先に取り除く。(c) 予想3を「1か所だけで測ったときの人の分散と、8か所平均の人の分散」に直す。(d) 棄却条件の1/3には理由がない。主張が「同じかそれ以上」なら、「信頼区間の上限が1倍を下回れば捨てる」が素直。Finlayson ら(2017)を最も近い先行研究に加える。"
+}

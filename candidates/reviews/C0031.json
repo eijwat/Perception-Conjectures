@@ -1,0 +1,31 @@
+{
+ "id": "C0031",
+ "verdict": "reject",
+ "novelty_ja": "二つの錯視を打ち消し合わせ、残ったばらつきを測る主張は見つからなかった。しかし、その前提は1990年に調べられ、否定的な結果が出ている。",
+ "nearest_prior": [
+  {
+   "citation": "Morgan M, Hole G, Glennerster A (1990). Biases and sensitivities in geometrical illusions. Vision Research.",
+   "url": "https://doi.org/10.1016/0042-6989(90)90160-m",
+   "difference_ja": "ミュラー・リヤーなどで、錯視の偏りを加えても、弁別閾はおおむね変わらなかった。「錯視を加えるとばらつきが増える」という予想1の前提に反する。著者は挙げていない(計画の文献表には第1ラウンドから載っている)。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Cretenoud AF, Francis G, Herzog MH (2020). When illusions merge. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.20.8.12",
+   "difference_ja": "重ねた錯視の強さは、それぞれの強さの足し算で予測できる。平均の話で、ばらつきは扱わない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((illusion OR illusions) AND (Müller-Lyer OR Ponzo OR Ebbinghaus) AND (\"discrimination threshold\" OR \"just noticeable difference\" OR precision OR JND))",
+  "Europe PMC: TITLE_ABS:((nulling OR cancel* OR \"null\") AND illusion AND (residual OR aftereffect) AND visual AND (motion OR length OR size))",
+  "Europe PMC: AUTH:\"Morgan MJ\" AND TITLE:(illusions AND (biases OR sensitivities))",
+  "Europe PMC: TITLE_ABS:(illusion AND (Weber OR JND OR \"just noticeable\") AND (Ponzo OR \"Müller-Lyer\") AND (Ganel OR grasping OR perception) AND variab*)",
+  "Europe PMC: TITLE_ABS:(illusion AND (precision OR sensitivity OR \"discrimination thresholds\") AND (tilt OR size OR Ebbinghaus) AND (unaffected OR \"not affected\" OR increase*) AND psychometric)",
+  "Europe PMC: TITLE_ABS:((illusion OR illusions) AND (superposition OR additive OR combined OR merged) AND (variability OR variance OR noise) AND (length OR size OR orientation) AND visual)",
+  "Web: two opposing illusions cancel each other veridical percept increased variability discrimination threshold noise combined Müller-Lyer"
+ ],
+ "counterexamples_ja": "(1) Morgan ら(1990)により、錯視1つでもばらつきはほとんど増えない。二つを足しても増えないのが順当な予想で、中心の主張「ばらつきは二つの錯視の分だけ増える」は成り立ちにくい。(2) 片方を順応で弱めれば、もう片方が現れるのは、足し算が既知である以上、ほぼ当たり前。(3) 棄却条件が「ばらつきが同じ、かつ、反応時間の差もない」の二重条件なので、主張の中心が外れても捨てられない。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。残る見込みがあるのは予想3(速い反応と遅い反応で、偏りが逆の向きになる)だけ。二つの錯視のでき上がる速さが違うことを先に示せるなら、「打ち消しは時間の中で起きる」という別の仮説として出し直せる。"
+}

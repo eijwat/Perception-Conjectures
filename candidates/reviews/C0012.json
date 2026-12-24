@@ -1,0 +1,33 @@
+{
+ "id": "C0012",
+ "verdict": "revise",
+ "novelty_ja": "誘導線の種類を変えて一つずつ調べた研究は古くからあるが、「錯視が決まった順で脱落する1本のはしご」という主張は見つからなかった。",
+ "nearest_prior": [
+  {
+   "citation": "Papathomas TV, Feher A, Julesz B, Zeevi Y (1996). Interactions of monocular and cyclopean components and the role of depth in the Ebbinghaus illusion. Perception.",
+   "url": "https://doi.org/10.1068/p250783",
+   "difference_ja": "視差だけで見える円と普通の円を組み合わせ、エビングハウス錯視を測った。視差だけの誘導円でも効くが、相手によって強さが違う。1錯視だけ。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Li CY, Guo K (1995). Measurements of geometric illusions, illusory contours and stereo-depth at luminance and colour contrast. Vision research.",
+   "url": "https://doi.org/10.1016/0042-6989(94)00212-5",
+   "difference_ja": "4つの幾何学錯視は等輝度でも同じ強さで、主観的輪郭は消える。はしごの一部の段に当たる。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Greene E, Gentner S (2001). Further consideration of size illusions in random dot stereograms. Perceptual and motor skills.",
+   "url": "https://doi.org/10.2466/pms.2001.93.1.205",
+   "difference_ja": "ランダムドットの視差だけで作ったポンゾと廊下でも、大きさの錯視が出る。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"geometrical illusions\" OR \"geometric illusions\" OR \"visual illusions\") AND TITLE_ABS:(\"illusory contours\" OR \"subjective contours\" OR \"random-dot\" OR cyclopean OR imagined OR imagery)",
+  "Europe PMC: TITLE_ABS:((Ponzo OR \"Müller-Lyer\" OR Ebbinghaus OR \"Mueller-Lyer\") AND (imagery OR imagined OR amodal OR cyclopean OR dichoptic))",
+  "Europe PMC: TITLE_ABS:((cyclopean OR \"random-dot stereogram\" OR \"random-dot stereograms\") AND (illusions OR illusion) AND (geometric* OR Müller-Lyer OR Ebbinghaus))"
+ ],
+ "counterexamples_ja": "(1) Li & Guo(1995)では、主観的輪郭そのものが等輝度で消えるのに、幾何学錯視は残る。段の順番が「処理の深さ」ではなく「線の信号の強さ」で決まる可能性が高い。(2) 再現性係数は、全部残る錯視や全部消える錯視が多いと、でたらめでも0.9近くになる。(3) Papathomas ら(1996)では、対象が視差図形かどうかで誘導の効きが変わり、誘導線だけの順番では書けない。",
+ "importance": 3,
+ "required_changes_ja": "(a) 再現性係数を、残る割合をそろえた偶然の値と比べる指標(尺度化可能性係数、並べ替え検定)に変える。0.90と0.80は慣習の値なので、そのままでは根拠が弱い。(b) 主観的輪郭と視差の線は、検出率だけでなく位置の精度もそろえる。(c) 「想像の線」は判断の偏りと分けにくいので、主張の外に出す。(d) 正しければ何の理論が変わるのかを1文で書く(今は分類にとどまる)。"
+}

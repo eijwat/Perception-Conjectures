@@ -1,0 +1,37 @@
+{
+ "id": "C0008",
+ "verdict": "revise",
+ "novelty_ja": "「残効は反証の刺激で消え、暗闇では保存される」こと自体は、運動残効と視聴覚の同時性で既に主張されている。残るのは「5種の残効が、反証の回数という1つの軸に重なる」という量の法則だけ。",
+ "nearest_prior": [
+  {
+   "citation": "Machulla TK, Di Luca M, Froehlich E, Ernst MO (2012). Multisensory simultaneity recalibration: storage of the aftereffect in the absence of counterevidence. Experimental brain research.",
+   "url": "https://doi.org/10.1007/s00221-011-2976-5",
+   "difference_ja": "視聴覚の同時性の残効は、時間では消えず、反証になる刺激が来るまで保存されると結論した。主張の中心とほぼ同じで、対象が違う。著者は挙げていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "van de Grind WA, van der Smagt MJ, Verstraten FA (2004). Storage for free: a surprising property of a simple gain-control model of motion aftereffects. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2004.04.012",
+   "difference_ja": "有効な検査刺激が、暗闇より回復を速めるという運動残効のモデル。回数ではなく時定数で書かれている。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Thompson P, Wright J (1994). The role of intervening patterns in the storage of the movement aftereffect. Perception.",
+   "url": "https://doi.org/10.1068/p231233",
+   "difference_ja": "保存は、間に見せる模様がほぼ何でも起き、検査と同じ模様のときだけ起きない。本案の予想1とほぼ同じ結果が、運動では既にある。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(aftereffect AND storage AND (dark OR darkness OR \"decay\")) AND TITLE_ABS:(motion OR tilt OR McCollough OR contingent)",
+  "Europe PMC: TITLE_ABS:(aftereffect AND decay AND (deadaptation OR \"de-adaptation\" OR \"readaptation\" OR \"exposure to\")) AND TITLE_ABS:(visual)",
+  "Europe PMC: TITLE_ABS:(\"McCollough effect\" AND (decay OR extinction OR testing))",
+  "Europe PMC: TITLE_ABS:(aftereffect AND (\"intervening\" OR \"interval\") AND (storage OR persist*) AND (motion OR tilt OR face))",
+  "Europe PMC: AUTH:\"Magnussen S\" AND TITLE:(aftereffect OR adaptation)",
+  "Europe PMC: TITLE:(\"recovery\" OR \"decay\" OR \"storage\") AND TITLE:(\"tilt aftereffect\" OR \"aftereffect\" OR \"after-effect\") AND TITLE_ABS:(visual)",
+  "Web: aftereffect decay depends on exposure to test stimuli not time tilt face darkness storage counterevidence"
+ ],
+ "counterexamples_ja": "(1) 運動残効の保存の割合は最大でも約0.7〜0.8で(van de Grind ら 2004)、「暗闇で80%以上残る」はその上限を超える。(2) マッカロー効果には、約30秒の時定数で消える成分と、ほとんど消えない成分がある(Vul ら 2008)。(3) コントラスト順応の減り方は、時間のべき関数でよく書ける(Greenlee ら 1991)。(4) 視聴覚の位置の残効では、時間とともに消えるという報告もある(Bosen ら 2017)。",
+ "importance": 4,
+ "required_changes_ja": "(a) 新しさを「1本に重なる量の法則」に絞り、暗闇での保存は既知と書く。(b) 時間で消える速い成分を先に式に入れ、「その成分を除いた残りが回数で決まる」とする。(c) 80%を、既存値に合わせて「同じ時間、検査刺激を見続けた条件の2倍以上残る」などの比較に変える。(d) 決め手は予想2(同じ回数を1分と1時間)なので、これを棄却条件にする。今の棄却条件は既存の結果で既に通ることがわかっており、危険がない。"
+}

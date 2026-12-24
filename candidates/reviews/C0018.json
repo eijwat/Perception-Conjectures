@@ -1,0 +1,30 @@
+{
+ "id": "C0018",
+ "verdict": "reject",
+ "novelty_ja": "課題の種類で錯視の組が分かれるという二重乖離の主張は見つからなかったが、両側とも既存の結果に反している。",
+ "nearest_prior": [
+  {
+   "citation": "Patel J, Flachot A, Vazquez-Corral J et al (2025). A deep convolutional neural network trained for lightness constancy is susceptible to lightness illusions. bioRxiv.",
+   "url": "https://doi.org/10.1101/2025.11.10.687742",
+   "difference_ja": "反射率を学習した網で、ホワイト錯視は学習のたびに大きくばらつくが、平均では人と同じ向きで、ゼロより有意に大きかった。同じ構造でノイズ除去を学習させると、錯視は全体に弱かった。課題を入れ替える実験は既に一部行われている。査読前の版の本文を、取得ツールの抜粋で確認。",
+   "verified": true
+  },
+  {
+   "citation": "Alexander Gomez-Villa, Adrián Martín, Javier Vazquez-Corral, Marcelo Bertalmío (2018). Convolutional Neural Networks Deceived by Visual Illusions. arXiv.",
+   "url": "https://arxiv.org/abs/1811.10565",
+   "difference_ja": "ノイズやぼけを取る網が、同化型(ダンジョン・ホワイト)だけでなく対比型の錯視も示した。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(network* AND (denoising OR deblurring) AND (illusion* OR brightness OR lightness)) AND TITLE_ABS:(human OR perception)",
+  "Europe PMC: TITLE_ABS:(White's AND illusion AND (network OR model) AND assimilation AND contrast)",
+  "Europe PMC: TITLE_ABS:((intrinsic OR reflectance) AND decomposition AND network* AND (illusion* OR lightness) AND (White* OR assimilation OR transparency))",
+  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND (network OR CNN) AND (illusions) AND (reflectance OR denoising))",
+  "Web: intrinsic image decomposition neural network lightness illusions White's effect assimilation not reproduced CNN denoising",
+  "Web: deep CNN trained to infer reflectance deceived by mid-level lightness illusions White's illusion checkerboard assimilation VSS abstract"
+ ],
+ "counterexamples_ja": "「反射率の網は同化を示さない」は、ホワイト錯視で平均が正の向きだったこと(同じ研究の2023年の学会要旨でも、ホワイトは人と同じ向き)と合わない。「ぼけ・ノイズの網は同化だけ」は、対比型も出た Gomez-Villa ら(2018)と合わない。棄却条件「(a)が同化型を人と同じ向きに示せば捨てる」に、既存の結果がほぼ当たっている。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。明るさの課題どうしの比較は、C0028 の「重なりの経験」の実験に統合することを勧める。"
+}

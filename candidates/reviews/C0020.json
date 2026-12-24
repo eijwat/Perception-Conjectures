@@ -1,0 +1,33 @@
+{
+ "id": "C0020",
+ "verdict": "reject",
+ "novelty_ja": "「見分けやすさをそろえれば特徴の差が消える」という主張は、消失の現象で既に試され、外れている。",
+ "nearest_prior": [
+  {
+   "citation": "Stürzel F, Spillmann L (2001). Texture fading correlates with stimulus salience. Vision research.",
+   "url": "https://doi.org/10.1016/s0042-6989(01)00172-9",
+   "difference_ja": "向き・形・並びの3種の対比で、消えるまでの時間を目立ちやすさに対して並べた。向きだけ傾きが急で、1本の線にならなかった。本案の法則をほぼ直接試している。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Hindi Attar C, Hamburger K, Rosenholtz R, Götzl H, Spillmann L (2007). Uniform versus random orientation in fading and filling-in. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2007.07.022",
+   "difference_ja": "縁の対比が同じでも、中と外の向きの並びを入れ替えると、消える時間が変わった。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Suárez-Pinilla M, Seth AK, Roseboom W (2018). The Illusion of Uniformity Does Not Depend on the Primary Visual Cortex: Evidence From Sensory Adaptation. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669518800728",
+   "difference_ja": "傾きの均一性錯視は、V1 の符号化の変化を伴わず、より高次の過程によるらしいと示した。時間と d′ の関係は調べていない。低次の消失と同じ曲線に載るという本案には不利。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"uniformity illusion\")",
+  "Europe PMC: TITLE_ABS:(filling-in AND time AND (discriminability OR similarity OR salience) AND (peripheral OR texture))",
+  "Europe PMC: TITLE_ABS:((fading OR Troxler OR \"perceptual filling-in\") AND (\"feature contrast\" OR \"orientation contrast\" OR \"similarity between\" OR eccentricity) AND (time OR latency))"
+ ],
+ "counterexamples_ja": "Stürzel & Spillmann(2001)と Hindi Attar ら(2007)が、どちらも「1つの見分けやすさで決まる」に反する。均一性錯視の時間が気分で変わるという報告(著者も引用)も、周辺の d′ だけで決まるという強い形に合わない。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。C0006 との重なりは C0006 の欄に書いた。出し直すなら、消失を外して均一性錯視だけに絞り、上の2つの反例がなぜ当てはまらないかを示すこと。"
+}

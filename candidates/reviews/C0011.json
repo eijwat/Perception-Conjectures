@@ -1,0 +1,34 @@
+{
+ "id": "C0011",
+ "verdict": "reject",
+ "novelty_ja": "月の錯視を「見かけの視角の誤り」とし、方向の感じ方の伸びと結びつける考えは、複数の著者が既に出している。",
+ "nearest_prior": [
+  {
+   "citation": "Parks TE (2019). The Moon Illusion as (Partly) an Error in Apparent Visual Angle: A New Possibility. Perception.",
+   "url": "https://doi.org/10.1177/0301006619868424",
+   "difference_ja": "月の錯視を、見かけの視角の誤りとして説明する可能性を論じた。要旨がなく、題名と書誌だけを確認。",
+   "verified": false
+  },
+  {
+   "citation": "Higashiyama A (1992). Anisotropic perception of visual angle: implications for the horizontal-vertical illusion, overconstancy of size, and the moon illusion. Perception & psychophysics.",
+   "url": "https://doi.org/10.3758/bf03212248",
+   "difference_ja": "屋外で縦と横の視角の感じ方を測り、縦のほうが急な曲線になることを示し、題名に月の錯視への意味を掲げている。本案の「縦横の差」の材料が既にある。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Tardeh PUD, Xu C, Durgin FH (2024). Default Reference Frames for Angular Expansion in the Perception of Visual Direction. Vision (Basel, Switzerland).",
+   "url": "https://doi.org/10.3390/vision8010007",
+   "difference_ja": "地平線に対する仰角が約1.5倍に感じられることを、多数の条件で示した。月の大きさは扱っていない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"moon illusion\" AND (angular OR elevation OR \"visual angle\" OR gaze))",
+  "Europe PMC: TITLE_ABS:(elevation AND exaggerat* AND \"angular\" AND perceived) AND TITLE_ABS:(horizon OR gaze OR scale)",
+  "Europe PMC: TITLE_ABS:(\"moon illusion\" AND (vertical OR height OR elongat* OR \"sky dome\" OR \"celestial\" OR \"angle\"))",
+  "Europe PMC: TITLE_ABS:(\"moon\" AND (\"angular expansion\" OR \"elevation\" OR \"visual direction\") AND illusion)"
+ ],
+ "counterexamples_ja": "本案の独自の予測は「地平の月は縦に約1.2倍長く見える」。人は円のわずかなつぶれにも気づきやすいのに、縦長に見えるという報告は、検索でも著者の調査でも見つからない。地平の月は昔から丸いと言われており、この予測は日常の観察と合わない。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。縦横比だけを測る小さな予備実験で縦長が確認できたら、出し直す価値がある。"
+}

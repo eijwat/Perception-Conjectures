@@ -1,0 +1,37 @@
+{
+ "id": "C0029",
+ "verdict": "revise",
+ "novelty_ja": "「速さで決まる錯視は形をゆがめ、移動距離で決まる錯視は形を守る」という規則は見つからなかった。枠の効果とフラッシュグラブの間の形の差は、既に報告されている。",
+ "nearest_prior": [
+  {
+   "citation": "Shams M, Maloh A, Kohler PJ, Cavanagh P (2026). Different effects of flash-grab and frame stimuli on position shift and shape distortion. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.26.3.1",
+   "difference_ja": "枠の効果はフラッシュグラブより形をよく保ち、部品ごとのずれから予想されるゆがみより小さかった(フラッシュグラブでは大きかった)。形に基づく仕組みにも触れている。2つの錯視だけで、速さか距離かとは結びつけていない。要旨だけを確認。本文は学会誌・PMC とも自動取得できなかった。",
+   "verified": true
+  },
+  {
+   "citation": "Özkan M, Anstis S, 't Hart BM, Wexler M, Cavanagh P (2021). Paradoxical stabilization of relative position in moving frames. Proceedings of the National Academy of Sciences of the United States of America.",
+   "url": "https://doi.org/10.1073/pnas.2102167118",
+   "difference_ja": "枠の効果は速さによらず、移動距離で決まる。フラッシュグラブなどとは違うと明記している。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Cottier TV, Turner W, Holcombe AO, Hogendoorn H (2023). Exploring the extent to which shared mechanisms contribute to motion-position illusions. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.23.10.8",
+   "difference_ja": "8つの運動位置錯視の個人差は、小さな二つの群に分かれ、多くは仕組みを共有しない。形は測っていない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: AUTH:\"Shams L\" AND PUB_YEAR:[2025 TO 2026]",
+  "Europe PMC: TITLE:(\"flash-grab\" OR \"frame effect\" OR \"frame-induced\" OR \"paradoxical stabilization\") AND (shape OR position OR distortion OR frame)",
+  "Europe PMC: TITLE_ABS:(\"motion-induced position\" AND speed AND (distance OR \"path length\")) ",
+  "Europe PMC: TITLE:(\"flash-grab\" OR \"flash grab\")",
+  "Europe PMC: TITLE_ABS:((\"object-based\" OR \"shape\") AND \"motion-induced\" AND \"position\" AND (distort* OR deform*) AND visual)",
+  "Web: Shams Maloh Kohler Cavanagh 2026 frame effect flash-grab shape distortion preserved shape",
+  "Web: motion-induced position shifts classification speed-dependent versus distance-dependent shape distortion two classes object-based reference frame"
+ ],
+ "counterexamples_ja": "(1) 今ある証拠は2つの錯視だけなので、二つの性質が偶然そろっただけかもしれない(著者も認めている)。(2) Shams らは、背景の回転か並進か、窓の丸か四角かの両方がゆがみに効くと報告した。規則ではなく刺激の違いで説明できる余地が大きい。(3) 予想2の「部品と、つないだ形の違い」は、部品ごとのずれとの比較として Shams らが一部を既に測った。",
+ "importance": 4,
+ "required_changes_ja": "(a) 棄却条件の「8つ以上の錯視で順位相関が0.3未満」は決め手にならない。8点では、0.3は偶然と区別できない。錯視の数を増やすより、予想3(輪郭を足すと、決まり方と形の守られ方が一緒に切り替わる)を主な棄却条件にする。(b) 分類する8つの錯視の名前と、それぞれが速さ側か距離側かの予想を、測る前に書く。二重ドリフトは判定保留と明記するか、予想を出す。(c) 速さ×時間=距離なので、速さと時間を独立に変える組み合わせを書く。(d) Shams らの本文を読み、結びの議論に同じ規則がないか確かめる。私は本文を読めていない。"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "C0001",
+ "verdict": "revise",
+ "novelty_ja": "「向きの切り替わり点は属性をまたいで弁別閾の一定倍」という主張そのものは、検索では見つからなかった。ただし「弁別しにくくすると小さい角度で同化が出る」ことは傾きで既に示されている。新しいのは、比例の法則と属性共通の定数だけ。",
+ "nearest_prior": [
+  {
+   "citation": "Akgöz A, Gheorghiu E, Kingdom FAA (2022). Small-angle attraction in the tilt illusion. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.22.8.16",
+   "difference_ja": "弁別のしやすさ(心理測定関数の傾き)をそろえた低コントラスト縞で、小さい角度の引き寄せが現れることを示した。切り替わり点が JND に比例するか、ほかの属性でも同じ倍率かは調べていない。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Mareschal I, Morgan MJ, Solomon JA (2010). Cortical distance determines whether flankers cause crowding or the tilt illusion. Journal of vision.",
+   "url": "https://doi.org/10.1167/10.8.13",
+   "difference_ja": "同化と反発を皮質上の距離で説明した。弁別閾も測ったが、論文では偏りだけを論じている。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Gaudio JL, Huang X (2012). Motion noise changes directional interaction between transparently moving stimuli from repulsion to attraction. PloS one.",
+   "url": "https://doi.org/10.1371/journal.pone.0048649",
+   "difference_ja": "運動方向で、雑音を増やすと反発から引き寄せへ変わることを示した。JND での換算はしていない。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(assimilation AND contrast AND \"discrimination threshold\") AND TITLE_ABS:(illusion OR context*) AND TITLE_ABS:(visual OR perceived)",
+  "Europe PMC: TITLE_ABS:(\"assimilation\" AND \"repulsion\" AND \"crowding\") AND TITLE_ABS:(orientation OR tilt)",
+  "Europe PMC: TITLE_ABS:(\"attraction\" AND \"repulsion\" AND \"noise\" AND \"surround\") AND TITLE_ABS:(perceived OR perceptual)",
+  "Europe PMC: TITLE_ABS:(\"just noticeable difference\" OR JND) AND TITLE_ABS:(assimilation AND contrast) AND TITLE_ABS:(size OR hue OR lightness)",
+  "Europe PMC: TITLE:(\"tilt illusion\" OR \"tilt assimilation\" OR \"orientation assimilation\") AND (attraction OR assimilation)",
+  "Europe PMC: TITLE_ABS:(\"size assimilation\" OR \"Delboeuf illusion\") AND TITLE_ABS:(contrast AND assimilation)",
+  "Europe PMC: TITLE_ABS:(\"direction repulsion\" AND (attraction OR assimilation))",
+  "Europe PMC: TITLE_ABS:(contextual AND bias AND (attract* AND repuls*) AND uncertainty AND (orientation OR size OR color)) AND TITLE_ABS:(surround OR flank* OR spatial)",
+  "Web: transition from assimilation to contrast proportional to discrimination threshold JND contextual effect orientation size lightness common law"
+ ],
+ "counterexamples_ja": "(1) Mareschal ら(2010)の実験2では、周辺刺激を皮質の広さに合わせて拡大すると、雑音を加えても同化が全く出なかった。弁別閾だけで決まるなら出るはずで、強い不利な証拠。(2) Gaudio & Huang(2012)では、雑音で広い角度の範囲が反発から引き寄せに変わり、効果の山は約25°のまま動かなかった。「切り替わり点が JND に比例して広がる」形とは違う。(3) 逆に Akgöz ら(2022)の弁別しやすさをそろえた実験は、本案に有利。",
+ "importance": 4,
+ "required_changes_ja": "次の3点を直せば再審査できる。(a) 距離(受容野の重なり)の条件を法則に入れる。「同化が起きうる距離の内側では」と範囲を限り、Mareschal の実験2を説明する。(b) JND を、周囲を付けない対象だけで測ると定める(周囲を付けると心理測定関数の傾き自体が変わる)。(c) 主張を、まず傾き・運動方向・大きさの3属性に絞る。棄却の「1.3倍未満」は、JND を2倍にしたときの比例予測(2倍)と不動(1倍)の中間より甘いので、「1.5倍未満」にするか理由を書く。C0003・C0017 との関係: C0003 は歪みの配分、本案は歪みの向きの話で独立。C0017 は本案の動物版だが、別の理由で不採用とした。"
+}

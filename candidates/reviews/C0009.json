@@ -1,0 +1,27 @@
+{
+ "id": "C0009",
+ "verdict": "reject",
+ "novelty_ja": "「止まった絵の動きは、コントラストによる遅れの差から生じ、ヘス効果・プルフリッヒ効果と同じ仕組みだ」という考えは、2007年に実験つきで発表されている。残るのは個人差での予測だけ。",
+ "nearest_prior": [
+  {
+   "citation": "Kitaoka A, Ashida H (2007). A variant of the anomalous motion illusion based upon contrast and visual latency. Perception.",
+   "url": "https://doi.org/10.1068/p5362",
+   "difference_ja": "同じ仕組みという推測を立て、プルフリッヒ型の奥行きが出るかまで試した。暗い低コントラスト図では出たが、明るい図では出ず、食い違いを論じている。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Wolpert DM, Miall RC, Cumming B, Boniface SJ (1993). Retinal adaptation of visual processing time delays. Vision research.",
+   "url": "https://doi.org/10.1016/0042-6989(93)90048-2",
+   "difference_ja": "片眼フィルターの遅れに約60%順応することを示した。錯視の回転との関係は調べていない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(Pulfrich AND (\"Rotating Snakes\" OR \"peripheral drift\" OR \"illusory motion\"))",
+  "Europe PMC: TITLE_ABS:(Pulfrich AND adaptation AND (days OR filter))",
+  "Europe PMC: TITLE_ABS:(Hess AND effect AND Pulfrich)"
+ ],
+ "counterexamples_ja": "Kitaoka & Ashida(2007)の実験4で、明るい側では錯視があるのにプルフリッヒ型の奥行きが出なかった。1本の遅れの曲線で両方が決まるなら出るはずで、直接の反例。瞳孔の変化で生じるという説明(Mather & Cavanagh 2025)も有力。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。出し直すなら、実験4の食い違いを説明し、瞳孔説と分ける予測(瞳孔を固定しても遅れの個人差が効く)を中心にすること。"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "C0017",
+ "verdict": "reject",
+ "novelty_ja": "大きさをそろえれば種差が消えるという主張は見つからなかったが、既存の結果が逆を向いている。",
+ "nearest_prior": [
+  {
+   "citation": "Howard SR, Avarguès-Weber A, Garcia JE, Stuart-Fox D, Dyer AG (2017). Perception of contextual size illusions by honeybees in restricted and unrestricted viewing conditions. Proceedings. Biological sciences.",
+   "url": "https://doi.org/10.1098/rspb.2017.2278",
+   "difference_ja": "ミツバチは、見る距離が自由なときは人と同じ対比型の錯視を示し、見る距離を制限すると錯視が消えた。縮尺をそろえれば人と同じになる、という単純な形にはならない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Eymond C, Seidel Malkinson T, Naccache L (2020). Learning to see the Ebbinghaus illusion in the periphery reveals a top-down stabilization of size perception across the visual field. Scientific reports.",
+   "url": "https://doi.org/10.1038/s41598-020-69329-9",
+   "difference_ja": "人の周辺視で、エビングハウス錯視の一部が逆向きになることを報告した。「人も逆転する」部分は既知に近い。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(pigeon* AND illusion AND (size OR distance OR acuity OR \"visual angle\"))",
+  "Europe PMC: TITLE_ABS:(Ebbinghaus AND (birds OR pigeons OR species) AND (assimilation OR reversed))",
+  "Europe PMC: TITLE_ABS:(Ebbinghaus AND (eccentricity OR peripheral OR \"visual angle\" OR \"stimulus size\"))",
+  "Europe PMC: TITLE_ABS:((Ebbinghaus OR Delboeuf) AND (animals OR fish OR dogs OR bees OR baboons) AND (\"viewing distance\" OR acuity OR procedure*))",
+  "Europe PMC: TITLE_ABS:(bee* AND (Delboeuf OR \"size illusion\"))"
+ ],
+ "counterexamples_ja": "ハチの結果は、著者自身が書いているとおり、近くで大きく見えるほど対比が出るという予想を支持しない(距離の詳細は、要旨では確かめられない)。ニワトリのひなは、図を拡大しなくても人と同じ向きを示し(Rosa Salva ら 2013)、ムクドリでは錯視でなく周囲の円まで判断に使うという学習の問題だった(Qadri & Cook 2019)。種差には訓練方法の影響が大きく、縮尺だけでは説明できない。著者自身も弱いと書いている。",
+ "importance": 2,
+ "required_changes_ja": "採用しない。「人の周辺視で向きが変わる」部分は C0001 の検証に使える。"
+}

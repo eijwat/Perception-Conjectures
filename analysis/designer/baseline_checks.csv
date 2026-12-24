@@ -1,0 +1,48 @@
+effect,model,human,value,control,agrees,note
+simultaneous contrast,dog,+,1.3543,-0.0,True,
+simultaneous contrast,odog,+,1.5709,0.0,True,
+White's effect,dog,+,-0.1295,-0.0,False,
+White's effect,odog,+,0.6748,-0.0,True,
+"White's effect, tall patches",dog,+,-0.1758,-0.0,False,
+"White's effect, tall patches",odog,+,0.2774,-0.0,True,
+grating induction,dog,+,0.1909,0.0,True,
+grating induction,odog,+,0.8061,0.0,True,
+Hermann grid,dog,+,0.087,0.0189,True,control: wavy streets
+Hermann grid,odog,+,0.0804,-0.1782,False,control: wavy streets
+glare,dog,+,-0.0422,0.0,False,
+glare,odog,+,-0.0406,0.0,False,
+Cornsweet edge,dog,+,-0.0275,-0.0,False,measured far from the edge
+Cornsweet edge,odog,+,-0.0401,-0.0,False,measured far from the edge
+Kanizsa brightness,dog,+,0.0131,0.0267,False,
+Kanizsa brightness,odog,+,0.0167,0.0311,False,
+Munker (shift toward flanking colour),odog per linear RGB channel,+,0.6814,0.0,True,no cone-opponent stage
+Fraser cord (tilt toward elements),orientation energy,+,31.4796,0.0,True,size far too large
+Zollner (tilt away),orientation energy,-,6.6289,0.0,False,
+Zollner (tilt away),orientation repulsion,-,-2.9438,0.0,True,
+Fraser cord (tilt toward elements),orientation repulsion,+,-1.5387,0.0,False,
+cafe wall,"orientation energy, raw image",+,-13.1148,0.0297,False,follows coarse zigzag of tiles
+cafe wall,orientation energy after fine DoG,+,12.806,0.0409,True,sign reverses for DoG sigma 0.15 deg and coarser
+"tilt illusion, 15 deg (repulsion)",orientation repulsion,-,-2.1441,0.0,True,
+"tilt illusion, 75 deg (attraction)",orientation repulsion,+,-0.639,0.0,False,
+Poggendorff (right part must be lowered),orientation repulsion,-,-0.2179,0.0,True,
+"Muller-Lyer, %",blurred endpoints,+,11.0044,0.0,True,
+"Ponzo, %",blurred endpoints,+,22.9103,0.0,True,bar end near rail
+"Ponzo, rails far from bars, %",blurred endpoints,+,0.0,0.0,False,sigma 0.2 deg: almost no effect
+"Ebbinghaus, %",blob scale,+,43.5645,0.0,True,size far too large
+"Delboeuf, %",blob scale,+,18.0514,0.0,True,
+drifting grating,motion energy,+,0.6147,-0.0,True,
+stepping noise,motion energy,+,0.4351,-0.0,True,
+reverse phi,motion energy,-,-0.4452,-0.0,True,
+peripheral drift,"motion energy, still image",+,-0.0,0.0,False,
+peripheral drift,contrast-latency + motion energy,+,0.1474,0.0059,True,see parameter scan in test_models_motion.py
+Ouchi (centre slides),"gradient flow, slow prior 0.1",+,0.2576,0.018,True,
+Ouchi (centre slides),"gradient flow, no prior",+,0.006,0.0028,False,true slip is 0; small remainder is numerical
+"flash-lag, continuous",latency,+,0.48,0.0,True,
+"flash-lag, continuous",extrapolation,+,0.48,0.0,True,
+"flash-lag, continuous",postdiction,+,0.48,0.0,True,
+"flash-lag, initiated",latency,+,0.48,0.0,True,
+"flash-lag, initiated",extrapolation,+,0.0,0.0,False,
+"flash-lag, initiated",postdiction,+,0.48,0.0,True,
+"flash-lag, terminated",latency,0,0.0,0.0,True,
+"flash-lag, terminated",extrapolation,0,0.48,0.0,False,
+"flash-lag, terminated",postdiction,0,0.0,0.0,True,

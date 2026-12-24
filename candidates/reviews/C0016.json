@@ -1,0 +1,36 @@
+{
+ "id": "C0016",
+ "verdict": "revise",
+ "novelty_ja": "「開眼直後に見える錯視の組と、学習前の網が示す錯視の組が一致する」という主張は見つからなかった。学習前の網で一部の錯視を調べた研究はある。",
+ "nearest_prior": [
+  {
+   "citation": "Cai Y, Yu S, Su G, Harvey B, Dumoulin S, Liu M, Zhang D (2026). Perceptual rather than physical numerosity is encoded in human and learned neural networks. preprint.",
+   "url": "https://doi.org/10.21203/rs.3.rs-9629021/v1",
+   "difference_ja": "つながった点を少なく感じる錯視が、学習した網では出て、学習前の網では出ない。学習前と後を分ける方法が既にある。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Park J, Huber DE (2022). A visual sense of number emerges from divisive normalization in a simple center-surround convolutional network. eLife.",
+   "url": "https://doi.org/10.7554/elife.80990",
+   "difference_ja": "学習なしの単純な網が、数の錯視を広く再現する。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Ward EJ (2019). Exploring Perceptual Illusions in Deep Neural Networks. preprint.",
+   "url": "https://doi.org/10.1101/687905",
+   "difference_ja": "物体認識を学習した網では、ミュラー・リヤーだけが出て、ポンゾは出なかった。要旨だけを確認(第1ラウンド)。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((untrained OR \"random weights\" OR \"randomly initialized\") AND network* AND (illusion* OR illusory))",
+  "Europe PMC: TITLE_ABS:((Müller-Lyer OR Ponzo) AND (\"neural network\" OR \"neural networks\" OR convolutional))",
+  "Europe PMC: TITLE_ABS:(untrained AND \"neural networks\" AND (number OR face OR Gestalt) AND selectiv*)",
+  "Europe PMC: TITLE_ABS:((illusion OR illusions) AND (\"early blind\" OR \"congenital cataract\" OR \"newly sighted\" OR \"sight restoration\" OR \"sight recovery\"))",
+  "Europe PMC: TITLE_ABS:(convolutional AND (Müller-Lyer OR Ebbinghaus OR Ponzo OR \"geometric illusions\" OR \"size illusion\"))",
+  "Europe PMC: TITLE_ABS:((\"untrained\" OR \"random weights\" OR \"randomly initialized\") AND network* AND (illusion OR illusions))"
+ ],
+ "counterexamples_ja": "(1) Andres ら(2017)は、開眼した子の多くに手術前の視力が残っていたと指摘し、「直後に見えるから経験はいらない」という前提を疑っている。(2) 開眼直後に測られた錯視は3つほどしかなく、「同じ組になる」を判断できる数がない。(3) 学習した網ですらポンゾが出なかったので、学習前の網で出る見込みは高くない。(4) 結果は、ぼけや読み出しの付け方で変わりうる。",
+ "importance": 3,
+ "required_changes_ja": "(a) 主張を先に網だけで決着させる。学習前の網にポンゾ・ミュラー・リヤー・同時対比が出るかをこの計画の計算機で試し、出なければ捨てる。(b) 単純なぼかしフィルターだけの統制を置き、それで同じ結果なら「網」の主張は取り下げる。(c) 開眼した人の残存視力の問題を限界に書く。(d) C0028 と、開眼直後のホワイト錯視の予測をそろえる。"
+}

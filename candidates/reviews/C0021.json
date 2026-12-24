@@ -1,0 +1,38 @@
+{
+ "id": "C0021",
+ "verdict": "revise",
+ "novelty_ja": "幻覚の模様・片頭痛のギザギザ・皮質の模様形成を、空間の尺度で結びつける考えは既にある。同じ人の中で値が一致するという個人差の予測は見つからなかった。",
+ "nearest_prior": [
+  {
+   "citation": "Billock VA, Tsou BH (2012). Elementary visual hallucinations and their relationships to neural pattern-forming mechanisms. Psychological bulletin.",
+   "url": "https://doi.org/10.1037/a0027580",
+   "difference_ja": "簡単な幻覚と片頭痛の前兆を、空間と時間の尺度で、皮質の模様形成に結びつけた総説。個人ごとの一致は扱っていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Rule M, Stoffregen M, Ermentrout B (2011). A model for the origin and properties of flicker-induced geometric phosphenes. PLoS computational biology.",
+   "url": "https://doi.org/10.1371/journal.pcbi.1002158",
+   "difference_ja": "ちらつきの幻覚のモデル。同じ帯域の中では、ちらつきが速いほど模様が粗くなる。波長は個人に固定の値ではなくなる。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Grüsser OJ (1995). Migraine phosphenes and the retino-cortical magnification factor. Vision research.",
+   "url": "https://doi.org/10.1016/0042-6989(94)00187-q",
+   "difference_ja": "ギザギザの広がり方が、皮質の拡大率と一定の進行速度で書けることを示した。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((flicker AND (hallucination* OR phosphene*)) AND (cortical OR hypercolumn OR \"spatial frequency\" OR wavelength))",
+  "Europe PMC: TITLE_ABS:(\"pattern glare\" OR \"visual discomfort\" OR \"pattern-induced\") AND TITLE_ABS:(\"spatial frequency\") AND TITLE_ABS:(migraine OR cortical)",
+  "Europe PMC: TITLE_ABS:(\"fortification\" AND (spectra OR spectrum OR scintillat*) AND (cortical OR V1))",
+  "Europe PMC: TITLE_ABS:((MacKay OR \"geometric hallucinations\" OR \"geometric visual hallucinations\") AND (cortex OR cortical))",
+  "Europe PMC: TITLE_ABS:(migraine AND aura AND (magnification OR \"zigzag\" OR zig-zag) AND cort*)",
+  "Europe PMC: TITLE_ABS:((flicker OR stroboscopic) AND (hallucination* OR phosphene*) AND (\"spatial frequency\" OR wavelength OR cortical) AND (magnification OR radial))",
+  "Europe PMC: AUTH:\"Billock\" AND TITLE:(hallucination* OR flicker)",
+  "Europe PMC: TITLE_ABS:((MacKay OR \"pattern glare\" OR shimmer OR \"striped pattern\") AND (hallucination* OR flicker) AND (individual OR correlat*) AND visual)"
+ ],
+ "counterexamples_ja": "Rule ら(2011)では、模様の間隔はちらつきの周波数で変わり、六角形と縞に切り替わる。個人に1つの値があるという形は、このモデルと合わない。縞の不快さは、ちらつきを加えると、空間周波数の効き方が逆転する(Hibbard ら 2026)。片頭痛の描画は精度が低く、±20%の予測は試せない可能性が高い。",
+ "importance": 3,
+ "required_changes_ja": "(a) 「ちらつきの周波数を固定したときの値」と定義し直し、周波数を変えたときの動き方も予測する。(b) 4つを一度に主張せず、ちらつきの幻覚と、静止した縞の揺らぎの2つに絞る。(c) 視力や V1 の面積など、個人の一般的な尺度を差し引いても相関が残ることを条件にする。(d) 棄却の0.2と予想の0.6の間が空きすぎている。0.4程度に上げる。"
+}

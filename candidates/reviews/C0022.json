@@ -1,0 +1,34 @@
+{
+ "id": "C0022",
+ "verdict": "reject",
+ "novelty_ja": "主張の中心は、2022年の論文の序論に既に書かれている。",
+ "nearest_prior": [
+  {
+   "citation": "'t Hart BM, Henriques DYP, Cavanagh P (2022). Measuring the double-drift illusion and its resets with hand trajectories. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.22.2.16",
+   "difference_ja": "「ガボール自体が動かなければずれはすぐ頭打ちになり(40〜100ミリ秒)、動いていれば100ミリ秒を大きく超えてたまり続ける。静止した位置の証拠が錨になるためだろう」という趣旨を明記している。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Heller NH, Patel N, Faustin VM, Cavanagh P, Tse PU (2021). Effects of internal and external velocity on the perceived direction of the double-drift illusion. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.21.8.2",
+   "difference_ja": "外側の速さを6段階、内側の速さを7段階変え、錯視は外側の速さとともに連続的に小さくなった。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Chung ST, Patel SS, Bedell HE, Yilmaz O (2007). Spatial and temporal properties of the illusory motion-induced position shift for drifting stimuli. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2006.10.008",
+   "difference_ja": "静止した窓での位置のずれの時間変化を測った。頭打ちは速い。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((\"motion-induced position\" OR \"position shift\" OR \"perceived position\") AND (\"time course\" OR duration OR accumulat*) AND (drifting OR Gabor))",
+  "Europe PMC: TITLE_ABS:((\"double-drift\" OR curveball OR \"infinite regress\") AND (speed OR envelope OR stationary))",
+  "Europe PMC: TITLE_ABS:((\"De Valois\" OR \"motion-induced position shift\") AND (stationary AND moving))",
+  "Europe PMC: TITLE_ABS:((\"motion aftereffect\") AND (\"perceived position\" OR position) AND (shift) AND (time OR duration))"
+ ],
+ "counterexamples_ja": "残る新しさは「検出閾を超えると段差のように始まる」だけ。しかし Heller ら(2021)では、測った範囲で外側の速さの効果は連続的だった。検出閾の前後だけは未測定だが、「動いていれば位置の証拠がたまらない」という既存の説明でも、閾付近の変化は出る。",
+ "importance": 3,
+ "required_changes_ja": "採用しない。閾付近だけの小さな実験としては面白いが、既存の説明の補足にとどまる。"
+}

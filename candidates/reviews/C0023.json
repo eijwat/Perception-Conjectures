@@ -1,0 +1,24 @@
+{
+ "id": "C0023",
+ "verdict": "revise",
+ "novelty_ja": "「像の違いを見分ける力を失う時期と、恒常性を得る時期が対になる」ことは、つやの知覚で既に示された。残るのは、錯視ごとの対が同じ子の中で一致するという主張。",
+ "nearest_prior": [
+  {
+   "citation": "Yang J, Kanazawa S, Yamaguchi MK, Motoyoshi I (2015). Pre-constancy Vision in Infants. Current biology : CB.",
+   "url": "https://doi.org/10.1016/j.cub.2015.10.053",
+   "difference_ja": "3〜4か月児は大人が気づかない像の違いを見分け、5か月以降に失い、7〜8か月でつやを見分ける。間の5〜6か月はどちらも苦手。本案の「得る・失う・谷」の3点がすべてある。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(infant* AND (illusion OR illusory) AND (lose OR loss OR narrowing OR decline OR disappear*))",
+  "Europe PMC: TITLE_ABS:(infants AND (constancy) AND discriminat* AND (image OR lose OR \"pre-constancy\"))",
+  "Europe PMC: TITLE_ABS:(infants AND months AND (\"illusory\" OR illusion) AND visual AND develop*)",
+  "Europe PMC: TITLE_ABS:(infants AND months AND (\"lightness\" OR \"simultaneous contrast\" OR Ponzo OR \"corridor illusion\" OR \"size constancy\" OR Ebbinghaus) AND visual)",
+  "Europe PMC: TITLE_ABS:(infants AND \"perceptual narrowing\" AND (constancy OR illusion OR lightness OR gloss))",
+  "Europe PMC: AUTH:\"Yang J\" AND TITLE:(infants) AND TITLE:(constancy OR image)"
+ ],
+ "counterexamples_ja": "(1) 予想の「±0.5か月」は、乳児の測定の間隔と精度では確かめられない見込みが高い。(2) 4つの錯視が何かが書かれていない。同時対比では「錯視が隠す物理的な違い」がそもそも何かが曖昧。(3) 開眼直後に同時対比が見えるという報告(Sinha ら 2020)から、早くからある錯視では「失う」時期がないかもしれない。(4) 得ることと失うことが同じ測定の裏表なら、一致は定義になる。",
+ "importance": 3,
+ "required_changes_ja": "(a) 4つの錯視と、それぞれが隠す物理的な違いを具体的に書く。大きさの恒常性、影の中の明るさなど、恒常性に基づくものに限る。(b) 錯視と弁別を、別々の刺激で測る(同じ刺激の裏表にしない)。(c) 主な予測を時刻の一致ではなく「子の間の順位の一致が、錯視の組の中で、組の間より高い」に変える。(d) Yang ら(2015)の結果を既知とし、新しい部分を分けて書く。"
+}

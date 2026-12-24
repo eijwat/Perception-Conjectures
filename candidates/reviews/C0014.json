@@ -1,0 +1,21 @@
+{
+ "id": "C0014",
+ "verdict": "reject",
+ "novelty_ja": "注意をどちらの腕に沿わせるかで大きさの比較が逆転するという実験は見つからなかった。",
+ "nearest_prior": [
+  {
+   "citation": "Cervantes VH, Dzhafarov EN (2020). Contextuality Analysis of Impossible Figures. Entropy.",
+   "url": "https://doi.org/10.3390/e22090981",
+   "difference_ja": "不可能な三角形を数学的に分析したもので、大きさの知覚は扱わない。検索ツールの要約で確認し、本文は開いていない。",
+   "verified": false
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(impossible AND (triangle OR objects OR figures) AND size AND (illusion OR perceived))",
+  "Europe PMC: TITLE_ABS:(\"impossible\" AND (Penrose OR triangle) AND (depth OR attention OR local))",
+  "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment"
+ ],
+ "counterexamples_ja": "奥行きの手がかりが場所ごとにあれば、注意した腕の手がかりが強く効くだけで同じ結果になる。棄却条件の「1%」は大きさの弁別閾より小さく、測定で決められない。",
+ "importance": 3,
+ "required_changes_ja": "独立の候補としては採用しない。C0002 の「枠が組ごとに違うと一周が閉じない」の特別な場合なので、C0002 の実験の1条件として入れることを勧める。"
+}

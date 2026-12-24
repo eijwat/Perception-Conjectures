@@ -1,0 +1,22 @@
+{
+ "id": "C0010",
+ "verdict": "reject",
+ "novelty_ja": "錯視に対称性の原理を当てる研究は見つからなかったが、内容は「左右どちらも選ばない図からは、平均としてどちらも出ない」という一般論に近い。",
+ "nearest_prior": [
+  {
+   "citation": "Beukema S, Olson JA, Jennings BJ, Kingdom FAA (2017). Pupil dilation to illusory motion in peripheral drift images: Perception versus reality. Journal of vision.",
+   "url": "https://doi.org/10.1167/17.8.1",
+   "difference_ja": "対称な模様では動きが見えず、非対称な模様では見えることを、瞳孔の実験で使い、確かめている。強さと対称性の破れの量の関係は調べていない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(symmetry AND \"illusory motion\" AND (pattern OR patterns)) ",
+  "Europe PMC: TITLE_ABS:(symmetry AND (illusion OR illusory) AND (\"wallpaper\" OR \"symmetry group\" OR \"mirror symmetry\" OR \"asymmetry\")) AND TITLE_ABS:(tilt OR geometric* OR drift)",
+  "Europe PMC: TITLE_ABS:((\"Rotating Snakes\" OR \"peripheral drift\" OR \"anomalous motion\") AND (asymmetr* OR symmetr*))",
+  "Europe PMC: TITLE_ABS:((\"café wall\" OR \"Fraser\" OR \"Zöllner\" OR \"Ouchi\") AND (symmetr* OR asymmetr* OR group))"
+ ],
+ "counterexamples_ja": "鏡映について向きを区別しないモデルなら、どの理論でも同じ予測になるので、理論を分けない。「破れの量に比例」は、小さい範囲ならどんな滑らかな関数でも成り立つ。向きの偏りをもつ視覚系では、対称な図でも偏りが出てよく、その場合も「視覚系の側が対称でない」と逃げられる。",
+ "importance": 2,
+ "required_changes_ja": "採用しない。刺激を作るときの統制の考え方としては有用なので、実験設計の資料に回すことを勧める。"
+}

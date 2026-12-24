@@ -1,0 +1,34 @@
+{
+ "id": "C0026",
+ "verdict": "revise",
+ "novelty_ja": "「周囲を早く消すと、近い錯視は残り、遠い錯視だけが消える」という予測と実験は見つからなかった。材料になる二つの事実は、どちらも先行研究にある。",
+ "nearest_prior": [
+  {
+   "citation": "Nakamura T, Okubo L, Miyoshi K, Murakami I (2026). On-demand surround suppression explains the spatiotemporal window of the tilt illusion. bioRxiv.",
+   "url": "https://doi.org/10.64898/2026.10.01.755975",
+   "difference_ja": "傾き錯視で、遠い周囲ほど遅い時刻に効くことを示し、「対象が現れてから周囲に取りに行く」モデルを出した。遠い側の主張はほぼ同じ。周囲を早く消す操作はしていない。本文の前半を取得ツールの抜粋で確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kaneko S, Murakami I (2012). Flashed stimulation produces strong simultaneous brightness and color contrast. Journal of vision.",
+   "url": "https://doi.org/10.1167/12.12.1",
+   "difference_ja": "短い提示で明るさと色の対比が強まり、すき間を空けると、明るさでは短い提示のときだけ弱まる。近い側の材料。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Takao S, Watanabe K (2019). APS Annual Convention poster (ID 26029).",
+   "url": "https://www.psychologicalscience.org/conventions/archive/2019annual/paper/26029/",
+   "difference_ja": "大きさと傾きの錯視で、周囲が後に出ると同化、それ以外では対比になると述べた学会要旨。検索結果で要旨の内容だけを確認し、ページは開いていない。",
+   "verified": false
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"simultaneous contrast\" AND (brightness OR lightness OR color OR colour) AND (delay OR SOA OR asynchrony OR flash* OR \"brief\" OR \"temporal order\"))",
+  "Europe PMC: AUTH:\"Kaneko S\" AND TITLE:(contrast OR brightness)",
+  "Europe PMC: TITLE_ABS:(surround AND (\"tilt illusion\" OR \"simultaneous contrast\") AND (offset OR \"temporal\" OR \"time course\") AND (far OR distance OR gap))",
+  "Web: Takao Watanabe assimilation when surround follows target size contrast tilt illusion Ebbinghaus temporal order inducer after target"
+ ],
+ "counterexamples_ja": "(1) Nakamura ら(2026)では、近い周囲(2°)の効きの山も、対象の出現より有意に後だった。「近い周囲は最初の縁の差だけで決まる」と合わない。(2) 予想2(後だけ見せるほうが前だけより強い)は、Nakamura らの山の時刻からほぼ読み取れ、新しい予測になっていない。(3) Takao & Watanabe の要旨どおりなら、後だけの条件では対比でなく同化になり、予想2の向きが外れる。(4) 色ではすき間の効果が提示時間によらない。なお Nakamura らの本文には、図5の説明と本文で山の動く向きが逆に書かれた箇所があり、査読前でもあるので、土台としては弱い。",
+ "importance": 3,
+ "required_changes_ja": "(a) 主張を「周囲を早く消したときの、近い・遠いの分かれ方」に絞り、予想2は再現の確認に格下げする。(b) 近い周囲の「最初の数十ミリ秒だけ」を、2°の山が出現後だった事実と合うように直す(すき間0°に限るなど)。(c) 棄却条件の「10ミリ秒で60%以上」は、残像や可視的持続だけでも満たされうる。雑音の覆いありで、近い条件との差(交互作用)で定義する。3.5°は先行研究の値で妥当だが、80%・25%・60%は推測なので予備実験で決める。(d) 対比と同化を符号つきで記録する。"
+}

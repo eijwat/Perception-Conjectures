@@ -1,0 +1,35 @@
+{
+ "id": "C0025",
+ "verdict": "revise",
+ "novelty_ja": "共通の遅い速度の事前分布を、課題をまたぐ訓練の移りで試すという主張は見つからなかった。",
+ "nearest_prior": [
+  {
+   "citation": "Merz S, Soballa P, Spence C, Frings C (2022). The speed prior account: A new theory to explain multiple phenomena regarding dynamic information. Journal of experimental psychology. General.",
+   "url": "https://doi.org/10.1037/xge0001212",
+   "difference_ja": "速度の事前分布で、視覚と触覚の両方の位置のずれを説明する統一理論を立て、4つの実験で支持を得た。本案が否定しようとする立場の、最も新しい代表。著者は挙げていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Goldreich D (2007). A Bayesian perceptual model replicates the cutaneous rabbit and other tactile spatiotemporal illusions. PloS one.",
+   "url": "https://doi.org/10.1371/journal.pone.0000333",
+   "difference_ja": "遅い速度の事前分布で、皮膚うさぎなど触覚の錯視を説明した。課題間の移りは調べていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Pierson A, Hallez Q (2026). From kappa to tau: Sequential repetition of an interval reverses the asymmetry of space-time interference. Attention, perception & psychophysics.",
+   "url": "https://doi.org/10.3758/s13414-026-03371-z",
+   "difference_ja": "同じ間隔を繰り返すと、カッパ効果とタウ効果の強さの関係が逆転する。1つの固定した事前分布には不利で、本案に有利。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((\"slow speed\" OR \"slow-speed\" OR \"low-speed\" OR \"slow motion\") AND prior AND (Bayesian) AND (perception))",
+  "Europe PMC: TITLE_ABS:((kappa OR tau) AND effect AND (prior OR Bayesian) AND (individual OR transfer OR training))",
+  "Europe PMC: TITLE_ABS:((prior OR priors) AND (individual) AND differences AND (tasks) AND correlat* AND perceptual AND Bayesian AND (domain-general OR shared OR common))",
+  "Europe PMC: TITLE_ABS:((\"speed prior\" OR \"velocity prior\" OR \"low-speed prior\" OR \"slow prior\") AND (tactile OR time OR modality OR shared))",
+  "Europe PMC: TITLE_ABS:((kappa AND tau) AND effect AND (visual OR tactile) AND (space AND time))"
+ ],
+ "counterexamples_ja": "(1) 「相関が0.2未満」は証拠にならない。錯視どうしの相関は、ふつう弱い。(2) 「移らない」は、訓練が弱いだけでも起きる。(3) 事前分布が課題や感覚ごとに学ばれるという柔らかい理論なら、移らなくても困らない。否定できるのは「1つの共通の値」という強い形だけで、その強い形を今も主張する人がどれだけいるかを示していない。",
+ "importance": 3,
+ "required_changes_ja": "(a) 個人間の相関を証拠から外し、訓練の移りだけを決め手にする。(b) 移りが起きるはずの組(視覚の速度錯視どうし)を正の統制に入れ、同等性の検定を使う。(c) 20%と50%の間の結果をどう扱うか決める。(d) 肯定形に直す。例えば「事前分布は感覚と時間尺度の組ごとに学ばれ、移る範囲は共有する刺激の範囲で決まる」。(e) 否定したい理論が、共通の1つの値を仮定している箇所を引用する。"
+}

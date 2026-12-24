@@ -1,0 +1,33 @@
+{
+ "id": "C0006",
+ "verdict": "reject",
+ "novelty_ja": "三つの錯視を1本の曲線に載せる主張は見つからないが、「消える時間は縁や領域の分離の強さで決まる」は既知に近い。",
+ "nearest_prior": [
+  {
+   "citation": "Stürzel F, Spillmann L (2001). Texture fading correlates with stimulus salience. Vision research.",
+   "url": "https://doi.org/10.1016/s0042-6989(01)00172-9",
+   "difference_ja": "消える時間が、対象の目立ちやすさ(縁の対比)とともに延びることを、向き・形・並びの3種の対比で示した。1本の線にはならず、向きだけ傾きが急だった。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "De Weerd P, Desimone R, Ungerleider LG (1998). Perceptual filling-in: a parametric study. Vision research.",
+   "url": "https://doi.org/10.1016/s0042-6989(97)00432-x",
+   "difference_ja": "消えるまでの時間は、図と地の分離が壊れる時間だと論じた。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Coia AJ, Crognale MA (2018). Contour adaptation reduces the spreading of edge induced colors. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2017.01.009",
+   "difference_ja": "縁への順応は、縁から広がる錯視の色を弱めるが、本物の面の色は弱めなかった。「縁だけの面は本物の面より縁に頼る」という中心部分は、これで既に示されている。じっと見て消えるまでの時間は測っていない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(fading AND (Cornsweet OR watercolor OR \"neon color\" OR \"illusory surface\")) AND TITLE_ABS:(fixation OR peripheral OR Troxler OR stabilized)",
+  "Europe PMC: TITLE_ABS:(Troxler AND (edge OR border OR boundary) AND (blur OR contrast) AND \"time\")",
+  "Europe PMC: TITLE_ABS:((\"watercolor illusion\" OR \"watercolour\" OR \"Cornsweet\" OR \"neon color spreading\") AND (adaptation OR fading OR \"stabilized\" OR duration OR disappear*))"
+ ],
+ "counterexamples_ja": "本物の面は縁の信号に加えて面の中の信号ももつ。見えを合わせると本物の側に信号が多く残るので、先に消えないのは、ほとんどの理論で当たり前になる。1本の曲線という部分は、Stürzel & Spillmann(2001)で、特徴によって傾きが違うという結果に反する。",
+ "importance": 2,
+ "required_changes_ja": "採用しない。C0020 と主張が重なる(どちらも「消える時間は1つの量で決まる」)。両方とも同じ反例(Stürzel & Spillmann 2001)に当たるので、どちらも残さない。"
+}
