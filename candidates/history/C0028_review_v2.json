@@ -1,0 +1,37 @@
+{
+ "id": "C0028",
+ "verdict": "revise",
+ "novelty_ja": "【暫定】重なりと光の違いを4条件の学習で切り分ける案は見つからなかった。「細い層を混ぜて学習させるとホワイト錯視が出る」という出発点は Corney & Lotto(2007)のもの。",
+ "nearest_prior": [
+  {
+   "citation": "Corney D, Lotto RB (2007). What are lightness illusions and why do we see them?. PLoS computational biology.",
+   "url": "https://doi.org/10.1371/journal.pcbi.0030180",
+   "difference_ja": "面も光も別の細い帯を混ぜた学習でだけホワイト錯視が出た。二つの要因は分けていない。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Patel J, Flachot A, Vazquez-Corral J et al (2025). A deep convolutional neural network trained for lightness constancy is susceptible to lightness illusions. bioRxiv.",
+   "url": "https://doi.org/10.1101/2025.11.10.687742",
+   "difference_ja": "反射率を学習した網で、ホワイト錯視は学習ごとに大きくばらつき、平均では人と同じ向き。査読前の版の本文を抜粋で確認。",
+   "verified": true
+  },
+  {
+   "citation": "Betz T, Shapley R, Wichmann FA, Maertens M (2015). Testing the role of luminance edges in White's illusion with contour adaptation. Journal of vision.",
+   "url": "https://doi.org/10.1167/15.11.14",
+   "difference_ja": "縞に垂直な縁への順応がホワイト錯視を消す。学習の話ではない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(White* AND illusion AND (occlusion OR occluding OR natural) AND (statistics OR network OR trained))",
+  "Europe PMC: AUTH:\"Corney D\" AND AUTH:\"Lotto\"",
+  "Europe PMC: TITLE_ABS:((White* OR assimilation) AND (illusion OR lightness OR brightness) AND (infants OR infant OR animals OR monkeys OR pigeons OR \"newly sighted\" OR cataract))",
+  "Web: intrinsic image decomposition neural network lightness illusions White's effect assimilation not reproduced CNN denoising",
+  "Web: deep CNN trained to infer reflectance deceived by mid-level lightness illusions White's illusion checkerboard assimilation VSS abstract",
+  "Web: newly sighted children lightness simultaneous contrast White's illusion after cataract surgery; infants White's effect; animals",
+  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND (occlusion OR \"thin\" OR shadow) AND (network* OR \"natural scenes\" OR statistics) AND (White* OR assimilation))"
+ ],
+ "counterexamples_ja": "【暫定】数値、計算の記録、錯視の値は見ていない。論理だけの指摘。(1) 主文の主語は「視覚」だが、棄却条件は網の計算だけで、人の資料では捨てられない。著者自身も「網の結果は人の知覚の証拠ではない」と書いている。(2) 帯だけ光が違えば、隣の面は光を知る手がかりにならない。それを網が学ぶことは半ば当然なので、大事なのは、学習していないホワイト図形で人の向きに動くかどうか。(3) (a)だけが動けば Corney & Lotto の結論に戻り、新しさはほぼ消える。その場合に主張を狭めて残すことは認められない。(4) 予備の結果を見てから主張を変えたので、判定は先に固定した本実験だけで行う。",
+ "importance": 4,
+ "required_changes_ja": "直す点は一つ。主文を「場面から面の色を推定することを学ぶ網では」に限るか、人で捨てられる条件(例: 開眼した人の比較、または大人に細い影の場面を見せて前後を比べる実験)を棄却条件に加える。そのうえで、本実験で(a)と(c)の両方が(b)を上回り、二種類以上の網でそろったときだけ採用する。(a)だけ、または(c)だけなら不採用とし、狭めた主張は新しい候補として審査し直す。"
+}
