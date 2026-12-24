@@ -107,6 +107,8 @@ def stimulus(controls: dict | None = None):
 
 
 def make(name, **params) -> Stimulus:
+    if params.get("control") is None and not REGISTRY[name].controls:
+        params.pop("control", None)              # generators without controls accept control=None here
     return REGISTRY[name](**params)
 
 

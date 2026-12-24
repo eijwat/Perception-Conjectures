@@ -131,7 +131,8 @@ def zollner(hatch_angle=30.0, hatch_len=1.1, hatch_width=0.08, hatch_spacing=0.4
 
 @stimulus({"no_surround": "centre only", "parallel_surround": "surround at the centre's orientation"})
 def tilt_illusion(center_ori=90.0, surround_angle=15.0, sf=1.5, contrast=0.8, center_r=1.5,
-                  surround_r=5.0, gap=0.1, phase=0.0, bg=0.5, size=12.0, ppd=40, control=None):
+                  surround_r=5.0, gap=0.1, phase=0.0, bg=0.5, noise_rms=0.0, seed=0,
+                  size=12.0, ppd=40, control=None):
     """Sinusoidal centre and annular surround. Surround ori = center_ori + surround_angle."""
     c = Canvas(size, ppd, bg)
     if control == "parallel_surround":
@@ -145,6 +146,11 @@ def tilt_illusion(center_ori=90.0, surround_angle=15.0, sf=1.5, contrast=0.8, ce
         c.disk(0, 0, surround_r, g(center_ori + surround_angle))
         c.disk(0, 0, center_r + gap, bg)
     c.disk(0, 0, center_r, g(center_ori))
+    if noise_rms:                                # 0.1 deg blocks, to lower visibility
+        b = max(1, int(round(0.1 * ppd)))
+        n = -(-c.img.shape[0] // b)
+        z = np.random.default_rng(seed).normal(0, noise_rms, (n, n))
+        c.img = c.img + np.kron(z, np.ones((b, b)))[:c.img.shape[0], :c.img.shape[1]]
     return c, dict(center_ori=center_ori, surround_angle=surround_angle, center_r=center_r)
 
 

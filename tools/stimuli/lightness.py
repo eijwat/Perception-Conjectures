@@ -210,3 +210,50 @@ def watercolour(radius=3.0, wave_amp=0.45, wave_n=14, line_width=0.1, outer=(0.1
     out = radius + wave_amp + 0.4
     return c, dict(mask_a=c.disk_mask(0, 0, radius - wave_amp - 0.5),
                    mask_b=(np.hypot(X, Y) > out) & (np.hypot(X, Y) < out + 0.5))
+
+
+def equiluminant(hue, chroma, lum):
+    """Linear RGB at luminance `lum`; hue angle (deg) in an ad-hoc red-green / blue-yellow plane.
+
+    Equal luminance only for the nominal sRGB weights: calibrate and use DKL or LMS axes in a study.
+    """
+    w = np.array([0.2126, 0.7152, 0.0722])
+    rg = np.array([1, -w[0] / w[1], 0])
+    by = np.array([-0.25, -0.25, (w[0] + w[1]) * 0.25 / w[2]]) / 3
+    h = np.deg2rad(hue)
+    return lum * (1 + chroma * (np.cos(h) * rg + np.sin(h) * by))
+
+
+@stimulus({"neutral_surround": "inducer equals the background (keeps task, target and response bias)"})
+def disk_in_surround(target=(0.5, 0.5, 0.5), inducer=(1.0, 1.0, 1.0), target_d=1.0, inducer_d=8.0,
+                     contour=0.04, noise_rms=0.0, seed=0, bg=(0.5, 0.5, 0.5), size=10.0, ppd=40,
+                     control=None):
+    """One target disk with a thin dark contour, centred in a uniform inducer (linear RGB).
+
+    noise_rms: pixel-block luminance noise (0.1 deg blocks, SD relative to 1) added to everything, for
+    lowering the visibility of long presentations.
+    """
+    c = Canvas(size, ppd, np.array(bg))
+    c.disk(0, 0, inducer_d / 2, np.array(bg if control else inducer))
+    c.disk(0, 0, target_d / 2, np.array(target))
+    if contour:
+        c.ring(0, 0, target_d / 2, contour, 0.0 * np.array(bg))
+    if noise_rms:
+        b = max(1, int(round(0.1 * ppd)))
+        n = -(-c.img.shape[0] // b)
+        z = np.random.default_rng(seed).normal(0, noise_rms, (n, n))
+        c.img = c.img + np.kron(z, np.ones((b, b)))[:c.img.shape[0], :c.img.shape[1], None]
+    return c, dict(mask_target=c.disk_mask(0, 0, target_d / 2 - contour))
+
+
+@stimulus()
+def noise_mask(diameter=8.0, block=0.2, contrast=1.0, colour=False, mean=0.5, seed=0, size=10.0, ppd=40):
+    """Random-block mask with the background's mean luminance, for ending visible persistence."""
+    c = Canvas(size, ppd, (mean,) * 3)
+    b = max(1, int(round(block * ppd)))
+    n = -(-c.img.shape[0] // b)
+    z = np.random.default_rng(seed).choice([-1.0, 1.0], (n, n, 3 if colour else 1))
+    z = np.kron(z, np.ones((b, b, 1)))[:c.img.shape[0], :c.img.shape[1]]
+    X, Y = c.grid()
+    c.img = np.where((np.hypot(X, Y) < diameter / 2)[..., None], mean * (1 + contrast * z), c.img)
+    return c, dict()

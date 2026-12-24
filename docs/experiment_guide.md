@@ -114,6 +114,34 @@ find_n(0.9, effect=0.5, sd_between=1.0, design="interaction", task="2afc", jnd=1
 .venv/bin/python tools/power.py --effect 0.5 --sd 1 --trials 10
 ```
 
+### 特別な道具
+| 道具 | 何に使うか | 注意 |
+|---|---|---|
+| `tools/power_corr.py` の `decision_power(n, rho1, rho2, rel1, rel2)` | 2条件の「錯視間の平均相関」の差について、人数と信頼性から採用・棄却の確率を出す | `analyse()` は実データにもそのまま使える(形は 組, 人, 2日, 2条件, 錯視数)。相関は日をまたいで取る |
+| `tools/models/matching_loop.py` の `loop()`、`cycle_sum()` | A→B→C→A と合わせて一周する手順を、フィルターモデルやアンカリングモデルに行わせる | 場所ごとに1つの値しかないモデルでも、**1周目の残差は0にならない**。調整法の残差は、2周目以降も続く分だけを証拠にする |
+| `tools/models/occlusion_scenes.py` の `make_scenes()`、`patches()`、`Net` | 手前の帯と光を別々に操作した学習場面と、小さな網 | 論文の記述からの書き直しで、著者のコードではない |
+| `disk_in_surround`、`noise_mask`、`equiluminant` | 標的円と一様な周り、見えやすさを下げる雑音、残像を切るマスク、公称の等輝度色 | 等輝度は sRGB の公称値。本番は参加者ごとに合わせる |
+
+```python
+from tools.power_corr import decision_power
+decision_power(120, rho1=0.5, rho2=0.1, rel1=0.5, rel2=0.6)["adopt"]    # 採用と言える確率
+
+from tools.models.matching_loop import AnchoringObserver, loop
+o = AnchoringObserver([(0.06,), (0.35,), (0.95,)], background=(0.35,))
+residuals, size = loop(o, (0.25, 0.25, 0.25), n_loops=3)                # 1周ごとの残差(log10)
+
+from tools.stimuli import disk_in_surround, noise_mask
+disk_in_surround(target=(0.5,) * 3, inducer=(1.0,) * 3, noise_rms=0.1)
+```
+
+計算機の実験でも、人の実験と同じように先に計画を固定する。手本は `analysis/designer/C0028/`(`PREREG.md` と `experiment.py`)。
+対比と図を1つに決め、判定の規則をすべての結果の組み合わせについて関数にし、作り物の数値で試してから、本番のデータを取る。
+
+### 測り方で気をつけること
+- **差の和を問うとき**: 評定や d′ の和は、値が1つのモデルでも0からずれる(評定の圧縮、組ごとの雑音の違い)。「等しい」点だけを使う。
+- **点推定だけの合格線を使わない**: 本当の差がちょうど線の上なら、合否は半々になる。区間を使い、「決められない」を結果の一つとして用意する。
+- **見えやすさを偏相関で除くとき**: 測定誤差の分だけ除き残しが出る。閾も2回測り、誤差を含めたモデルで除く。
+
 ## 10. モデルの限界
 論文のコードの再現ではなく、簡略版です。成績表では47項目中29項目で、向きが人の見え方と一致しました。
 - **外れるもの**: DoG の White 効果。DoG・ODOG 風とも、グレア、コーンスイート、カニッツァの明るさ。方位エネルギーのツェルナー。方位の反発のフレーザーと、75度の傾き錯視。外挿モデルのフラッシュラグ(停止・開始条件)。ODOG 風のヘルマン格子(波形の対照で大きく逆向きの値が出る)。レールが遠いポンゾ(効果がほぼ0)。生画像の方位エネルギーのカフェウォール。静止画のままの運動エネルギー(周辺ドリフト)と、事前分布なしの勾配モデル(大内)は、しくみ上ほぼ0になる。

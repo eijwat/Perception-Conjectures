@@ -39,20 +39,25 @@ def dog(img, ppd, sigmas=SIGMAS, surround=2.0, slope=0.1, pad_deg=6.0):
     return inv(F * G)
 
 
+def oriented_responses(img, ppd, sigmas=SIGMAS, n_ori=6, slope=0.1, pad_deg=6.0):
+    """Unnormalised oriented responses, one map per orientation (linear in the image)."""
+    F, fx, fy, inv = _spectrum(_luma(img), ppd, pad_deg)
+    a = 2 * np.pi ** 2
+    for k in range(n_ori):
+        t = np.pi * k / n_ori
+        u, v = fx * np.cos(t) + fy * np.sin(t), -fx * np.sin(t) + fy * np.cos(t)
+        G = sum((1 / s) ** slope * (np.exp(-a * s ** 2 * (u ** 2 + v ** 2))
+                                    - np.exp(-a * s ** 2 * (u ** 2 + 4 * v ** 2))) for s in sigmas)
+        yield inv(F * G)
+
+
 def odog(img, ppd, sigmas=SIGMAS, n_ori=6, slope=0.1, norm="global", local_sigma=4.0, pad_deg=6.0):
     """Oriented filters (surround stretched 2:1), summed over scale, divided by RMS, summed.
 
     norm: 'global' (RMS over the image), 'local' (Gaussian window, local_sigma deg) or None.
     """
-    F, fx, fy, inv = _spectrum(_luma(img), ppd, pad_deg)
     out = 0.0
-    for k in range(n_ori):
-        t = np.pi * k / n_ori
-        u, v = fx * np.cos(t) + fy * np.sin(t), -fx * np.sin(t) + fy * np.cos(t)
-        a = 2 * np.pi ** 2
-        G = sum((1 / s) ** slope * (np.exp(-a * s ** 2 * (u ** 2 + v ** 2))
-                                    - np.exp(-a * s ** 2 * (u ** 2 + 4 * v ** 2))) for s in sigmas)
-        r = inv(F * G)
+    for r in oriented_responses(img, ppd, sigmas, n_ori, slope, pad_deg):
         if norm == "global":
             r = r / (np.sqrt((r ** 2).mean()) + 1e-9)
         elif norm == "local":
