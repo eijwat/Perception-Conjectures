@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-24",
+ "reviewer": "批判AI",
+ "rules_ja": [
+  "(1) 対立する説の一番よい模型が同じ予測を出せないか",
+  "(2) 著者自身の『なぜそうなるか』の説明が主文とほぼ同じでないか"
+ ],
+ "summary_ja": "C0003 は不採用、C0002 と C0027 は保留。3件とも、このままでは採用を保てない。",
+ "results": [
+  {
+   "id": "C0003",
+   "verdict": "reject",
+   "reason_ja": "決まり1で崩れる。事前分布も反発の項も持たず、対象と周囲の細胞集団が引き算で抑え合うだけの模型が、法則をほぼそのまま出す。候補は『周辺抑制は JND の2乗の比に従わない』と書いているが、誤りだった。私の前回の採用判定も、この模型を試しておらず誤りだった。",
+   "rule1_ja": {
+    "model": "r_t = g_t f(θ−T) − w g_s k(θ−S)、周囲も対称。g は入力の強さ、雑音の大きさは一定。相手から受ける歪みは w g_s/g_t に比例し、JND は 1/g に比例する。したがって比は JND_t²/JND_s² になる。",
+    "results": [
+     "周囲の JND が約2倍: 比は1.00から0.251へ(法則は約1/4)。周囲の歪みは0.271から0.540へ増える",
+     "対象の JND が約2倍: 比は3.99",
+     "p の当てはめは1.93",
+     "周囲を1個から8個にすると、対象の歪みは0.27から2.14へ増え、周囲1個あたりは0.271のまま",
+     "JND²で割った二つの歪みの差は0.015以下(それぞれの項は0.10〜0.34)で、ほぼ釣り合う"
+    ],
+    "meaning": "予測1・3と予測2の比の部分、棄却条件のすべてで、本案と区別できない。当たっても『精度に応じて配分される関係の調整』とは言えない。捨てられるのは周囲が動かない一方向の説だけだが、周囲が動くこと自体は Kingdom ら(2024)がすでに報告している。",
+    "caveat": "同じ形になるのは、雑音が一定で抑制が引き算のとき。割り算の抑制や別の雑音では p が変わりうる(今回は計算していない)。JND は一つの刺激だけを出して測った値。",
+    "calc": [
+     "candidates/calc/recheck/c0003_inhibition.py",
+     "candidates/calc/recheck/c0003_inhibition.txt"
+    ]
+   },
+   "rule2_ja": [
+    {
+     "source": "Kingdom, Yakobi & Wang (2024), doi:10.1167/jov.24.4.24",
+     "read": "本文(該当部分)",
+     "author_explanation": "channels in the surround inhibiting those of the test(傾き錯視になぞらえた一つの案。著者は慎重で、不確かさが効くかは不明としている)",
+     "comparison_ja": "主文とは同じでない。ただし、著者が挙げる抑制の考えの一つの形が、上の模型で主文の法則を出す。"
+    },
+    {
+     "source": "Penaloza et al. (2024), doi:10.1038/s41598-024-78820-6",
+     "read": "要旨のみ(Europe PMC が時間切れと500、Nature が503。本文は公開だが今回は取れなかった)",
+     "author_explanation": "Both findings were predicted by the model(階層的な因果推論。まとまりから分離への移り変わりが感覚の不確かさで動く)",
+     "comparison_ja": "要旨の範囲では、二つの歪みの配分には触れていない。本文は未確認。"
+    }
+   ],
+   "new_lead_ja": "Chetverikov & Hansmann-Roth (2026) eLife RP111380『Noise in Competing Representations Determines the Direction of Memory Biases』。検索結果の要約だけで未確認。雑音の多い項目は反発し、少ない項目は引き寄せられるとする。色の記憶の研究だが、二つの項目の雑音の比で歪みが決まる点が近い。",
+   "what_would_change_ja": "抑え合う模型と違う予測が見つかれば、新しい候補として出し直せる。今の測定(歪みの比と JND)だけでは分けられない。"
+  },
+  {
+   "id": "C0002",
+   "verdict": "hold",
+   "reason_ja": "決まり1で、中心の論理に穴が見つかった。『比べる相手によらない値を持つモデルは必ず C と A も五分五分』は、値が試行ごとに揺れない(または揺れの分布が左右対称の)場合にしか成り立たない。層の見え方が時々入れ替わるだけの、一枚の地図のモデルでもずれが出る。アイデアは独自で、測り方を足せば直せる見込みがあるので、不採用でなく保留とする。",
+   "rule1_ja": {
+    "model": "毎試行、頭の中には一枚の地図しかない。設計の図2で、ある割合の試行では A の暗い膜が見えて A が h だけ明るくなり、別の試行では C のもやが見えて C が h だけ暗くなる。五分五分の点は分布の中央値なので、足し合わせても一周で0にならない。",
+    "results": [
+     "h=3 JND・割合0.35ずつ・同時には起きない: A=B、B=C が正確に五分五分でも P(C>A)=0.318、S=−0.473(判定線は0.126)",
+     "h=2 では S=−0.218、二つが独立で h=3 なら −0.209",
+     "h=1 以下、または入れ替わりが1割なら、S は0.034以下で判定線に届かない",
+     "B だけが二通りに入れ替わる場合も、隔たりが3 JND 以上なら S は0.2を超えうる。ただし合わせの行き着く向きが人ごとにばらつけば、集団では打ち消し合う"
+    ],
+    "meaning": "枠が一つの統制では入れ替わりが起きないので、統制との差も説明できてしまう。今の設計で当たっても『比べる相手によらない値』のモデルを種類ごと捨てることはできない。なお、大きく(2〜3 JND 以上)頻繁な入れ替わりが必要で、実際に起きているかは不明。",
+    "other_rivals": "注意で値が変わる説は、候補自身が残ると認めている。答えの基準が組で変わる説は、指示どおり答えない人がいれば残る。",
+    "calc": [
+     "candidates/calc/recheck/c0002_one_map.py",
+     "candidates/calc/recheck/c0002_one_map.txt"
+    ]
+   },
+   "rule2_ja": [
+    {
+     "source": "Koenderink, van Doorn & Wagemans (2015), doi:10.1177/2041669515615713",
+     "read": "本文(序論の一部・考察・結論)",
+     "author_explanation": "It is piecewise with the segmentation being similar to a distribution of \"natural districts\"",
+     "comparison_ja": "『一枚の地図ではない』という考えは同じ。理由は、起伏が丘ごとに区切られ、別の丘どうしは比べにくいこと。枠が組ごとに違うと五分五分の三つ組が一周で閉じない、とは書いていないので、主文とほぼ同じとは言えない。不可能図形(奥行き)の部分の新しさは小さくなる。"
+    },
+    {
+     "source": "同上(序論。先行研究の紹介)",
+     "read": "本文",
+     "author_explanation": "Local measurements are apparently constrained by the mind such as to be compatible with a global surface",
+     "comparison_ja": "面の傾きの測定では一枚の面に収まったという、本案に不利な先例。候補に書かれていない。"
+    },
+    {
+     "source": "Cervantes & Dzhafarov (2020), doi:10.3390/e22090981",
+     "read": "本文(序論・知覚に触れた箇所・付録の一部)",
+     "author_explanation": "We make no assumptions as to how an impossible figure is perceived",
+     "comparison_ja": "図形の記述の数学で、見え方の主張ではない。重ならない。あいまい図形の知覚に同じ分析を使った研究が文献7として引かれており、次に確かめる必要がある(未読)。"
+    },
+    {
+     "source": "Dzhafarov & Perry (2014), doi:10.3758/s13414-014-0711-6",
+     "read": "本文(前回確認)",
+     "author_explanation": "For any three OAs ... one can choose b(2) and c(3) ... such that any two of these stimuli match each other(OA=観察領域)",
+     "comparison_ja": "場所が違っても、三つを互いに合うように選べるという性質。本案は、枠が組ごとに違うとこれが破れるという主張に当たる。著者はこの性質を、合わせの定義が満たすべき望ましい条件として述べており、破れる場合の説明はしていない。"
+    },
+    {
+     "source": "Switkes & Crognale (1999), doi:10.1016/s0042-6989(98)00219-3",
+     "read": "要旨のみ(公開の本文は見つからなかった)",
+     "author_explanation": "the pairwise contrast matches exhibit the properties of homogeneity and transitivity",
+     "comparison_ja": "枠のない場合の推移性で、統制に当たる。"
+    }
+   ],
+   "required_changes_ja": [
+    "主張を『揺れも含めて、一枚の地図では説明できない』と言える測り方に変える。例: 一回の試行で三つの順位を同時に答えさせる、毎試行どの層が見えたかも答えさせて見え方ごとに分ける、選択率の曲線の形で二通りの混じりを調べる",
+    "その測り方で、値が揺れる一枚の地図のモデルと予測が分かれることを、計算で先に示す",
+    "significance の『種類ごと成り立たなくなり』を、上が済むまで弱める",
+    "Koenderink らの不利な先例を書き足す"
+   ]
+  },
+  {
+   "id": "C0027",
+   "verdict": "hold",
+   "reason_ja": "決まり2の手続きを満たしていない。出発点の Kaneko ら(2017)を要旨しか読めておらず(掲載誌は以前にアクセスを拒んだため、再び送っていない)、要旨の時点で主文の前半と近い。主文の後半(個人差の順位が短い提示でそろう)と同じ説明は、読めた範囲では見つからなかった。本文を読むまで、計算や実験の時間は使わないのがよい。",
+   "rule1_ja": {
+    "named_rivals": "設計は、雑音・見えやすさ・残像・答えの偏りを、条件C・D、中立の周り、測定誤差を含めた除去で分けており、よくできている。名指しした説が同じ結果をすべて出す道は見つからなかった。",
+    "remaining_rival": "短い光への反応の強さ(時間のまとめ方)だけに共通の個人差があり、対比の仕組みは錯視ごとに別、という説。10ミリ秒の相関は上がる。弁別閾がその個人差を一部しか映さなければ、除去の後にも相関が残る。",
+    "results": [
+     "手計算: 真の相関0.5がすべてこの個人差によるとき、除去後の相関は (0.5−0.5c)/(1−0.5c)。c は、この個人差が弁別閾の真の分散に占める割合。c=0.5 で0.33、c=0.3 で0.41(予測3の線0.4を超える)"
+    ],
+    "meaning": "主な棄却条件(相関の差)だけでは、この説と区別できない。予測3も c が小さいと区別できない。主文の『順位がそろう』は残るが、『その後の修正が錯視ごとに違うから』とは言えなくなる。"
+   },
+   "rule2_ja": [
+    {
+     "source": "Kaneko, Anstis & Kuriki (2017), doi:10.1167/17.4.7",
+     "read": "要旨のみ",
+     "author_explanation": "The similar temporal dynamics for simultaneous contrast across visual features suggest common underlying principles",
+     "comparison_ja": "『はじめの反応は属性をまたいで似る』に近い。違いは、平均値の話で、個人差や錯視ごとの後の修正には要旨で触れていないこと。本文の考察にあるかは不明。"
+    },
+    {
+     "source": "Kaneko et al. (2018), doi:10.1177/2041669518800507",
+     "read": "本文(序論の一部と総合考察)",
+     "author_explanation": "there are separate fast and slow temporal processes underlying simultaneous contrast for brightness and color",
+     "comparison_ja": "速い過程と遅い過程を個人差で分ける、という枠組みは著者のもの。速い過程が属性の間で共通、遅い過程が属性ごとに別、とは書いていない。逆に、明るさの増分と減分は速い過程でも別の因子だと結論しており、本案に不利。"
+    },
+    {
+     "source": "Bosten & Mollon (2010), doi:10.1016/j.visres.2010.05.012",
+     "read": "本文(考察)",
+     "author_explanation": "operating parameters of neural mechanisms that are essentially similar(仕組みが似ていても、その値は次元ごとに別に決まりうる)",
+     "comparison_ja": "主文の弱点を突く説明。仕組みや時間経過が似ていても、個人差の順位がそろうとは限らない。主文の『似ており、…だから』は、この一段が飛んでいる。"
+    }
+   ],
+   "required_changes_ja": [
+    "Kaneko ら(2017)の考察を、購読のある人に読んでもらう。『短い提示は共通、長い提示は属性ごと』とあれば不採用",
+    "理由づけに『似た仕組みでも個人差は独立でありうる』(Bosten & Mollon)を書き、共通の個人差を仮定していると明記する",
+    "短い光への反応の強さの個人差を、対比と無関係な課題(例: 時間の足し合わせ)で直接測り、除いても残ることを条件にする"
+   ]
+  }
+ ],
+ "access_log_ja": [
+  "Penaloza 2024: Europe PMC は時間切れと500、Nature は503。そこで止めた",
+  "Switkes & Crognale 1999: 公開の本文なし",
+  "Kaneko 2017: 掲載誌は以前403のため、送っていない",
+  "eLife RP111380: 取得した頁に本文がなかった"
+ ],
+ "not_changed_ja": "候補・審査・設計・references.csv は変えていない。eLife RP111380 は references.csv に未登録。"
+}

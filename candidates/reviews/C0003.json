@@ -1,39 +1,40 @@
 {
- "id": "C0003",
- "verdict": "accept",
- "novelty_ja": "「二つの歪みの比は分散の比に等しい」という法則も、周囲だけをあいまいにして比を測る実験も見つからなかった。互いに反発すること自体は既知。",
- "nearest_prior": [
-  {
-   "citation": "Kingdom FAA, Yakobi Y, Wang XC (2024). Stereoscopic slant contrast revisited. Journal of vision.",
-   "url": "https://doi.org/10.1167/jov.24.4.24",
-   "difference_ja": "両眼視差の傾き対比で、対象から周囲への弱い逆向きの効果を示した。精度を変えて比を調べてはいない。不確かさが効くかどうかは「まだ不明」と書いている。本文の該当箇所を確認。",
-   "verified": true
-  },
-  {
-   "citation": "Mareschal I, Morgan MJ, Solomon JA (2010). Cortical distance determines whether flankers cause crowding or the tilt illusion. Journal of vision.",
-   "url": "https://doi.org/10.1167/10.8.13",
-   "difference_ja": "傾き錯視で偏りと閾を同時に得たが、周囲の歪みは測っていない。本文を確認。",
-   "verified": true
-  },
-  {
-   "citation": "Penaloza B, Shivkumar S, Lengyel G, DeAngelis GC, Haefner RM (2024). Causal inference predicts the transition from integration to segmentation in motion perception. Scientific Reports.",
-   "url": "https://doi.org/10.1038/s41598-024-78820-6",
-   "difference_ja": "運動で、まとまりから分離への移り変わりが感覚の不確かさで動くことを示した。二つの歪みの配分は扱わない。要旨だけを確認。",
-   "verified": true
-  }
- ],
- "search_queries": [
-  "Europe PMC: TITLE_ABS:(\"mutual\" OR \"reciprocal\" OR \"bidirectional\") AND TITLE_ABS:(\"tilt illusion\" OR \"Ebbinghaus\" OR \"simultaneous contrast\" OR \"size illusion\")",
-  "Europe PMC: TITLE_ABS:(\"illusion\" AND inducer* AND \"perceived size of the\") AND TITLE_ABS:(inducers) AND TITLE_ABS:(both)",
-  "Europe PMC: TITLE_ABS:(\"precision\" OR reliability) AND TITLE_ABS:(\"induced motion\" OR \"tilt illusion\" OR \"center-surround\") AND TITLE_ABS:(relative AND bayesian)",
-  "Europe PMC: TITLE_ABS:(\"Ebbinghaus\" OR \"Delboeuf\") AND TITLE_ABS:(\"outer circle\" OR \"surrounding circle\" OR \"context circles\" OR \"inducers\") AND TITLE_ABS:(underestimat* OR overestimat*)",
-  "Europe PMC: TITLE_ABS:(\"induced motion\" AND (inducer OR frame) AND (reciprocal OR \"relative motion\")) AND TITLE_ABS:(vision OR visual OR perceived)",
-  "Web: target and inducer mutual repulsion both perceived orientations or sizes biased, reliability of target and surround determines magnitude of bias",
-  "Europe PMC: TITLE_ABS:((\"direction repulsion\" OR \"motion repulsion\") AND (asymmetr* OR mutual OR both))",
-  "Europe PMC: TITLE_ABS:((\"coupling prior\" OR \"interaction prior\") AND (bias OR reliab*) AND (visual OR multisensory))",
-  "Web: target surround mutual repulsion precision weighted Bayesian joint estimation coupling prior"
- ],
- "counterexamples_ja": "争点の判定: 著者が正しい。導出をたどると、対象の歪みは σt²V′、周囲の歪みは −σs²V′ で、比だけが V によらない。対象の JND を上げても、V′ が一定なら周囲の歪みは変わらない。私が前回求めた棄却条件は法則から出てこないので、取り下げる。新しい主条件(周囲の JND を上げると周囲の歪みが増える)も確かめた。V′ が差とともに弱まる場合は、差が広がった分だけ V′ が下がるので、周囲の歪みは必ず増える。弱まらない場合も増える。残る弱点は次の三つ。(1) 測った JND が、歪みを配る段階の分散と同じだという仮定。(2) 雑音は反発を同化に変えることがある。反発が弱まれば V 自体が変わり、周囲の歪みが増えないこともありうる。(3) Kingdom らの周囲の歪みは弱く、1人ではほとんど見えない。",
- "importance": 4,
- "required_changes_ja": "採用。実験の前に、雑音で同化に変わらない範囲を予備実験で決め、その範囲を先に固定しておくこと。範囲の外の結果を後から除いてはならない。"
+  "id": "C0003",
+  "verdict": "reject",
+  "novelty_ja": "「二つの歪みの比は分散の比に等しい」という法則も、周囲だけをあいまいにして比を測る実験も見つからなかった。互いに反発すること自体は既知。",
+  "nearest_prior": [
+    {
+      "citation": "Kingdom FAA, Yakobi Y, Wang XC (2024). Stereoscopic slant contrast revisited. Journal of vision.",
+      "url": "https://doi.org/10.1167/jov.24.4.24",
+      "difference_ja": "両眼視差の傾き対比で、対象から周囲への弱い逆向きの効果を示した。精度を変えて比を調べてはいない。不確かさが効くかどうかは「まだ不明」と書いている。本文の該当箇所を確認。",
+      "verified": true
+    },
+    {
+      "citation": "Mareschal I, Morgan MJ, Solomon JA (2010). Cortical distance determines whether flankers cause crowding or the tilt illusion. Journal of vision.",
+      "url": "https://doi.org/10.1167/10.8.13",
+      "difference_ja": "傾き錯視で偏りと閾を同時に得たが、周囲の歪みは測っていない。本文を確認。",
+      "verified": true
+    },
+    {
+      "citation": "Penaloza B, Shivkumar S, Lengyel G, DeAngelis GC, Haefner RM (2024). Causal inference predicts the transition from integration to segmentation in motion perception. Scientific Reports.",
+      "url": "https://doi.org/10.1038/s41598-024-78820-6",
+      "difference_ja": "運動で、まとまりから分離への移り変わりが感覚の不確かさで動くことを示した。二つの歪みの配分は扱わない。要旨だけを確認。",
+      "verified": true
+    }
+  ],
+  "search_queries": [
+    "Europe PMC: TITLE_ABS:(\"mutual\" OR \"reciprocal\" OR \"bidirectional\") AND TITLE_ABS:(\"tilt illusion\" OR \"Ebbinghaus\" OR \"simultaneous contrast\" OR \"size illusion\")",
+    "Europe PMC: TITLE_ABS:(\"illusion\" AND inducer* AND \"perceived size of the\") AND TITLE_ABS:(inducers) AND TITLE_ABS:(both)",
+    "Europe PMC: TITLE_ABS:(\"precision\" OR reliability) AND TITLE_ABS:(\"induced motion\" OR \"tilt illusion\" OR \"center-surround\") AND TITLE_ABS:(relative AND bayesian)",
+    "Europe PMC: TITLE_ABS:(\"Ebbinghaus\" OR \"Delboeuf\") AND TITLE_ABS:(\"outer circle\" OR \"surrounding circle\" OR \"context circles\" OR \"inducers\") AND TITLE_ABS:(underestimat* OR overestimat*)",
+    "Europe PMC: TITLE_ABS:(\"induced motion\" AND (inducer OR frame) AND (reciprocal OR \"relative motion\")) AND TITLE_ABS:(vision OR visual OR perceived)",
+    "Web: target and inducer mutual repulsion both perceived orientations or sizes biased, reliability of target and surround determines magnitude of bias",
+    "Europe PMC: TITLE_ABS:((\"direction repulsion\" OR \"motion repulsion\") AND (asymmetr* OR mutual OR both))",
+    "Europe PMC: TITLE_ABS:((\"coupling prior\" OR \"interaction prior\") AND (bias OR reliab*) AND (visual OR multisensory))",
+    "Web: target surround mutual repulsion precision weighted Bayesian joint estimation coupling prior"
+  ],
+  "counterexamples_ja": "争点の判定: 著者が正しい。導出をたどると、対象の歪みは σt²V′、周囲の歪みは −σs²V′ で、比だけが V によらない。対象の JND を上げても、V′ が一定なら周囲の歪みは変わらない。私が前回求めた棄却条件は法則から出てこないので、取り下げる。新しい主条件(周囲の JND を上げると周囲の歪みが増える)も確かめた。V′ が差とともに弱まる場合は、差が広がった分だけ V′ が下がるので、周囲の歪みは必ず増える。弱まらない場合も増える。残る弱点は次の三つ。(1) 測った JND が、歪みを配る段階の分散と同じだという仮定。(2) 雑音は反発を同化に変えることがある。反発が弱まれば V 自体が変わり、周囲の歪みが増えないこともありうる。(3) Kingdom らの周囲の歪みは弱く、1人ではほとんど見えない。",
+  "importance": 4,
+  "required_changes_ja": "採用。実験の前に、雑音で同化に変わらない範囲を予備実験で決め、その範囲を先に固定しておくこと。範囲の外の結果を後から除いてはならない。",
+  "recheck_ja": "2026-12-24 の点検(recheck_20261224.json)で不採用に変更。引き算で抑え合うだけの模型が同じ法則を出す。メインも手計算と別の計算で確認。採用時の審査は candidates/history/C0003_review_accepted.json。"
 }
