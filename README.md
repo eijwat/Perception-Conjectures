@@ -22,7 +22,7 @@ AI による知覚法則の自律的発見。[Claude Conjectures](https://www.an
 不採用 23、取り下げ 10。理由は `candidates/reviews/` と各候補の `revision_note_ja` にあります。
 
 ## 中身
-- `docs/protocol.md` 進め方と採用の条件 ・ `docs/theory_map.md` 既存理論 ・ `docs/open_puzzles.md` 未解決の謎 ・ `docs/findings.md` 確かめたこと
+- `HOWTO.md` 仮説の見つけ方 ・ `docs/protocol.md` 採用の条件と細かい決まり ・ `docs/theory_map.md` 既存理論 ・ `docs/open_puzzles.md` 未解決の謎 ・ `docs/findings.md` 確かめたこと
 - `candidates/` 候補、審査、設計 ・ `tools/` 刺激、モデル、検出力の道具 ・ `analysis/` 解析
 - 錯視画像のもと: [illusion-image-index](https://github.com/eijwat/illusion-image-index)(画像はここには入れていません)
 
