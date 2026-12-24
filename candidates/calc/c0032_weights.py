@@ -21,3 +21,26 @@ if __name__=="__main__":
     for nm,R in(("段差だけ",step),("明暗を分けてから(2乗)",split),("明暗を分けてから(1乗)",lambda s:split(s,1)),("T4型の簡略版",t4)):
         print(nm)
         for q,s in F.items(): print("   ",q,[round(float((a*R(s)+b*R(-s))/(a+b)),3) for a,b in W])
+    # ---- 仮定をゆるめる: 順応なし / 明へ順応 / 暗へ順応 の打ち消しの速さ。値は順応なしののこぎり波を1とする。弱まり30%などは例
+    B=lambda s,w,n=n: np.real(np.fft.ifft(np.fft.fft(s)*np.exp(-2*(np.pi*np.fft.fftfreq(n)*w)**2)))
+    def det(w,p,lag):                          # w=ぼかし, p=べき, lag=縁の幅
+        def R(s): z=pos(B(s,w)); d=np.roll(z,-lag)-np.roll(z,lag); return (pos(d)**p).sum()-(pos(-d)**p).sum()
+        g=(pos(np.roll(pos(B(img([0,1]),w)),-lag)-np.roll(pos(B(img([0,1]),w)),lag))**p).sum()   # 実際の動きへの反応の代わり: 白黒の縁
+        return lambda s:R(s)/g
+    def run(nm,ch,ad,stat=1.):
+        """ch: [(明の検出器,暗の検出器,wL,wD)], ad: 順応ごとの、各チャンネルの(明,暗)の倍率, stat: 順応時に静止図への反応だけを弱める倍率"""
+        def v(s,a,m):
+            num=sum(wL*a[i][0]*L(s)+wD*a[i][1]*D(-s) for i,(L,D,wL,wD) in enumerate(ch)); return m*num/sum(wL*a[i][0]+wD*a[i][1] for i,(L,D,wL,wD) in enumerate(ch))
+        one=[(1,1)]*len(ch); T={q:np.array([v(F[q],one,1),v(F[q],ad[0],stat),v(F[q],ad[1],stat)]) for q in("のこぎり","つり合いS")}
+        z=T["のこぎり"][0]; T={q:t/z for q,t in T.items()}; S_,H_=T["つり合いS"],T["のこぎり"]
+        print(f"  {nm:34s} のこぎり {np.round(H_,2)}  つり合い(順応なし=1) {np.round(S_/S_[0],3)}  D_S/D_のこぎり={(S_[1]-S_[2])/(H_[1]-H_[2]):+.2f}")
+    print("仮定をゆるめた場合 [順応なし, 明へ順応, 暗へ順応]")
+    f1=det(1.5,2,3); one_=[[(.7,1)],[(1,.7)]]
+    run("正確な鏡",[(f1,f1,1.2,.8)],one_)
+    for nm,D in(("暗のべき 2->2.5",det(1.5,2.5,3)),("暗のべき 2->1.5",det(1.5,1.5,3)),("暗のぼかし 1.5->2.5",det(2.5,2,3)),("暗の縁の幅 3->5",det(1.5,2,5))): run("鏡を破る: "+nm,[(f1,D,1.2,.8)],one_)
+    run("交差順応(両方とも弱まる)",[(f1,f1,1.2,.8)],[[(.6,.8)],[(.8,.6)]])
+    run("+静止図への反応だけ弱まる(0.5倍)",[(f1,f1,1.2,.8)],one_,.5)
+    c1=det(1.5,.4,3)                              # 緩やかな勾配によく反応する検出器(のこぎり波での符号が逆になる)
+    print("  勾配型の検出器の符号: のこぎり %.2f、縁型 %.2f"%(c1(F["のこぎり"]),f1(F["のこぎり"])))
+    for wd in((1.,1.),(1.2,.8),(.8,1.2)):
+        run("+勾配型を足す 重み%s"%(wd,),[(f1,f1,1.3,.7),(c1,c1)+wd],[[(.6,1),(1,1)],[(1,.95),(1,.5)]])
