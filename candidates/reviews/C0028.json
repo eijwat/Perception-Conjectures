@@ -1,12 +1,12 @@
 {
  "id": "C0028",
- "verdict": "revise",
- "novelty_ja": "【暫定】重なりと光の違いを4条件の学習で切り分ける案は見つからなかった。「細い層を混ぜて学習させるとホワイト錯視が出る」という出発点は Corney & Lotto(2007)のもの。",
+ "verdict": "reject",
+ "novelty_ja": "細い帯で「面の重なり」と「光の違い」を別々に操作した網の実験は、やり直した検索でも見つからなかった。ただし、効くのは照明の独立だという考えは、Corney & Lotto(2007)が本文ですでに述べている。新しいのは、その説明を実験で切り分け、重なりなしでも足りると確かめたことに限られる。確かめる仕事としては良いが、「いままでになかった仮説」とは言いにくい。",
  "nearest_prior": [
   {
    "citation": "Corney D, Lotto RB (2007). What are lightness illusions and why do we see them?. PLoS computational biology.",
    "url": "https://doi.org/10.1371/journal.pcbi.0030180",
-   "difference_ja": "面も光も別の細い帯を混ぜた学習でだけホワイト錯視が出た。二つの要因は分けていない。本文を確認。",
+   "difference_ja": "面も光も別の細い帯を混ぜた学習でだけホワイト錯視が出た。二つの要因を実験で分けてはいない。しかし本文の「White's Illusion」の節で、理由を「奥行きの面ごとに照明が独立なので、網は、標的と同じ面にない所からの情報を無視することを学んだ」と、すでに照明の独立で説明している。また、網が奥行きや接合部の手がかりを使っているとは考えにくいとも書いている。本案の結果は、この説明から予想される向きである。増えたのは、面の重なりをなくしても足りるという実験での切り分け。本文を確認(前回の審査で私はこの一節を見落としていた)。",
    "verified": true
   },
   {
@@ -20,6 +20,12 @@
    "url": "https://doi.org/10.1167/15.11.14",
    "difference_ja": "縞に垂直な縁への順応がホワイト錯視を消す。学習の話ではない。要旨だけを確認。",
    "verified": true
+  },
+  {
+   "citation": "Linnell KJ, Bremner AJ, Caparos S, Davidoff J, de Fockert JW (2018). Urban experience alters lightness perception.",
+   "url": "https://doi.org/10.1037/xhp0000498",
+   "difference_ja": "【候補は挙げていない】人の経験とホワイト錯視を直接結ぶ研究。伝統的な暮らしのヒンバの人は、都市のヒンバや欧米の人より、同時対比が強く、ホワイト錯視が弱かった。著者らは都市の経験が場面全体をまとめる傾向を育てるためとし、光の違いは扱わない。人についての予想を立て直すなら、まず比べるべき先例。要旨だけを確認。",
+   "verified": true
   }
  ],
  "search_queries": [
@@ -29,9 +35,14 @@
   "Web: intrinsic image decomposition neural network lightness illusions White's effect assimilation not reproduced CNN denoising",
   "Web: deep CNN trained to infer reflectance deceived by mid-level lightness illusions White's illusion checkerboard assimilation VSS abstract",
   "Web: newly sighted children lightness simultaneous contrast White's illusion after cataract surgery; infants White's effect; animals",
-  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND (occlusion OR \"thin\" OR shadow) AND (network* OR \"natural scenes\" OR statistics) AND (White* OR assimilation))"
+  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND (occlusion OR \"thin\" OR shadow) AND (network* OR \"natural scenes\" OR statistics) AND (White* OR assimilation))",
+  "Europe PMC: TITLE_ABS:((lightness OR reflectance OR brightness) AND (\"neural network\" OR \"neural networks\" OR \"deep network\") AND (illusion OR illusions) AND (White* OR assimilation OR contrast))",
+  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND illusion AND (shadow OR shadows OR illumination) AND (trained OR training) AND network*)",
+  "Europe PMC: TITLE_ABS:(\"White's illusion\" OR \"White's effect\" OR \"White illusion\")",
+  "Web: neural network trained on shadows cast illumination edges reflectance estimation White's illusion assimilation emerges, separating occlusion from illumination difference",
+  "Web: training images statistics determine White's illusion direction in artificial neural network lightness ablation scenes cast shadows transparency layers"
  ],
- "counterexamples_ja": "【暫定】数値、計算の記録、錯視の値は見ていない。論理だけの指摘。(1) 主文の主語は「視覚」だが、棄却条件は網の計算だけで、人の資料では捨てられない。著者自身も「網の結果は人の知覚の証拠ではない」と書いている。(2) 帯だけ光が違えば、隣の面は光を知る手がかりにならない。それを網が学ぶことは半ば当然なので、大事なのは、学習していないホワイト図形で人の向きに動くかどうか。(3) (a)だけが動けば Corney & Lotto の結論に戻り、新しさはほぼ消える。その場合に主張を狭めて残すことは認められない。(4) 予備の結果を見てから主張を変えたので、判定は先に固定した本実験だけで行う。",
- "importance": 4,
- "required_changes_ja": "直す点は一つ。主文を「場面から面の色を推定することを学ぶ網では」に限るか、人で捨てられる条件(例: 開眼した人の比較、または大人に細い影の場面を見せて前後を比べる実験)を棄却条件に加える。そのうえで、本実験で(a)と(c)の両方が(b)を上回り、二種類以上の網でそろったときだけ採用する。(a)だけ、または(c)だけなら不採用とし、狭めた主張は新しい候補として審査し直す。"
+ "counterexamples_ja": "【決め手】(1) 主文は Corney & Lotto(2007)の説明から出てくる(nearest_prior を参照)。(2) 主文は、計画を固定した二つの実験でもう確かめ終わっている。「検証を待つ予想」として残るのは人についての三つ目の予想だけだが、これは主文から切り離されており、支えもない。(3) 重なり(T接合)で説明する説は人についての説なので、人を語らないこの主文では変わらない。\n【前回の条件】(a)と光だけの両方が(b)を上回り、固定した二つの作りの網でそろった。条件は満たした。仮説AIの2層の網(12種)は +0.050 [−0.007, +0.106] で、効果があるともないとも言えず、反証ではない。採用の条件から外すことも追試の前に決めてあり、問題ない。満たしたのは「採用するなら最低限必要な条件」で、新しさと重要度の判断は別である。\n【書き直し】結果を見た後の都合のよい狭めではない。予想1・2と棄却条件は第2版と一字も違わず、「(a)と(c)が同じくらい寄る: 光の違いで足りる」の分岐の内側にある。仕組みと「同時対比には要らない」を外したのは弱めたもので、正直である。ただし「どこまで動くかは網による」は結果の後に加わった。\n【対立する説の計算】1層の小さな網で、新しい18種を使って私が試した(探索的。固定した計画ではない。9種のホワイト図形の平均について、帯なしとの差、±は95%区間の幅の半分)。細い帯の影 +0.107±0.014。同じ割合を覆う四角い影(5〜10画素)+0.005±0.010。まっすぐな境目が一本の大きな影 +0.009±0.011。太い帯の影(7〜10画素)+0.029±0.008。\n・「どんな局所の影でも同じ」説は、この網では外れた。細さが要るらしい。これは候補がまだ書いていない、いちばん新しい部分である。\n・「課題の難しさ」説も、主な説明にはならない。四角い影は R² の低下がほぼ同じ(−0.009、細い帯は −0.012)でも動かない。画像の雑音で R² を0.14も下げても +0.037±0.026 だった。ただし、最初の実験の主な図(幅2・高さ4)だけなら、雑音でも +0.076〜+0.163 動き、細い帯の +0.098 と並ぶ。一つの図だけを証拠にしてはいけない。\n・「画素の大きさと帯の幅の一致」説は残る。学習の帯は1〜4画素、図形の縞は2〜4画素で、太い帯では効果が約4分の1になった。縞の幅も合わせて変えないと、「細さ」なのか「同じ幅」なのか分からない。畳み込みの網では、どれも試していない。\n【チェッカーボードと同時対比】今の狭い主文には致命的でない。主文はどちらも約束していない。ただし重要度は下げる。同化の錯視をまとめられず、畳み込みの網では大きさ6の同時対比が 0.385 から 0.121 に減るので、人の見え方の全体に近づいたとは言えない。",
+ "importance": 2,
+ "required_changes_ja": "不採用。実験は丁寧で、結果は正しいと見ている。落とす理由は質の悪さではなく、主文が既にある説明の確認にとどまり、もう予想ではないこと。網の結果は「確かめたこと」として、カタログとは別に残す価値がある。\n新しい候補にするなら、まだ答えの出ていない問いを主文にする。\n(a) 「効くのは光の違い一般ではなく、縞と同じくらいの幅の、細い光の違いである」。学習の帯の幅と図形の縞の幅を独立に変え、効果が幅の一致で決まるのか、絶対の細さで決まるのかを、固定した計画と二種類の作りの網で分ける。私の18種の計算は、着想の元として開示する。\n(b) 重要度には、人で捨てられる予想が要る。例: 大人に、細い影の多い場面と、同じ量の四角い影の場面で反射率を当てる訓練をさせ、前後でホワイト錯視の変化を比べる。どちらでも変わらなければ捨てる。"
 }
