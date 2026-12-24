@@ -1,0 +1,40 @@
+{
+ "id": "C0019",
+ "verdict": "accept",
+ "novelty_ja": "錯視の量で、人に固有の場所のばらつきを人の間のばらつきと比べ、「同じかそれ以上」と主張したもの、同じ場所での錯視どうしの一致を予測したものは見つからなかった。場所ごとの偏りが人に固有であること自体は、大きさの判断で既に示されている。新しさは広くない。",
+ "nearest_prior": [
+  {
+   "citation": "Moutsiana C, de Haas B, Papageorgiou A, van Dijk JA, Balraj A, Greenwood JA et al (2016). Cortical idiosyncrasies predict the perception of object size. Nature Communications.",
+   "url": "https://doi.org/10.1038/ncomms12110",
+   "difference_ja": "大きさの偏りが場所ごとに人に固有で、1〜2年後も安定することを示した(行動13人、脳計測10人)。デルブーフ図形も測ったが、V1 の受容野との関係を調べるためで、人の分散と場所の分散の比は主題にしていない。本文の主要部を確認。補足資料は見ていない。",
+   "verified": true
+  },
+  {
+   "citation": "Finlayson NJ, Papageorgiou A, Schwarzkopf DS (2017). A new method for mapping perceptual biases across visual space. Journal of vision.",
+   "url": "https://doi.org/10.1167/17.9.5",
+   "difference_ja": "エビングハウス錯視を4か所で測った(5人)。二つの測り方の一致は、同じ人の中の場所のパターンで r=0.56、人どうしの平均で r=0.10。本案の向きを支持する小さな先例。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Wang Z, Murai Y, Whitney D (2020). Idiosyncratic perception: a link between acuity, perceived position and apparent size. Proceedings. Biological sciences.",
+   "url": "https://doi.org/10.1098/rspb.2020.0825",
+   "difference_ja": "位置の感じ方のゆがみが場所ごとに人に固有で、視力や見かけの大きさと結びつく。錯視は測っていない。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(illusion AND (\"visual field\" OR location OR locations) AND (\"individual differences\" OR idiosyncratic OR within-observer))",
+  "Europe PMC: TITLE_ABS:(idiosyncratic AND bias* AND (\"visual field\" OR location*) AND (perceived OR perception)) ",
+  "Europe PMC: TITLE_ABS:((\"tilt illusion\" OR \"Ebbinghaus\" OR \"size illusion\" OR \"simultaneous contrast\") AND (\"visual field\" OR \"polar angle\" OR meridian OR asymmetr*))",
+  "Europe PMC: TITLE:(\"mapping perceptual biases\" OR \"perceptual biases across visual space\")",
+  "Web: individual differences visual illusions vary with visual field location within observer variance Ebbinghaus tilt illusion",
+  "Web: tilt illusion or size illusion individual differences across visual field quadrants same location correlation",
+  "Web: Balraj Greenwood Schwarzkopf heterogeneity size judgments across visual field perceptual fingerprint isoeccentric",
+  "Europe PMC: TITLE_ABS:((\"individual differences\") AND (\"visual field\" OR \"visual field locations\") AND (illusion OR \"perceptual bias\" OR \"perceptual biases\" OR appearance) AND (idiosyncratic OR heterogene*))",
+  "Europe PMC: AUTH:\"Schwarzkopf DS\" AND TITLE_ABS:(illusion AND (location OR \"visual field\"))",
+  "Web: Ebbinghaus Ponzo illusion strength visual field locations within observers test-retest idiosyncratic"
+ ],
+ "counterexamples_ja": "前回求めた四点はすべて直っている。残る弱点は次の三つ。(1) 専門家には「場所ごとの指紋は既に分かっている」と言われうる。守れるのは、分散の比が1以上という大胆な数字と、錯視どうしの一致の部分。(2) 本当の比が0.6倍だと、棄却できる確率は約60%しかない。(3) 固視して周辺で測った場合に限る主張で、ふだんの見え方での弱い相関は説明しない。Song ら(2013)は錯視の強さを安定した人の性質とみるが、同じ場所で測ったのなら両立する。",
+ "importance": 4,
+ "required_changes_ja": "採用。題や紹介文で「錯視の個人差は場所のばらつきだ」と広げず、周辺視に限ると必ず書くこと。Moutsiana ら(2016)は査読後の版を引く。"
+}

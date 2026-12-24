@@ -1,0 +1,57 @@
+{
+ "id": "C0027",
+ "verdict": "revise",
+ "novelty_ja": "個人差の部分は新しい。「短い提示で、別々の属性の対比の順位がそろう」も「共通の差が500ミリ秒まで残る」も、探した範囲では見つからなかった。決まり2には触れない。ただし新しいのはそこだけで、似た時間経過と利得の低下は Kaneko ら(2017)、速い過程と遅い過程を個人差で分ける考えは同(2018)のもの。個人差の部分だけで足りるのは、「後から加わる」が本当に試せる場合に限る。今の測り方では試せない。",
+ "nearest_prior": [
+  {
+   "citation": "Bosten JM, Mollon JD (2010). Is there a general trait of susceptibility to simultaneous contrast?. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2010.05.012",
+   "difference_ja": "101人・8属性で、個人差は再現するが属性の間ではほぼ相関しない(1試行3秒)。短い提示は試していない。考察では、仕組みが本質的に似ていても、その値は次元ごとに別々に決まりうると説明する。長い提示の弱い相関は、これだけで説明できる。本案との違いは、共通の差が隠れて残っていると言う点。本文の考察を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kaneko S, Murakami I, Kuriki I, Peterzell DH (2018). Individual Variability in Simultaneous Contrast for Color and Brightness: Small Sample Factor Analyses Reveal Separate Induction Processes for Short and Long Flashes. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669518800507",
+   "difference_ja": "短い提示と長い提示の因子が分かれることを、5〜7人の12組の資料で示した。著者の説明は「速い過程と遅い過程が別にある」。属性の間の相関は出していない。明るさの増分と減分は短い提示でも別の因子で、本案に不利。共通の差が10ミリ秒から500ミリ秒まで残るという主張はない。本文の考察を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kaneko S, Anstis S, Kuriki I (2017). Brief presentation enhances various simultaneous contrast effects. Journal of vision.",
+   "url": "https://doi.org/10.1167/17.4.7",
+   "difference_ja": "四つの属性の対比が短い提示で強まり、似た時間で弱まる。著者の説明は、一つの仕組みの利得が上の段からの信号で下がること。個人差は扱わない。この説明に「錯視ごとの差は最初から一定」を足すだけで、本案の予測がすべて出る(counterexamples_ja)。本文の方法・結果・考察を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Dekel R, Sagi D (2020). A decision-time account of individual variability in context-dependent orientation estimation. Vision Research 177, 20-31.",
+   "url": "https://doi.org/10.1101/853754",
+   "difference_ja": "傾き残効と傾き錯視で、答えるのが遅い人ほど偏りが小さい。著者は、文脈の処理は人の間で思ったより均一で、測った個人差の少なくとも一部は判断の時間から来ると説明する。「共通の部分が、後からの過程の個人差で隠れる」という形が本案に近い。違いは、一つの属性の中だけで、提示時間も錯視間の相関も調べていないこと。候補が引いていない。URL は bioRxiv 版で、その考察を確認。掲載誌の情報は検索結果による。",
+   "verified": true
+  },
+  {
+   "citation": "Cerda-Company X, Otazu X (2019). Color induction in equiluminant flashed stimuli. JOSA A.",
+   "url": "https://doi.org/10.1364/josaa.36.000022",
+   "difference_ja": "一様な周りの色対比は10ミリ秒でなく40ミリ秒で最大。紫の誘導では最大が出ず、一定の値に近づく形だった。「10ミリ秒でそろって強まる」という前提に不利。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Takao S, Watanabe K, Clifford CWG (2020). Angular tuning of tilt illusion depends on stimulus duration. Vision Research.",
+   "url": "https://doi.org/10.1016/j.visres.2020.07.007",
+   "difference_ja": "短い提示で傾き錯視が強まるのは同じだが、最も強くなる角度もずれる。利得だけの変化ではない。角度を一つに決めて測ると、角度の好みの個人差が時間とともに入り込む。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((\"individual differences\") AND (illusion OR \"simultaneous contrast\" OR \"contextual\") AND (duration OR brief) AND (orientation OR brightness OR size) AND correlat* AND visual)",
+  "Europe PMC: AUTH:\"Bosten JM\" AND TITLE:(contrast OR trait)",
+  "Europe PMC: TITLE_ABS:(contrast AND \"individual differences\" AND (\"brief\" OR \"short duration\" OR \"presentation time\" OR \"inspection time\") AND (illusion OR illusions))",
+  "Web: Bosten Mollon 2010 general trait susceptibility simultaneous contrast stimulus duration",
+  "Europe PMC: individual differences/variability × illusion/simultaneous contrast/surround suppression × presentation/stimulus duration, brief, inspection time(14件)",
+  "Europe PMC: factor analysis/common factor × illusion/simultaneous contrast(50件。先頭8件を見た)",
+  "Europe PMC: tilt illusion × individual differences(2件)",
+  "Europe PMC: simultaneous contrast/tilt illusion/induction × duration/time course(21件。先頭8件を見た)",
+  "Web: individual differences common factor visual illusions presentation duration brief flash versus long"
+ ],
+ "counterexamples_ja": "【一番の問題。決まり1に触れる】後から何も加わらない模型が、支持の条件を全部満たす。錯視ごとの差は最初からあって絶対量が変わらず、共通の利得で錯視の平均だけが1/2.5に縮む、という模型である(2.5倍は傾き錯視の実測値)。値を平均で割るので、変わらない差が2.5倍に見える。300人の模擬で r10=0.50、r500=0.14、L=0.99、分散比3.7、K=0.20 となり、95%の確率で「支持」と判定された。同じ条件で、本予想が正しいときの支持は91%。つまり三つの線では区別できない。この模型は Kaneko ら(2017)の利得の説明に、錯視ごとの一定の差を足しただけなので、無理のある説ではない。候補の「同じ割合の利得」の説は、錯視ごとの差まで一緒に縮むと置いており、一番よい形ではなかった。床の説とも違い、500ミリ秒でも錯視は強く、信頼性も高くてよい。ただし、この差が誘導のある時だけ出るもの(答えの癖ではないもの)なら、偽の錯視の前提では除けない。\n【分ける方法はある】同じ錯視の10対500ミリ秒の相関 W は、この模型で0.92(300人の95%の範囲0.87〜0.97)、本予想で0.53(0.45〜0.60)。候補の計算にも W は出ているが、判定に使っていない。前の版の予想2がこれに近い測定で、「対立説と分けられない」として外したのは誤りだった。\n【感度の説】課題どうしの共通分散の半分以上が感度なら、K で棄却できる(89%以上)。25%なら支持3%・棄却3%でほぼ決まらず、15%なら25%が誤って支持になる。候補の limitations の記述は正しいが、誤って支持する率を書いていない。\n【混ざった説】短い光だけの共通差と残る共通差が半々なら L は0.5になり、ほぼ「決められない」。これは正直な結果でよい。\n【300人で足りるか】前提どおりなら足りる(約9割)。r10 が0.35なら79%、0.25で3錯視なら23%。K は課題どうしが相関することに頼り、真の相関が0.5でなく0.15なら支持は51%、0.08なら20%に落ちる。明るさ・彩度・傾きの弁別がどれだけ相関するかは確かめられていない。\n【床の前提】先に除くやり方は正しい。3錯視でも進めるので、色相が外れても「試せない」とは限らない。明るさ・彩度・傾きは500ミリ秒でも効果が残る。色相も、Kaneko ら(2017)は別の研究で約20度と引いており、見込みはある。捨てられる予想と言ってよい。ただし30人では「真の分散が20%以下」を確かめられない(信頼性0.6のとき、真の分散の推定の標準誤差は約36%。手計算)。",
+ "importance": 3,
+ "required_changes_ja": "採用にはしない。直せる見込みがあるので、不採用ではなく直しとする。必要な直し: (1) 「錯視ごとの差は最初から一定で、平均だけが縮む」説を対立理論に加え、W を判定に入れる。例: W の95%区間の下限が0.75を上回れば捨て、支持には上限が0.75を下回ることを求める(0.75は二つの模型の間に置いた案。利得を1.5〜4倍に変えても対立説の W は0.86以上)。(2) 主文は「平均で割った値」に頼らない形で言う。割らない値でも、錯視ごとの差の分散が500ミリ秒で新しく加わることを示す。示せなければ「後から加わって」を外すが、その場合は「錯視が弱まれば癖が目立つ」というほぼ当然の話になり、不採用が妥当。(3) 「同じ大きさで残ったまま」と、L の下限0.5という線が合わない。主文を「半分以上が残る」にするか、線を上げる。(4) 床の前提は、本実験の300人でも同じ線で確かめ、満たさなければどう扱うかを先に決める。(5) K の課題が実際に相関するかを予備実験で確かめ、足りないときの扱いを決める。誤って支持する率も書く。(6) Dekel & Sagi(2020)を引き、答える時間を記録して除く。Cerda-Company & Otazu(2019)と Takao ら(2020)の不利な結果も書く。【当たったら何が捨てられるか】今のままでは「錯視に共通の差は全くない」説と「短い光だけ」の説しか捨てられず、「後から加わる」は示せない。直せば、利得が下がるだけの説も捨てられ、当然とは言われない。長い提示の弱い相関だけなら Bosten & Mollon の説明で足りるので、重さは10ミリ秒の相関と W が両方出るかにかかる。このため重要さは4から3に下げた。【主文の変更】L という外れうる予測が増えており、都合のよい書き換えとは見なさない。ただし W に近い予想を外したことで、結果として一番手ごわい説を見えなくした。戻すこと。【計算】/tmp/claude-1000/s/935508698358/scratchpad/r8/calc/additive.py と w.py(ほかのファイルを変えない約束のため、作業用の場所に置いた。残すなら candidates/calc/ へ写す)。人のデータではなく、分散・信頼性・相関の値は推測。"
+}

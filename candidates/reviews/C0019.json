@@ -1,18 +1,18 @@
 {
  "id": "C0019",
- "verdict": "accept",
- "novelty_ja": "錯視の量で、人に固有の場所のばらつきを人の間のばらつきと比べ、「同じかそれ以上」と主張したもの、同じ場所での錯視どうしの一致を予測したものは見つからなかった。場所ごとの偏りが人に固有であること自体は、大きさの判断で既に示されている。新しさは広くない。",
+ "verdict": "reject",
+ "novelty_ja": "比そのものを書いた論文は見つからなかった。しかし、ほぼ同じ設計の人のデータがすでに公開されており、比は今日計算できる。「検証を待つ予想」とは言いにくい。",
  "nearest_prior": [
   {
    "citation": "Moutsiana C, de Haas B, Papageorgiou A, van Dijk JA, Balraj A, Greenwood JA et al (2016). Cortical idiosyncrasies predict the perception of object size. Nature Communications.",
    "url": "https://doi.org/10.1038/ncomms12110",
-   "difference_ja": "大きさの偏りが場所ごとに人に固有で、1〜2年後も安定することを示した(行動13人、脳計測10人)。デルブーフ図形も測ったが、V1 の受容野との関係を調べるためで、人の分散と場所の分散の比は主題にしていない。本文の主要部を確認。補足資料は見ていない。",
+   "difference_ja": "13人が、4方位×3偏心度(1.96・3.92・7.84度)で、円だけとデルブーフ図形を、別の日に2回測った。C0019 の設計とほぼ同じ形で、行動の生データが公開されている(figshare 1579442)。論文は比を主題にしていないが、要旨で「観察者の間でも、同じ人の視野の中でも大きく違う」と述べる。公開データから比を直接計算できた(counterexamples_ja)。本文の方法・結果を確認。",
    "verified": true
   },
   {
    "citation": "Finlayson NJ, Papageorgiou A, Schwarzkopf DS (2017). A new method for mapping perceptual biases across visual space. Journal of vision.",
    "url": "https://doi.org/10.1167/17.9.5",
-   "difference_ja": "エビングハウス錯視を4か所で測った(5人)。二つの測り方の一致は、同じ人の中の場所のパターンで r=0.56、人どうしの平均で r=0.10。本案の向きを支持する小さな先例。本文を確認。",
+   "difference_ja": "エビングハウス錯視を4か所で測った(5人)。公開データ(OSF ghxzr)から計算した比は約0.3〜0.7で、1より小さい側。ただし5人で、誘導なしを引いていない値なので幅は広い。二つの測り方の間で人の平均が一致しない(r=0.10)のは、人の性質がないからとは限らない。同じ測り方の1回目と2回目では、人の平均は r=0.94 で一致した。本文とデータを確認。",
    "verified": true
   },
   {
@@ -32,9 +32,14 @@
   "Web: Balraj Greenwood Schwarzkopf heterogeneity size judgments across visual field perceptual fingerprint isoeccentric",
   "Europe PMC: TITLE_ABS:((\"individual differences\") AND (\"visual field\" OR \"visual field locations\") AND (illusion OR \"perceptual bias\" OR \"perceptual biases\" OR appearance) AND (idiosyncratic OR heterogene*))",
   "Europe PMC: AUTH:\"Schwarzkopf DS\" AND TITLE_ABS:(illusion AND (location OR \"visual field\"))",
-  "Web: Ebbinghaus Ponzo illusion strength visual field locations within observers test-retest idiosyncratic"
+  "Web: Ebbinghaus Ponzo illusion strength visual field locations within observers test-retest idiosyncratic",
+  "Europe PMC: (illusion/contextual modulation/surround suppression/crowding/perceptual bias/aftereffect) × visual field location/polar angle × individual differences/idiosyncratic(4件)",
+  "Europe PMC: idiosyncratic/individual differences × across the visual field × test-retest/reliability(3件)",
+  "Europe PMC: tilt/size/Ebbinghaus/Delboeuf/Ponzo/surround suppression × quadrant/meridian/visual field(52件。先頭8件を見た)",
+  "Web: illusion magnitude varies across visual field locations within observer more than between observers",
+  "公開データ: figshare 1579442、OSF ghxzr"
  ],
- "counterexamples_ja": "前回求めた四点はすべて直っている。残る弱点は次の三つ。(1) 専門家には「場所ごとの指紋は既に分かっている」と言われうる。守れるのは、分散の比が1以上という大胆な数字と、錯視どうしの一致の部分。(2) 本当の比が0.6倍だと、棄却できる確率は約60%しかない。(3) 固視して周辺で測った場合に限る主張で、ふだんの見え方での弱い相関は説明しない。Song ら(2013)は錯視の強さを安定した人の性質とみるが、同じ場所で測ったのなら両立する。",
- "importance": 4,
- "required_changes_ja": "採用。題や紹介文で「錯視の個人差は場所のばらつきだ」と広げず、周辺視に限ると必ず書くこと。Moutsiana ら(2016)は査読後の版を引く。"
+ "counterexamples_ja": "【(2) 比は計算できてしまう。しかも候補の条件では1より小さい側】Moutsiana ら(2016)の公開データで、錯視量(デルブーフ−円だけ)の R を、別の日どうしの共分散から出した(13人)。場所の割合は R÷(1+R) で、主張は0.5以上に当たる。\n・3.92度(候補の4度とほぼ同じ): R=0.29、場所の割合0.23(95%区間0.05〜0.61)。一人ずつ除いても0.20〜0.42。人の平均は二回で r=0.89 と、よく再現した。1か所どうしの真の相関は約0.77で、主張の0.5以下と合わない。\n・1.96度: R=0.43(割合の区間0.00〜1.00。人数が足りず決まらない)\n・7.84度: R=4.7(割合0.83、区間0.32〜1.00)\n・エビングハウス(5人、誘導ありだけ、5.88度): R=0.34〜0.69\n円だけの大きさの偏りでも、3.92度で0.67、Finlayson らの18人のうち偶然と変わらない1人を除いた17人で0.78。著者の当てはめ方でも3.92度は0.16で、1より小さい。ただし著者の方法は、模擬では R を約0.65倍に小さく出すので、最尤の値を主にした。最尤は真の比1に対して1.19で、やや大きめに出る。\n【読み方の注意】13人なので区間は広く、R が1以上の可能性は残る。棄却が確定したわけではない。調べたのは大きさの錯視だけで、傾きや明るさは分からない。それでも、出ているデータは候補の偏心度で主張と逆を向き、比は偏心度で大きく変わる。「周辺の1か所」とまとめて言えない。",
+ "importance": 2,
+ "required_changes_ja": "不採用。【(1) 測り方の注意か】測り方の注意にとどまる。候補は「周辺の1か所の値を人の特性として比べてよい、という前提が捨てられる」と言うが、その前提で結論を出した研究を一つも挙げていない。挙げられなければ、捨てる相手がいない。【(3) 感度を除く前の値で判定すること】「1か所の値が何を表すか」という問いには、除く前の値が正しい。原因を問わないなら筋は通る。ただしその代わり、視力や感度が場所と人で違うというよく知られた事実だけで当たりうる。候補の計算でも、感度の変動係数0.3で R は1に届く。当たっても錯視については何も分からず、当然と言われる。除いた後の値で判定すれば錯視の主張になるが、支える資料がない。どちらを選んでも重要な予想にならない。【残せるもの】公開データの再解析は、このプロジェクトの記録として価値がある。R が偏心度とともに大きくなる(0.3→4.7)ように見える点は、別の候補の種になりうる。ただし同じデータで見つけた形なので、別のデータで確かめる必要があり、周辺ほど視力が落ちて場所の差が広がるだけという説明を先に除くこと。【前回の判定】公開データの有無を確かめずに採用としたのは、私の見落とし。【計算】candidates/calc/recheck/c0019_public_data.py と .txt。データは写しておらず、元の公開場所から取る。"
 }
