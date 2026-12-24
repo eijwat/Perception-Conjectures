@@ -1,19 +1,25 @@
 {
  "id": "C0013",
- "verdict": "revise",
- "novelty_ja": "段数や一段あたりの矛盾で、不可能に気づく境目を測った実験は見つからなかった。角が離れた図では不可能に気づきにくいという指摘は以前からある。",
+ "verdict": "reject",
+ "novelty_ja": "散らした矛盾と集めた矛盾を直接比べた不可能図形・無限音階の実験は、新しい検索でも見つからなかった。ただし、予想される結果の大半は既知の事実から出てくる。足し合わせの有無を調べた近い分野の実験には、逆向きの結果もある。",
  "nearest_prior": [
   {
-   "citation": "Freud E, Avidan G, Ganel T (2013). Holistic processing of impossible objects: evidence from Garner's speeded-classification task. Vision research.",
-   "url": "https://doi.org/10.1016/j.visres.2013.10.001",
-   "difference_ja": "不可能図形も全体としてまとめて処理されることを示した。気づきの境目は測っていない。要旨だけを確認。",
+   "citation": "McCann JJ, Savoy RL, Hall JA Jr, Scarpetti JJ (1974). Visibility of continuous luminance gradients. Vision Research.",
+   "url": "https://doi.org/10.1016/0042-6989(74)90158-8",
+   "difference_ja": "なだらかな輝度の変化が見える閾は、変化の急さではなく端から端までの合計で決まった。小さな変化を散らしても見つけにくくならない例で、「足し合わせない」を知覚全般の性質とみなすことへの反例。本文の要約と考察を確認。",
    "verified": true
   },
   {
-   "citation": "Cervantes VH, Dzhafarov EN (2020). Contextuality Analysis of Impossible Figures. Entropy.",
-   "url": "https://doi.org/10.3390/e22090981",
-   "difference_ja": "輪になった図の矛盾の大きさを数学的に定義した。人の気づきは測っていない。検索ツールの要約で確認し、本文は開いていない。",
-   "verified": false
+   "citation": "Koenderink J, van Doorn A, Wagemans J (2015). Part and Whole in Pictorial Relief. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669515615713",
+   "difference_ja": "絵の奥行きの見えは一枚の地図ではなく、区画ごとにまとまるという結論。全体の復元で点検する説は、ここで既に弱められている。本文の主要部を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Freud E, Avidan G, Ganel T (2013). Holistic processing of impossible objects: evidence from Garner's speeded-classification task. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2013.10.001",
+   "difference_ja": "不可能図形も全体としてまとめて処理される。気づきの境目は測っていない。要旨だけを確認。",
+   "verified": true
   }
  ],
  "search_queries": [
@@ -24,9 +30,15 @@
   "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment",
   "Web: detecting impossible figures number of sides steps Penrose staircase detection of impossibility threshold",
   "Web: Penrose stairs auditory staircase Shepard number of steps just noticeable difference per step local inconsistencies below threshold",
-  "Web: Cowan Pringle impossibility ratings cues responsible for figure impossibility corners distance"
+  "Web: Cowan Pringle impossibility ratings cues responsible for figure impossibility corners distance",
+  "Europe PMC: TITLE_ABS:((\"global\" AND \"local\") AND (inconsisten* OR incoheren* OR impossib*) AND (3D OR depth OR shape) AND (observers) AND (insensitive OR detect*))",
+  "Europe PMC: TITLE_ABS:(Shepard AND tones AND (envelope OR circular) AND (perception OR listeners))",
+  "Web: closed loop small local inconsistencies not integrated depth pictorial relief Koenderink",
+  "Web: impossible figure distributed versus concentrated inconsistency; Shepard tone envelope detection",
+  "Web: Cornsweet gradient imperceptible local gradient cumulative difference detection spread versus step",
+  "Web: redirected walking impossible spaces closed loop inconsistency accumulation detection threshold"
  ],
- "counterexamples_ja": "「一段あたりの矛盾」が定義できていない。(1) ペンローズの三角形には、角が3つしかなく、どの角も単独では矛盾がない。それでもすぐには不可能と気づかない。(2) 無限音階では、一段(半音など)は弁別閾よりはるかに大きく、はっきり上がって聞こえるのに、輪になっていることに気づきにくい。段の大きさを使うと、主張は外れる。(3) 小さく分けた変化は閾以下なら見えない、というだけなら当たり前になる。",
+ "counterexamples_ja": "(1) 平行投影のペンローズの階段では、矛盾は奥行きのあいまいさに隠れる。一段ごとの絵に誤差 H/N があるわけではないので、「一段の矛盾が何 JND か」は、奥行きの手がかりを足して初めて決まる。主役の図形に法則がそのまま当てはまらない。(2) 階段が終わりなく見えること自体が、全体を足し合わせて点検していない証拠になっている。対立理論(最適に足し合わせる観察者)は始めから負けており、実験で勝っても理論はあまり動かない。(3) 1か所に集めれば目立つ、という結果は、足し合わせが不完全でさえあれば出る。(4) McCann ら(1974)では、散らした変化も合計で見えていた。足し合わせられる場合とそうでない場合の境目を言う必要がある。",
  "importance": 3,
- "required_changes_ja": "(a) 「一段の矛盾」を式で定義する。例えば、階段では一段ごとに隠した高さの誤差、無限音階では一段ごとの音の包絡の補正量。(b) その定義で、一段の変化ははっきり見えるのに矛盾だけが閾以下になる条件を示す。(c) 棄却の「感覚の間で3倍以上」は、予想の0.7〜1.5 JND(約2倍)と合わないので、2倍にそろえる。(d) 段数だけ増やし、矛盾を1か所に集めた統制を入れる(複雑さの影響を除くため)。"
+ "required_changes_ja": "今回は不採用。芽があるのは「どんな量は一周にわたって足し合わされ、どんな量は足し合わされないか」を分ける主張。輝度のこう配(足し合わされる)と奥行きの輪を同じ方法で比べ、どちらがどうなるかを先に言えれば、別の候補として見る価値がある。"
 }

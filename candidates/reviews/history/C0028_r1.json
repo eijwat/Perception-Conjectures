@@ -1,0 +1,36 @@
+{
+ "id": "C0028",
+ "verdict": "revise",
+ "novelty_ja": "「重なりのある3次元の場面で学習した網にだけホワイト錯視が出る」ことは Corney & Lotto(2007)の発見で、著者もそう書いている。残る新しさは、(1)手前の帯に別の光が当たることが決め手だという切り分け、(2)学習前は逆向きに見えるという予言。",
+ "nearest_prior": [
+  {
+   "citation": "Corney D, Lotto RB (2007). What are lightness illusions and why do we see them?. PLoS computational biology.",
+   "url": "https://doi.org/10.1371/journal.pcbi.0030180",
+   "difference_ja": "手前に細い帯の層を入れた場面を学習の5分の1に混ぜたときだけ、ホワイト錯視が出た。帯の層は、面も光も別に作られていたので、重なりと光の違いのどちらが効いたかは分けられていない。そこが本案の余地。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Patel J, Flachot A, Vazquez-Corral J et al (2025). A deep convolutional neural network trained for lightness constancy is susceptible to lightness illusions. bioRxiv.",
+   "url": "https://doi.org/10.1101/2025.11.10.687742",
+   "difference_ja": "反射率を学習した網で、ホワイト錯視は学習のたびに大きくばらつくが、平均では人と同じ向きで有意だった。チェッカーボードは逆向き。査読前の版の本文を、取得ツールの抜粋で確認。",
+   "verified": true
+  },
+  {
+   "citation": "Betz T, Shapley R, Wichmann FA, Maertens M (2015). Testing the role of luminance edges in White's illusion with contour adaptation. Journal of vision.",
+   "url": "https://doi.org/10.1167/15.11.14",
+   "difference_ja": "縞に垂直な縁への順応がホワイト錯視を消し、平行な縁では消えない。学習の話ではない。要旨だけを確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(White* AND illusion AND (occlusion OR occluding OR natural) AND (statistics OR network OR trained))",
+  "Europe PMC: AUTH:\"Corney D\" AND AUTH:\"Lotto\"",
+  "Europe PMC: TITLE_ABS:((White* OR assimilation) AND (illusion OR lightness OR brightness) AND (infants OR infant OR animals OR monkeys OR pigeons OR \"newly sighted\" OR cataract))",
+  "Web: intrinsic image decomposition neural network lightness illusions White's effect assimilation not reproduced CNN denoising",
+  "Web: deep CNN trained to infer reflectance deceived by mid-level lightness illusions White's illusion checkerboard assimilation VSS abstract",
+  "Web: newly sighted children lightness simultaneous contrast White's illusion after cataract surgery; infants White's effect; animals"
+ ],
+ "counterexamples_ja": "(1) 根拠の「反射率を学んだ網はホワイト錯視を外した」は言いすぎ。査読前の版の本文では平均は正の向きで、安定しないというだけ。要旨の「例外」という表現だけに頼っている。(2) 「ホワイト錯視だけが学習を必要とする」も未確認。同じ網でチェッカーボードの同化も外れ、ダンジョン錯視は15ミリ秒の提示で逆転する(Kaneko & Gilchrist 2020)。同化型の錯視全体の話かもしれない。(3) 開眼直後の人は視力が低く、粗い縞ではホワイト錯視が弱い。ゼロや逆向きが出ても、学習のせいとは言えない。",
+ "importance": 4,
+ "required_changes_ja": "(a) Patel らの結果を「安定しない」と書き直す。Corney らの帯の層が別の光をもっていたことを、切り分けの理由として明記する。(b) 題の「だけは」を、ダンジョンやチェッカーボードを含めて試す形に直す。(c) 棄却条件は、計算機で試せる(a)対(b)の網を主にし、開眼直後の人は副にする。網は学習のたびにばらつくので、10回以上学習させた平均で判断すると書く。(d) 開眼直後の比較には、同じぼけをかけた大人を統制に置く。C0018 とは両立しないが、C0018 は不採用。C0030 とは独立。"
+}

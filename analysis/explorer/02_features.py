@@ -113,5 +113,5 @@ if __name__=='__main__':
     import sys; os.nice(10)
     sh=int(sys.argv[1]);ns=int(sys.argv[2]); out=OUT+f'feat_{sh:02d}.csv'
     idx=range(sh,len(m),ns)
-    with Pool(4) as P: R=P.map(feat,idx,chunksize=20)
+    with Pool(2) as P: R=P.map(feat,idx,chunksize=20)
     pd.DataFrame(R).to_csv(out,index=False); print(sh,len(R))

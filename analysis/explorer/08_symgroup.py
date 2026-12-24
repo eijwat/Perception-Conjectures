@@ -37,5 +37,5 @@ def job(i):
 if __name__=='__main__':
     import sys; os.nice(10); from multiprocessing import Pool
     sh,ns=int(sys.argv[1]),int(sys.argv[2])
-    with Pool(int(sys.argv[3]) if len(sys.argv)>3 else 4) as P: R=P.map(job,[k for k in range(sh,len(m),ns) if m.grp[k]!='trick' and m.frames[k]<=1],chunksize=20)
+    with Pool(int(sys.argv[3]) if len(sys.argv)>3 else 2) as P: R=P.map(job,[k for k in range(sh,len(m),ns) if m.grp[k]!='trick' and m.frames[k]<=1],chunksize=20)
     pd.DataFrame(R).to_csv(OUT+('symg' if T==64 else f'symT{T}')+f'_{sh:02d}.csv',index=False); print(sh,len(R))

@@ -1,25 +1,37 @@
 {
  "id": "C0008",
- "verdict": "revise",
- "novelty_ja": "「残効は反証の刺激で消え、暗闇では保存される」こと自体は、運動残効と視聴覚の同時性で既に主張されている。残るのは「5種の残効が、反証の回数という1つの軸に重なる」という量の法則だけ。",
+ "verdict": "reject",
+ "novelty_ja": "一つの曲線 g に4種の残効が重なるという主張は見つからない。しかし、反証がなければ残効が保たれること、反証になる刺激で減ることは、運動・視聴覚の同時性・マッカロー効果のそれぞれで報告済み。新しいのは、回数で数えることと共通の曲線だけ。",
  "nearest_prior": [
   {
    "citation": "Machulla TK, Di Luca M, Froehlich E, Ernst MO (2012). Multisensory simultaneity recalibration: storage of the aftereffect in the absence of counterevidence. Experimental brain research.",
    "url": "https://doi.org/10.1007/s00221-011-2976-5",
-   "difference_ja": "視聴覚の同時性の残効は、時間では消えず、反証になる刺激が来るまで保存されると結論した。主張の中心とほぼ同じで、対象が違う。著者は挙げていない。要旨だけを確認。",
+   "difference_ja": "視聴覚の同時性の残効は、反証が来るまで保存されると結論した。主張の中心とほぼ同じ。要旨だけを確認。",
    "verified": true
   },
   {
-   "citation": "van de Grind WA, van der Smagt MJ, Verstraten FA (2004). Storage for free: a surprising property of a simple gain-control model of motion aftereffects. Vision research.",
-   "url": "https://doi.org/10.1016/j.visres.2004.04.012",
-   "difference_ja": "有効な検査刺激が、暗闇より回復を速めるという運動残効のモデル。回数ではなく時定数で書かれている。要旨だけを確認。",
+   "citation": "Bulthé J, Op de Beeck HP (2012). Decline of the McCollough effect by orientation-specific post-adaptation exposure to achromatic gratings. Vision Research.",
+   "url": "https://doi.org/10.1016/j.visres.2012.01.002",
+   "difference_ja": "マッカロー効果は、暗闇で待つより、同じ向きの無彩色の縞を見たほうが大きく減る。遅い成分の先例。要旨だけを確認。",
    "verified": true
   },
   {
    "citation": "Thompson P, Wright J (1994). The role of intervening patterns in the storage of the movement aftereffect. Perception.",
    "url": "https://doi.org/10.1068/p231233",
-   "difference_ja": "保存は、間に見せる模様がほぼ何でも起き、検査と同じ模様のときだけ起きない。本案の予想1とほぼ同じ結果が、運動では既にある。要旨だけを確認。",
+   "difference_ja": "運動残効の保存は、検査と同じ模様を見せたときだけ起きない。要旨だけを確認。",
    "verified": true
+  },
+  {
+   "citation": "van de Grind WA, van der Smagt MJ, Verstraten FA (2004). Storage for free: a surprising property of a simple gain-control model of motion aftereffects. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2004.04.012",
+   "difference_ja": "有効な検査刺激が回復を速めるという、時定数で書いた運動残効のモデル。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Skowbo D, White K (1983). McCollough effect acquisition depends on duration of exposure to inducing stimuli, not number of stimulus presentations. Perception & Psychophysics.",
+   "url": "https://doi.org/10.3758/bf03205908",
+   "difference_ja": "題名は「獲得は回数でなく合計時間で決まる」。減り方ではなく獲得の話だが、回数の法則には不利な向き。題名だけの確認で、要旨も本文も読んでいない。",
+   "verified": false
   }
  ],
  "search_queries": [
@@ -29,9 +41,12 @@
   "Europe PMC: TITLE_ABS:(aftereffect AND (\"intervening\" OR \"interval\") AND (storage OR persist*) AND (motion OR tilt OR face))",
   "Europe PMC: AUTH:\"Magnussen S\" AND TITLE:(aftereffect OR adaptation)",
   "Europe PMC: TITLE:(\"recovery\" OR \"decay\" OR \"storage\") AND TITLE:(\"tilt aftereffect\" OR \"aftereffect\" OR \"after-effect\") AND TITLE_ABS:(visual)",
-  "Web: aftereffect decay depends on exposure to test stimuli not time tilt face darkness storage counterevidence"
+  "Web: aftereffect decay depends on exposure to test stimuli not time tilt face darkness storage counterevidence",
+  "Europe PMC: AUTH:\"Skowbo D\"",
+  "Europe PMC: TITLE_ABS:(\"McCollough\" AND (exposure OR postinduction OR \"test trials\" OR intervening) AND (gratings OR aftereffect))",
+  "Europe PMC: TITLE_ABS:((deadaptation OR \"de-adaptation\" OR readaptation) AND (tilt OR motion OR face OR blur) AND aftereffect AND visual)"
  ],
- "counterexamples_ja": "(1) 運動残効の保存の割合は最大でも約0.7〜0.8で(van de Grind ら 2004)、「暗闇で80%以上残る」はその上限を超える。(2) マッカロー効果には、約30秒の時定数で消える成分と、ほとんど消えない成分がある(Vul ら 2008)。(3) コントラスト順応の減り方は、時間のべき関数でよく書ける(Greenlee ら 1991)。(4) 視聴覚の位置の残効では、時間とともに消えるという報告もある(Bosen ら 2017)。",
- "importance": 4,
- "required_changes_ja": "(a) 新しさを「1本に重なる量の法則」に絞り、暗闇での保存は既知と書く。(b) 時間で消える速い成分を先に式に入れ、「その成分を除いた残りが回数で決まる」とする。(c) 80%を、既存値に合わせて「同じ時間、検査刺激を見続けた条件の2倍以上残る」などの比較に変える。(d) 決め手は予想2(同じ回数を1分と1時間)なので、これを棄却条件にする。今の棄却条件は既存の結果で既に通ることがわかっており、危険がない。"
+ "counterexamples_ja": "(1) 運動と傾きの残効は、ふつうの順応の長さでは暗闇で1時間後にどれだけ残るか分からない。残らなければ、「詰める・散らす」と「10回・100回」の差がどちらも誤差に埋もれ、比を判定できない。(2) マッカロー効果の獲得は回数でなく合計時間で決まるという報告があり、中心の仮定と逆向きである。(3) 著者も書くとおり、集中と分散の違いや、消えた残効が戻ること(Bao & Engel 2012)は不利に働く。(4) 棄却の「半分」は推測で、後から決め直すとしている。",
+ "importance": 3,
+ "required_changes_ja": "今回は不採用。まず、4種の残効が1時間後に測れる大きさで残るかを示す資料が要る。"
 }

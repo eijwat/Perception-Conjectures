@@ -1,0 +1,30 @@
+{
+ "id": "C0003",
+ "verdict": "revise",
+ "novelty_ja": "「対象と周囲の歪みの比が分散の比に等しい」という配分則は見つからなかった。両方の歪みを同じ人で測った研究はある。",
+ "nearest_prior": [
+  {
+   "citation": "Kingdom FAA, Yakobi Y, Wang XC (2024). Stereoscopic slant contrast revisited. Journal of vision.",
+   "url": "https://doi.org/10.1167/jov.24.4.24",
+   "difference_ja": "両眼視差の傾き対比で、周囲から対象への効果に加え、対象から周囲への弱い効果も測った。精度との関係は調べていない。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Mareschal I, Morgan MJ, Solomon JA (2010). Cortical distance determines whether flankers cause crowding or the tilt illusion. Journal of vision.",
+   "url": "https://doi.org/10.1167/10.8.13",
+   "difference_ja": "傾き錯視で偏りと閾を同時に得たが、周囲の側の歪みは測っていない。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"mutual\" OR \"reciprocal\" OR \"bidirectional\") AND TITLE_ABS:(\"tilt illusion\" OR \"Ebbinghaus\" OR \"simultaneous contrast\" OR \"size illusion\")",
+  "Europe PMC: TITLE_ABS:(\"illusion\" AND inducer* AND \"perceived size of the\") AND TITLE_ABS:(inducers) AND TITLE_ABS:(both)",
+  "Europe PMC: TITLE_ABS:(\"precision\" OR reliability) AND TITLE_ABS:(\"induced motion\" OR \"tilt illusion\" OR \"center-surround\") AND TITLE_ABS:(relative AND bayesian)",
+  "Europe PMC: TITLE_ABS:(\"Ebbinghaus\" OR \"Delboeuf\") AND TITLE_ABS:(\"outer circle\" OR \"surrounding circle\" OR \"context circles\" OR \"inducers\") AND TITLE_ABS:(underestimat* OR overestimat*)",
+  "Europe PMC: TITLE_ABS:(\"induced motion\" AND (inducer OR frame) AND (reciprocal OR \"relative motion\")) AND TITLE_ABS:(vision OR visual OR perceived)",
+  "Web: target and inducer mutual repulsion both perceived orientations or sizes biased, reliability of target and surround determines magnitude of bias"
+ ],
+ "counterexamples_ja": "(1) 予想2が主張から出てこない。対象と各誘導円の相互作用が互いに独立なら、円を8個から1個に減らしても、円1個あたりの反作用は変わらない。(2) 対象だけの JND が上がると錯視が増えることは、ほかの理論(信頼度による重みづけ)でも出る。決め手は「周囲の歪みが減る」ほうだけ。(3) Kingdom ら(2024)の対象から周囲への効果は弱く、観察者3人のうち1人ではほとんど見えない。効果が小さすぎて法則を試せない恐れがある。",
+ "importance": 4,
+ "required_changes_ja": "(a) 導出を明記する: 差にだけかかる反発の項と、正規分布の尤度を仮定すると、比 = 分散の比になる。(b) 予想2を取り下げるか、個数を変えたときの式を導いて書き直す。(c) 棄却条件を「周囲の歪みが減らない」を主にする。log-log の傾き「1未満」は、予測値2と、対立理論の予測値0の中間という理由を書けば残せる。(d) 効果が大きい属性(両眼視差の傾き対比、運動方向の反発)から始める。C0001 とは独立。"
+}

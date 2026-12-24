@@ -1,24 +1,24 @@
 {
  "id": "C0004",
- "verdict": "revise",
- "novelty_ja": "「個人差の相関ではなく、操作への反応の形で錯視を分類する」ことを、多数の錯視で行った研究は見つからなかった。処理段階に基づく分類の提案は既にある。",
+ "verdict": "reject",
+ "novelty_ja": "同じ向きの主張(操作への反応で錯視を分け、隠した操作を当てる)は見つからない。処理で分類すべきだという提案と、操作への反応が錯視で割れる実例はある。",
  "nearest_prior": [
   {
    "citation": "Hamburger K (2016). Visual Illusions Based on Processes: New Classification System Needed. Perception.",
    "url": "https://doi.org/10.1177/0301006616629038",
-   "difference_ja": "見た目ではなく処理の場所や仕組みで分類すべきだという提案。データによる群分けや、隠した操作の予測はない。要旨だけを確認。",
+   "difference_ja": "処理にもとづく分類の提案。予測の検証はない。要旨だけを確認(本文は開けていない)。",
    "verified": true
   },
   {
    "citation": "Mruczek REB, Blair CD, Cullen K, Caplovitz GP (2020). Opposite effects of motion dynamics on the Ebbinghaus and corridor illusions. Attention, perception & psychophysics.",
    "url": "https://doi.org/10.3758/s13414-019-01927-w",
-   "difference_ja": "動きを加えるとエビングハウスは強まり、廊下錯視は弱まる。操作への反応が群で割れる実例で、本案に有利だが、2種類だけ。要旨だけを確認。",
+   "difference_ja": "動きを加えるとエビングハウスは強まり、廊下錯視は弱まる。2種類だけ。要旨だけを確認。",
    "verified": true
   },
   {
    "citation": "Cretenoud AF, Karimpur H, Grzeczkowski L, Francis G, Hamburger K, Herzog MH (2019). Factors underlying visual illusions are illusion-specific but not feature-specific. Journal of vision.",
    "url": "https://doi.org/10.1167/19.14.12",
-   "difference_ja": "10錯視の個人差の相関は弱く、錯視ごとの因子になる。操作への反応は比べていない。要旨だけを確認。",
+   "difference_ja": "錯視の個人差は錯視ごとの因子になる。操作への反応は比べていない。要旨だけを確認。",
    "verified": true
   }
  ],
@@ -26,9 +26,11 @@
   "Europe PMC: TITLE_ABS:(illusions AND cluster* AND (manipulation* OR \"presentation time\" OR dichoptic)) AND TITLE_ABS:(visual AND classification)",
   "Europe PMC: TITLE_ABS:(\"visual illusions\" AND (taxonomy OR classification OR \"common mechanisms\"))",
   "Europe PMC: TITLE_ABS:(illusions AND (\"exposure duration\" OR \"viewing time\") AND geometric*) ",
-  "Web: classify visual illusions by effect of manipulations (exposure duration, luminance, dichoptic presentation) across many illusions"
+  "Web: classify visual illusions by effect of manipulations (exposure duration, luminance, dichoptic presentation) across many illusions",
+  "Europe PMC: TITLE_ABS:(illusions AND (\"same mechanism\" OR \"common mechanism\" OR \"taxonomy\" OR \"classification\") AND visual AND (geometric* OR \"size illusions\"))",
+  "Europe PMC: AUTH:\"Coren S\" AND TITLE:(taxonomy OR illusions)"
  ],
- "counterexamples_ja": "数の設計に欠陥がある。20錯視×8操作の行列の階数は最大8なので、「5成分で80%」はほぼ自動的に満たされ、棄却条件の「10成分以上」は起こりえない。このままでは反証できない。また、全部の錯視に共通する効果(どれも弱まる等)があれば、群がなくても第1成分だけで分散の多くを説明してしまう。",
- "importance": 4,
- "required_changes_ja": "(a) 成分数の条件を捨て、主な予測を「隠した操作の倍率を、群から、見た目の分類や全体平均よりよく当てる」一本にする。(b) 操作ごとの平均を引き、錯視の札を入れ替えた並べ替え検定を基準にする。(c) 操作を15以上にするか、成分数は操作数の1/3以下と書く。(d)「誤差を30%以上小さく」は推測なので、並べ替え検定で決めた値にする。"
+ "counterexamples_ja": "(1) 群の差が弱いと検出力は約30%で、外れても「群が弱い」と読めてしまう。これでは外れが主張への打撃にならない。著者がこの数字を正直に出した点はよいが、結論は変わらない。(2) 偽陽性も7〜12%で、決めた5%を超える。(3) 当たったとしても、どの錯視がどの仕組みに属するかを先に言っていない。「何らかの群がある」と分かるだけで、理論を変える力が弱い。",
+ "importance": 3,
+ "required_changes_ja": "今回は不採用。出し直すなら、4群の中身(どの錯視が入り、どの操作で逆に動くか)を先に書き、当たらなければ捨てる形にする。"
 }

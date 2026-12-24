@@ -1,24 +1,24 @@
 {
  "id": "C0015",
- "verdict": "revise",
- "novelty_ja": "「窓は強さに反比例し、証拠がたまると閉じる」という形の法則は見つからなかった。ただし、「先の刺激を暗くすると、後から影響を受けられる時間が延びる」ことは既に示され、神経の遅れで説明されている。",
+ "verdict": "reject",
+ "novelty_ja": "主張の核(先に出た刺激の判断が、証拠がたまって境目に届くまで開いていて、その間に後から来た文脈が効く)は、Peterson の博士論文(2020)の第2章に、拡散過程の図つきで書かれている。残る新しさは「窓×速さ=一定」という数式だけ。",
  "nearest_prior": [
   {
    "citation": "Peterson JM, Dassonville P (2022). Differential Latencies Sculpt the Time Course of Contextual Effects on Spatial Perception. Journal of cognitive neuroscience.",
    "url": "https://doi.org/10.1162/jocn_a_01898",
-   "difference_ja": "棒を暗くすると、185ミリ秒より前に見せた棒まで、後から出た枠に影響されるようになった。向きは本案と同じで、著者は遅れの差で説明した。要旨だけを確認。",
+   "difference_ja": "棒の判断を「証拠が決定の境目に届くまで集める」過程として描き、境目に届く時刻より前なら枠が効くと説明した。棒を暗くすると影響の時間は約25ミリ秒前へずれた。難しい判断ほど集める時間が長く、はっきり傾いた棒は枠の影響を受けにくいはずだとも書いている。確認したのは雑誌版の要旨と、もとになった著者の博士論文(オレゴン大学、2020年、公開版)の第2章。雑誌版の本文は開いていない。",
    "verified": true
   },
   {
    "citation": "Sergent C, Wyart V, Babo-Rebelo M, Cohen L, Naccache L, Tallon-Baudry C (2013). Cueing attention after the stimulus is gone can retrospectively trigger conscious perception. Current biology : CB.",
    "url": "https://doi.org/10.1016/j.cub.2012.11.047",
-   "difference_ja": "閾に近い刺激で、100〜400ミリ秒後の手がかりが見えを変えた。強さは変えていない。要旨だけを確認。",
+   "difference_ja": "閾に近い刺激で、100〜400ミリ秒後の手がかりが見えを変えた。要旨だけを確認。",
    "verified": true
   },
   {
    "citation": "Rimsky-Robert D, Störmer V, Sackur J, Sergent C (2019). Retrospective auditory cues can improve detection of near-threshold visual targets. Scientific reports.",
    "url": "https://doi.org/10.1038/s41598-019-55261-0",
-   "difference_ja": "弱い刺激で、音の後手がかりの空間的な効果が+150ミリ秒で出て、時間的な効果は出なかった。要旨だけを確認。",
+   "difference_ja": "弱い刺激で、音の後手がかりの空間的な効果が150ミリ秒後に出た。要旨だけを確認。",
    "verified": true
   }
  ],
@@ -31,9 +31,10 @@
   "Europe PMC: TITLE_ABS:((backward OR metacontrast) AND masking AND (\"evidence accumulation\" OR accumulat* OR \"target contrast\" OR \"target energy\"))",
   "Web: postdiction time window depends on stimulus strength contrast of first stimulus flash-lag evidence accumulation",
   "Web: retro-cue conscious perception window depends on target contrast postdictive effect longer for weak stimuli masking",
-  "Web: flash-lag effect flash luminance contrast dependence dimmer flash larger lag Purushothaman; postdiction window luminance latency"
+  "Web: flash-lag effect flash luminance contrast dependence dimmer flash larger lag Purushothaman; postdiction window luminance latency",
+  "Web: Peterson Dassonville Differential Latencies full text decision process evidence accumulation"
  ],
- "counterexamples_ja": "(1) 「遅れの差では300ミリ秒以上に延びない」は、著者が置いた仮定で、Peterson & Dassonville(2022)は遅れの説明で185ミリ秒を超えている。このままでは最大の対立理論と分けられない。(2) 事後手がかりは感覚記憶の読み出しで、弱い刺激ほど記憶が早く消えるなら、向きが逆になりうる。(3) フラッシュラグでは、輝度を変えたときの遅れの変化で説明する研究が1998年からある(検索結果の要約だけで確認)。",
- "importance": 4,
- "required_changes_ja": "(a) 遅れの差の説と分ける実験を主にする。遅れを別課題(反応時間・時間順判断)で測って差し引いても、窓が強さに応じて延びること。(b) 予想3(途中で強めるとすぐ閉じる)を棄却条件に入れる。これが最もはっきり分かれる。(c) 事後手がかりを外し、フラッシュラグ・跳躍錯視・枠の後出し(棒と枠)に入れ替える。(d) 棄却の1.5倍は、反比例なら8倍変わるはずの条件としては甘すぎる。3倍程度にする。C0024 との関係: C0024 は見えの初期化の話で、本案とは別。C0024 は不採用。"
+ "counterexamples_ja": "争点の判定: 反応時間についても、新しさが縮むという読みについても、著者が正しい。(1) 反応時間には証拠をためる時間が入っているので、引くと調べたい量まで消える。私の前回の提案は誤りで、取り下げる。(2) 著者が心配した「判断の遅れを証拠の蓄積と読めば新しさが縮む」は、博士論文で確かめられた。読みようではなく、本人がそう書いている。途中で刺激を強める実験も、彼らの説明から同じ向きが予測され、分けられない。",
+ "importance": 3,
+ "required_changes_ja": "今回は不採用。窓×速さが一定という式だけでは、既存の説明の細部を決める課題になる。"
 }

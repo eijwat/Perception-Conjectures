@@ -31,5 +31,5 @@ if __name__=='__main__':
     F=pd.concat([pd.read_csv(f) for f in sorted(glob.glob(OUT+'symg_*.csv'))]).set_index('i'); k=F.index[F.Ip>=.6]; mm=m.loc[k]; rng=np.random.RandomState(0); named=(mm.grp=='illusion')&mm.fam.notna()&(mm.fam!='other')
     pdi=mm.index[named&(mm.fam=='PDI')]; oth=mm.index[named&(mm.fam!='PDI')]; ctl=mm.index[mm.grp=='not']
     ids=np.r_[oth,rng.permutation(pdi)[:500],rng.permutation(ctl)[:500]]; sh,ns=int(sys.argv[2]),int(sys.argv[3]); ids=rng.permutation(ids)[sh::ns]
-    with Pool(4) as P: R=P.map(job,ids.tolist(),chunksize=8)
+    with Pool(2) as P: R=P.map(job,ids.tolist(),chunksize=8)
     pd.DataFrame(R).to_csv(OUT+f'mir{st}_{sh:02d}.csv',index=False); print(st,sh,len(R))

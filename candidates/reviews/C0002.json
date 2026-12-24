@@ -1,24 +1,30 @@
 {
  "id": "C0002",
- "verdict": "revise",
- "novelty_ja": "文脈の中での「見えの一周」が閉じないことを示した実験は見つからなかった。しかし、3つの場所を順に合わせて一周する実験は既にあり、著者は挙げていない。文脈のない図では「閉じる」という結果だった。",
+ "verdict": "accept",
+ "novelty_ja": "文脈の違う枠を組ごとに置いた一枚の固定図で、A=B、B=C なのに C≠A になる、という予測と実験は見つからなかった。隣の分野に大事な先例が一つある。Koenderink ら(2015)は、絵の奥行きの比較が一枚の地図に載らないことを示した。明るさや大きさの錯視、五分五分の点を使う検証、「枠が一つなら閉じる」という対比は含まれないので、新しさは残る。",
  "nearest_prior": [
+  {
+   "citation": "Koenderink J, van Doorn A, Wagemans J (2015). Part and Whole in Pictorial Relief. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669515615713",
+   "difference_ja": "絵の57点の遠近を全ての組で比べ、矛盾を分析して、奥行きの見えは全体で一枚ではなく区画ごとだと結論した(3人)。「一枚の地図ではない」という考えの先例。ただし、組の矛盾が一定の向きに一周することや、明るさ・大きさは調べていない。本文の方法・考察・結論を確認。",
+   "verified": true
+  },
   {
    "citation": "Dzhafarov EN, Perry L (2014). Perceptual matching and sorites: experimental study of an ancient Greek paradox. Attention, Perception, & Psychophysics.",
    "url": "https://doi.org/10.3758/s13414-014-0711-6",
-   "difference_ja": "3つの円の中の点の位置を、時計回り・反時計回りに順に合わせ続け、一周してもほぼ系統的なずれが出ないと報告した(参加者3人)。錯視を起こす文脈は入れていない。本案の新しさは「組ごとに違う枠があると閉じなくなる」点だけになる。本文を確認。",
+   "difference_ja": "三つの円を順に合わせて一周しても、系統的なずれはほぼ出ない(3人)。文脈の枠はない。本案の統制条件に当たる。本文を確認。",
    "verified": true
   },
   {
    "citation": "Switkes E, Crognale MA (1999). Comparison of color and luminance contrast: apples versus oranges?. Vision research.",
    "url": "https://doi.org/10.1016/s0042-6989(98)00219-3",
-   "difference_ja": "色と輝度のコントラスト合わせで、組ごとの一致が推移的だったと報告。文脈の枠は扱っていない。要旨だけを確認。",
+   "difference_ja": "色と輝度のコントラスト合わせで、組ごとの一致は推移的だった。文脈の枠は扱わない。要旨だけを確認。",
    "verified": true
   },
   {
    "citation": "Cervantes VH, Dzhafarov EN (2020). Contextuality Analysis of Impossible Figures. Entropy.",
    "url": "https://doi.org/10.3390/e22090981",
-   "difference_ja": "不可能図形を、起こりうる記述の数学的な組として分析したもの。知覚の測定ではない。検索ツールの要約で確認し、本文は開いていない。",
+   "difference_ja": "不可能図形の数学的な分析。知覚の測定ではない。検索ツールの要約だけで、本文は開いていない。",
    "verified": false
   }
  ],
@@ -31,9 +37,15 @@
   "Web: color matching intransitive transitivity asymmetric matching brightness match failure of transitivity simultaneous contrast surrounds",
   "Web: size matching or lightness matching path dependence non-transitive intransitive perceived size illusion chain of comparisons",
   "Web: Dzhafarov Perry Perceptual matching and sorites experimental study regular well-matchedness observation areas",
-  "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment"
+  "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment",
+  "Europe PMC: TITLE_ABS:((Cornsweet OR brightness OR lightness) AND (impossible OR paradoxical OR endless OR \"Escher\" OR circular) AND staircase)",
+  "Europe PMC: TITLE_ABS:((lightness OR brightness) AND (inconsisten* OR \"single map\" OR \"path\") AND edge* AND integration)",
+  "Web: intransitive lightness \"endless staircase\" Cornsweet Penrose lightness paradox",
+  "Web: non-transitive perceived brightness lightness size cyclic triads",
+  "Web: asymmetric matching transitivity simultaneous contrast Logvinenko Ekroll Niederée Maloney",
+  "Web: Koenderink van Doorn Wagemans Part and whole in pictorial relief transitivity"
  ],
- "counterexamples_ja": "論理の穴が大きい。「場所ごとに値を出すモデルでは残差は必ずゼロ」は誤り。合わせる手順で B の輝度を変えると、B が A や C に与える文脈の効果も変わる。そのため、場所ごとに1つの値しか持たないフィルターモデルでも、一周の残差がゼロにならず、向きを変えると値も変わりうる。このままでは対立理論と分けられない。",
+ "counterexamples_ja": "前回の論理の穴はふさがった。固定した絵では、場所ごとに一つの値をもつモデルの一周の和は必ず0になり、計算の基準値とも合う。残る弱点は次の三つ。(1) 最も手ごわい反論は、組によって答える中身が変わること(同じ照明の中では光の量、照明をまたぐと紙の色を比べるなど)。これでもずれは出る。(2) A=B、B=C に合わせる段階の誤差は、固定後の測り直しで防ぐ必要がある。(3) 棄却条件は「三つの図すべてで45〜55%に収まる」なので、捨てられにくい側に寄っている。",
  "importance": 4,
- "required_changes_ja": "(a) 図を一切変えない測り方にする。固定した図の上で A−B、B−C、C−A の見えの差を別々に測り、3つの和がゼロかを問う(強制選択や差の尺度法)。(b) 調整法を使うなら、同じ手順をフィルターモデル(ODOG など)に行わせて残差の基準値を出し、それを超えた分だけを証拠にする。(c) Dzhafarov & Perry(2014)を最も近い先行研究に加え、枠が1つの統制はその再現と位置づける。C0014 との関係: C0014 は本案の「不可能図形」版なので、こちらを残す。"
+ "required_changes_ja": "採用。実験の前に次を足すと強くなる(採否の条件ではない)。(a) Koenderink ら(2015)を引く。(b) 問いを「紙の色」か「光の量」に固定し、両方で試す。(c) 組ごとの答えの基準が変わるという説を対立理論に入れる。"
 }

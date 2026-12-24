@@ -1,0 +1,32 @@
+{
+ "id": "C0013",
+ "verdict": "revise",
+ "novelty_ja": "段数や一段あたりの矛盾で、不可能に気づく境目を測った実験は見つからなかった。角が離れた図では不可能に気づきにくいという指摘は以前からある。",
+ "nearest_prior": [
+  {
+   "citation": "Freud E, Avidan G, Ganel T (2013). Holistic processing of impossible objects: evidence from Garner's speeded-classification task. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2013.10.001",
+   "difference_ja": "不可能図形も全体としてまとめて処理されることを示した。気づきの境目は測っていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Cervantes VH, Dzhafarov EN (2020). Contextuality Analysis of Impossible Figures. Entropy.",
+   "url": "https://doi.org/10.3390/e22090981",
+   "difference_ja": "輪になった図の矛盾の大きさを数学的に定義した。人の気づきは測っていない。検索ツールの要約で確認し、本文は開いていない。",
+   "verified": false
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"impossible\" AND (figures OR objects OR staircase) AND (detect* OR discriminat*)) AND TITLE_ABS:(visual)",
+  "Europe PMC: TITLE_ABS:(\"Shepard tone\" OR \"Shepard tones\" OR \"Penrose\") AND TITLE_ABS:(perception OR illusion)",
+  "Europe PMC: TITLE_ABS:((\"impossible figures\" OR \"impossible objects\" OR \"impossible figure\") AND (perception OR perceived))",
+  "Europe PMC: TITLE_ABS:((\"circular\" OR endless OR paradox*) AND (\"Shepard\" OR \"Penrose\") AND (pitch OR staircase) AND interval)",
+  "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment",
+  "Web: detecting impossible figures number of sides steps Penrose staircase detection of impossibility threshold",
+  "Web: Penrose stairs auditory staircase Shepard number of steps just noticeable difference per step local inconsistencies below threshold",
+  "Web: Cowan Pringle impossibility ratings cues responsible for figure impossibility corners distance"
+ ],
+ "counterexamples_ja": "「一段あたりの矛盾」が定義できていない。(1) ペンローズの三角形には、角が3つしかなく、どの角も単独では矛盾がない。それでもすぐには不可能と気づかない。(2) 無限音階では、一段(半音など)は弁別閾よりはるかに大きく、はっきり上がって聞こえるのに、輪になっていることに気づきにくい。段の大きさを使うと、主張は外れる。(3) 小さく分けた変化は閾以下なら見えない、というだけなら当たり前になる。",
+ "importance": 3,
+ "required_changes_ja": "(a) 「一段の矛盾」を式で定義する。例えば、階段では一段ごとに隠した高さの誤差、無限音階では一段ごとの音の包絡の補正量。(b) その定義で、一段の変化ははっきり見えるのに矛盾だけが閾以下になる条件を示す。(c) 棄却の「感覚の間で3倍以上」は、予想の0.7〜1.5 JND(約2倍)と合わないので、2倍にそろえる。(d) 段数だけ増やし、矛盾を1か所に集めた統制を入れる(複雑さの影響を除くため)。"
+}

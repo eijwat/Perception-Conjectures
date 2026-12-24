@@ -1,0 +1,39 @@
+{
+ "id": "C0002",
+ "verdict": "revise",
+ "novelty_ja": "文脈の中での「見えの一周」が閉じないことを示した実験は見つからなかった。しかし、3つの場所を順に合わせて一周する実験は既にあり、著者は挙げていない。文脈のない図では「閉じる」という結果だった。",
+ "nearest_prior": [
+  {
+   "citation": "Dzhafarov EN, Perry L (2014). Perceptual matching and sorites: experimental study of an ancient Greek paradox. Attention, Perception, & Psychophysics.",
+   "url": "https://doi.org/10.3758/s13414-014-0711-6",
+   "difference_ja": "3つの円の中の点の位置を、時計回り・反時計回りに順に合わせ続け、一周してもほぼ系統的なずれが出ないと報告した(参加者3人)。錯視を起こす文脈は入れていない。本案の新しさは「組ごとに違う枠があると閉じなくなる」点だけになる。本文を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Switkes E, Crognale MA (1999). Comparison of color and luminance contrast: apples versus oranges?. Vision research.",
+   "url": "https://doi.org/10.1016/s0042-6989(98)00219-3",
+   "difference_ja": "色と輝度のコントラスト合わせで、組ごとの一致が推移的だったと報告。文脈の枠は扱っていない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Cervantes VH, Dzhafarov EN (2020). Contextuality Analysis of Impossible Figures. Entropy.",
+   "url": "https://doi.org/10.3390/e22090981",
+   "difference_ja": "不可能図形を、起こりうる記述の数学的な組として分析したもの。知覚の測定ではない。検索ツールの要約で確認し、本文は開いていない。",
+   "verified": false
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(intransitive OR transitivity OR \"non-transitive\") AND TITLE_ABS:(matching OR matches) AND TITLE_ABS:(color OR lightness OR brightness OR perceptual)",
+  "Europe PMC: TITLE_ABS:(asymmetric AND matching AND \"inconsistent\") AND TITLE_ABS:(lightness OR brightness OR color)",
+  "Europe PMC: TITLE_ABS:(holonomy OR \"path dependent\" OR curvature) AND TITLE_ABS:(\"perceptual space\" OR \"color space\" OR \"visual space\")",
+  "Europe PMC: AUTH:\"Dzhafarov EN\" AND TITLE:(matching OR sorites OR \"well-matched\" OR contextuality)",
+  "Europe PMC: TITLE_ABS:(matching AND (transitivity OR intransitiv* OR nontransitiv*) AND (brightness OR lightness OR color OR size OR perceptual) AND (visual OR perception))",
+  "Web: color matching intransitive transitivity asymmetric matching brightness match failure of transitivity simultaneous contrast surrounds",
+  "Web: size matching or lightness matching path dependence non-transitive intransitive perceived size illusion chain of comparisons",
+  "Web: Dzhafarov Perry Perceptual matching and sorites experimental study regular well-matchedness observation areas",
+  "Web: Cervantes Dzhafarov contextuality analysis impossible figures ascending staircase perceptual experiment"
+ ],
+ "counterexamples_ja": "論理の穴が大きい。「場所ごとに値を出すモデルでは残差は必ずゼロ」は誤り。合わせる手順で B の輝度を変えると、B が A や C に与える文脈の効果も変わる。そのため、場所ごとに1つの値しか持たないフィルターモデルでも、一周の残差がゼロにならず、向きを変えると値も変わりうる。このままでは対立理論と分けられない。",
+ "importance": 4,
+ "required_changes_ja": "(a) 図を一切変えない測り方にする。固定した図の上で A−B、B−C、C−A の見えの差を別々に測り、3つの和がゼロかを問う(強制選択や差の尺度法)。(b) 調整法を使うなら、同じ手順をフィルターモデル(ODOG など)に行わせて残差の基準値を出し、それを超えた分だけを証拠にする。(c) Dzhafarov & Perry(2014)を最も近い先行研究に加え、枠が1つの統制はその再現と位置づける。C0014 との関係: C0014 は本案の「不可能図形」版なので、こちらを残す。"
+}
