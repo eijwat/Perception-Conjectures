@@ -1,0 +1,82 @@
+{
+ "id": "C0033",
+ "verdict": "reject",
+ "novelty_ja": "二つの一致率から三つの一致率を予測した研究は、今回の検索では見つからなかった。ただし、最も近い古い論文の本文を読めていないので、「ない」とは言い切れない。とくに Eby ら(1989)は「複数の物体」を扱っている。なお、今回の不採用は新しさではなく論理を理由とするので、先行研究の有無では変わらない。",
+ "nearest_prior": [
+  {
+   "citation": "Eby DW, Loomis JM, Solomon EM (1989). Perceptual linkage of multiple objects rotating in depth. Perception.",
+   "url": "https://doi.org/10.1068/p180427",
+   "difference_ja": "複数の回転物体が独立に見えないことを三つの実験で示した。物体の数や、三つ以上の一致率の予測は要旨にない。要旨だけを確認。本文は開いていない。",
+   "verified": true
+  },
+  {
+   "citation": "Ramachandran VS, Anstis SM (1983). Perceptual organization in moving patterns. Nature.",
+   "url": "https://doi.org/10.1038/304529a0",
+   "difference_ja": "散らした図がいつも同じ軸に見えたと報告し、大域的な効果を示唆した。二つからの予測はない。1985年の続報(Perception, 10.1068/p140135)では「ふつうは同じ軸」と少し弱い。どちらも要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Grossmann JK, Dobbins AC (2003). Differential ambiguity reduces grouping of metastable objects. Vision Research.",
+   "url": "https://doi.org/10.1016/s0042-6989(02)00480-7",
+   "difference_ja": "二つの物体で、下からの協力か上からの選択かを問い、大域的なフィードバックを支持した。本案が否定したい説だが、下で書くとおり、本案の式はこの種の説からも出る。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Klink PC, Noest AJ, Holten V, van den Berg AV, van Wezel RJA (2009). Occlusion-related lateral connections stabilize kinetic depth stimuli through perceptual coupling. Journal of Vision.",
+   "url": "https://doi.org/10.1167/9.10.20",
+   "difference_ja": "二つの筒について、横のつながりの回路と実験。三つの一致率の話は要旨にない。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Pastukhov A, Carbon CC (2022). Change not State: Perceptual coupling in multistable displays reflects transient bias induced by perceptual change. Psychonomic Bulletin & Review.",
+   "url": "https://doi.org/10.3758/s13423-021-01960-7",
+   "difference_ja": "結びつきは続いている状態でなく、切り替わり直後の偏りによるとする。二つだけ。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "van der Meer D, Nunez MD, Grasman R, van der Maas H, van Gaal S (2026). Cascades Across the Visual Field - Modelling Perceptual Coupling of Bistable Stimuli. MathPsych / ICCM 2026.",
+   "url": "https://mathpsych.org/presentation/2130",
+   "difference_ja": "多数の多義図形を、カスプ型の力学をもつ網でつなぐモデル。注意、図形どうしの結びつき、上からの影響を一つに入れている。二つから三つを予測するという記述は、読めた範囲にない。発表要旨を取得ツールの要約で確認。論文は見つからない。",
+   "verified": true
+  },
+  {
+   "citation": "Kubovy M, van den Berg M (2008). The whole is equal to the sum of its parts: a probabilistic model of grouping by proximity and similarity in regular patterns. Psychological Review.",
+   "url": "https://doi.org/10.1037/0033-295X.115.1.131",
+   "difference_ja": "点の格子の群化で、近さと類似の効果が対数オッズで足し算になるとした研究。「全体は部分の和」を群化で数にした先例で、著者は挙げていない。多義図形の数の話ではない。書誌と、後の総説の紹介文だけを確認。",
+   "verified": false
+  },
+  {
+   "citation": "Gershman SJ, Vul E, Tenenbaum JB (2012). Multistability and Perceptual Inference. Neural Computation.",
+   "url": "https://dspace.mit.edu/handle/1721.1/70125",
+   "difference_ja": "多義的な見えを、マルコフ確率場の上の標本抽出で説明した。隣どうしの結びつきから全体の見えを出す枠組みの先例。離れた図形の三つの一致率は、読めた範囲にない。検索結果の抜粋だけで、本文は開けなかった。",
+   "verified": false
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:((bistable OR ambiguous OR multistable) AND perceptual AND (Ising OR Boltzmann OR \"Markov random field\" OR \"Potts\"))",
+  "Europe PMC: TITLE_ABS:((\"structure-from-motion\" OR \"structure from motion\" OR \"rotating cylinders\" OR \"rotating spheres\" OR \"kinetic depth\") AND (coupling OR coupled OR linkage) AND (ambiguous OR bistable))",
+  "Europe PMC: TITLE_ABS:(three AND (ambiguous OR bistable) AND (cylinders OR spheres OR globes OR objects OR walkers) AND (coupling OR synchron* OR coupled))",
+  "Europe PMC: TITLE_ABS:((\"motion quartet\" OR \"motion quartets\" OR \"apparent motion quartet\") AND (multiple OR array OR coupling OR global OR grouping))",
+  "Europe PMC: TITLE_ABS:(\"binocular rivalry\" AND (patches OR multiple) AND (grouping OR coupling OR coherence) AND (model OR synchron*))",
+  "Europe PMC: TITLE_ABS:((\"pairwise interactions\" OR \"higher-order interactions\" OR \"maximum entropy\") AND perceptual AND (bistab* OR ambiguous OR multistab* OR grouping))",
+  "Europe PMC: AUTH:\"van der Meer\" AND TITLE_ABS:(ambiguous OR bistable OR multistable OR Ising OR coupling)",
+  "Europe PMC: TITLE_ABS:((Necker) AND (multiple OR several OR two OR array) AND (coupl* OR independent OR simultaneous*) AND (reversal* OR switch*))",
+  "Europe PMC: DOI:10.3758/s13423-021-01960-7 OR DOI:10.1167/9.10.20 OR DOI:10.1016/s0042-6989(02)00480-7 OR DOI:10.1038/304529a0 OR DOI:10.1037/0033-295x.115.1.131 OR DOI:10.1162/neco_a_00226",
+  "Europe PMC: AUTH:\"D'Anselmo A\" AND TITLE_ABS:(ambiguous OR bistable OR multistable)",
+  "Europe PMC: TITLE_ABS:(simultaneous* AND \"ambiguous figures\" AND (number OR multiple))",
+  "Europe PMC: AUTH:\"Dobbins AC\" AND TITLE_ABS:(ambiguous OR coupling OR rotating)",
+  "Europe PMC: TITLE_ABS:(\"perceptual coupling\" AND (bistable OR ambiguous OR multistable))",
+  "Europe PMC: TITLE_ABS:((ambiguous OR bistable) AND (triangles OR triads OR triplets) AND (configural OR alignment OR pointing) AND perception)",
+  "Europe PMC: \"Perceptual linkage of multiple objects rotating in depth\"",
+  "Europe PMC: TITLE:(\"Perceptual organization in moving patterns\" OR \"Perceptual organization in multistable apparent motion\")",
+  "Web: van der Meer MathPsych ICCM 2026 cusp catastrophe network Necker cubes lattice perceptual coupling",
+  "Web: Ising model perceptual coupling three or more ambiguous rotating spheres pairwise prediction",
+  "Web: Gershman Vul Tenenbaum Markov random field; Kubovy van den Berg whole is equal to the sum of its parts",
+  "Web: Attneave ambiguous triangles; multiple Necker cubes reverse together number of figures",
+  "Web: Ramachandran Anstis motion quartets array number of quartets same axis follow-up",
+  "Web: Eby Loomis Solomon 1989 Perceptual linkage of multiple objects number of objects"
+ ],
+ "counterexamples_ja": "代数は正しい。問題は、その数が主張の証拠にならないこと。\n(1) 【決め手】大域的な仕組みからも、まったく同じ式が出る。物どうしに直接のつながりがなく、全部が一つの「場面の状態」とだけ双方向につながる模型を考える。その状態が連続量で、ガウス型のばらつきをもつなら、これは等しい二つずつの結びつきと数学的に同じになる(ハバード・ストラトノビッチ変換)。計算でも λ=1.000 だった(p=60・75・86%)。つまり、当たっても「全体の仕組みはいらない」とは言えない。λ=0 になるのは、共通の状態が物から影響を受けない場合だけで、Grossmann & Dobbins の言う「フィードバック」とは別の説である。\n(2) 三つの物では「全部がそろう割合」は新しい情報をもたない。二つの状態なら、必ず (3×二つの平均一致率−1)÷2 になる(偏りがあっても成り立つ)。上下を入れ替えて同じ図形では、三つに特有の効果は原理的に現れない。だから「全体は部分の和か」という問いは、三つでは試せない。試しているのは「三つ目を置いても、二つの結びつきの強さが同じか」だけである。\n(3) 外れても教えることが少ない。著者も認めるとおり、飽和や正規化のある局所の説でも外れる。当たっても外れても、局所か大域かは決まらない。\n(4) 結びつきの強さが、三つ目を置いただけで14%弱まると λ は0.5、20%弱まると0.27に落ちる(p=75%)。二つの球の結びつきは、注意をそらすと大きく弱まるという報告があり(Mareschal & Clifford 2012、要旨)、注意が分かれるだけで「棄却」になりうる。引き合わない三つ目の統制も危うい。Eby ら(1989、要旨)では、結びつきは回転軸のそろい方では変わらなかった。直交する軸の球も引き合うかもしれない。\n(5) 「調整なし」というわりに、支持の幅が広い。p=75%での λ=0.5〜2 は、全部がそろう割合の69〜88%に当たる。独立なら25%、共通の状態なら62.5%なので、数の一致を示したとは言いにくい。\n(6) 偏りだけで λ は動くか、の計算。全部が同じ向きに偏る場合、λ は下がる。一つの向きが60%なら0.96〜0.99で無害、69%なら0.77〜0.94、80%なら0.51〜0.82。場所ごとに逆向きに偏る場合は上がり、強い偏り(80%)で1.45〜1.75。結びつきがなく偏りだけなら λ=0。つまり、偏りだけで1の近くに見えることはないが、1から外すことはできる。結びつきの強さが試行ごとに揺れる場合は0.84〜0.92で、影響は小さい。\n(7) 時間の相関は平均の λ を偏らせないが、有効な試行の数を減らす。はっきりしない見えを捨てると、食い違った試行だけが多く捨てられ、p も λ も変わりうる。",
+ "importance": 2,
+ "required_changes_ja": "不採用。式と統計の手直しでは救えない。問いは良いので、別の候補として立て直すなら次の形がよい。\n(a) 局所か大域かを分ける実験にする。例: A−B−C を一列に置き、A と C は離して直接の結びつきをほぼ0にする。真ん中の B を奥行きの手がかりで固定する。隣どうしだけの説では、B を固定すると A と C は互いに無関係になる(それぞれの偏りを除いた相関が0)。大域の状態があれば、B を固定しても相関が残る。ただし、はっきりした物との結びつきは弱いので、固定しても B が効くことを先に確かめる。\n(b) 数の法則を残すなら、四つ以上で行う。「全部が一緒に働く効果」は、四つで初めて測れる。ただし、当たっても局所の証拠とは書かない。\n(c) 人の見えについての新しい主張(どの理論が、どの結果で捨てられるか)を先に書く。"
+}
