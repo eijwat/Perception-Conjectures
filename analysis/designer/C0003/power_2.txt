@@ -1,0 +1,10 @@
+rival: p = 0                       n=24 T=120 {'p': 0.0}: p_median=0.00 p_sd=0.11 above_1=0.00 below_1=1.00 has_2=0.00 part2_increases=0.18
+rival: p = 1                       n=24 T=120 {'p': 1.0}: p_median=1.00 p_sd=0.14 above_1=0.02 below_1=0.02 has_2=0.02 part2_increases=1.00
+law with c = 0.5                   n=24 T=120 {'c': 0.5}: p_median=2.00 p_sd=0.25 above_1=1.00 below_1=0.00 has_2=0.88 part2_increases=1.00
+rival: p = 0                       n=48 T=120 {'p': 0.0}: p_median=0.00 p_sd=0.07 above_1=0.00 below_1=1.00 has_2=0.00 part2_increases=0.30
+rival: p = 1                       n=48 T=120 {'p': 1.0}: p_median=1.00 p_sd=0.08 above_1=0.00 below_1=0.07 has_2=0.00 part2_increases=1.00
+law with c = 0.5                   n=48 T=120 {'c': 0.5}: p_median=2.00 p_sd=0.13 above_1=1.00 below_1=0.00 has_2=0.97 part2_increases=1.00
+rival: one way                     n=24 T=120 {'one_way': True}: p_median=0.50 p_sd=0.76 above_1=0.02 below_1=0.30 has_2=0.37 part2_increases=0.07
+weak                               n=48 T=240 {'base': 0.6}: p_median=2.00 p_sd=0.29 above_1=0.93 below_1=0.00 has_2=0.97 part2_increases=0.98
+weak                               n=96 T=120 {'base': 0.6}: p_median=2.20 p_sd=0.37 above_1=0.92 below_1=0.00 has_2=0.88 part2_increases=0.98
+strong, more trials                n=24 T=240 {}: p_median=2.00 p_sd=0.15 above_1=1.00 below_1=0.00 has_2=0.93 part2_increases=1.00

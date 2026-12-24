@@ -10,7 +10,7 @@ F = ImageFont.load_default(13)
 W = 300
 
 def tile(im, label):
-    if im.ndim == 3 and im.shape[2] != 3:
+    if im.ndim == 4 or im.ndim == 3 and im.shape[2] != 3:
         T = len(im); im = np.concatenate([im[0], im[T // 2], im[-1]], 1)
     p = Image.fromarray(to_srgb8(im)).convert("RGB"); p.thumbnail((W, W), Image.LANCZOS)
     t = Image.new("RGB", (W + 10, W + 30), (255, 255, 255))

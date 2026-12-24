@@ -26,7 +26,7 @@ REGISTRY: dict = {}
 @dataclass
 class Stimulus:
     name: str
-    image: np.ndarray            # (H,W), (H,W,3) or, if fps is set, (T,H,W)
+    image: np.ndarray            # (H,W), (H,W,3) or, if fps is set, (T,H,W) or (T,H,W,3)
     ppd: float
     params: dict = field(default_factory=dict)
     geometry: dict = field(default_factory=dict)
@@ -238,7 +238,7 @@ def safety_check(stim, luminance_white=1.0):
     stripes       : dominant spatial frequency (cpd), its share of the non-DC power, RMS contrast.
     """
     img = np.asarray(stim.image, float) * luminance_white
-    if img.ndim == 3 and not stim.is_movie:
+    if img.ndim == 4 or img.ndim == 3 and not stim.is_movie:
         img = img @ np.array([0.2126, 0.7152, 0.0722])
     out, warn = {}, []
     if stim.is_movie:

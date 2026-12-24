@@ -1,0 +1,82 @@
+one figure; mu in probit: 0 = 50 %, .05 = 52 %, .1 = 54 %, .15 = 56 %, .2 = 58 %
+sd 0.2 n 60 trials 100 mu 0 S {'absent': 0.695, 'present': 0.059, 'excludes_zero': 0.059, 'sd': 0.316} | C-A {'absent': 0.21, 'present': 0.056, 'excludes_zero': 0.056, 'sd': 0.431}
+sd 0.2 n 60 trials 100 mu 0.05 S {'absent': 0.459, 'present': 0.23, 'excludes_zero': 0.23, 'sd': 0.315} | C-A {'absent': 0.147, 'present': 0.15, 'excludes_zero': 0.15, 'sd': 0.431}
+sd 0.2 n 60 trials 100 mu 0.1 S {'absent': 0.1, 'present': 0.663, 'excludes_zero': 0.663, 'sd': 0.316} | C-A {'absent': 0.046, 'present': 0.418, 'excludes_zero': 0.418, 'sd': 0.431}
+sd 0.2 n 60 trials 100 mu 0.15 S {'absent': 0.005, 'present': 0.941, 'excludes_zero': 0.941, 'sd': 0.317} | C-A {'absent': 0.009, 'present': 0.731, 'excludes_zero': 0.731, 'sd': 0.432}
+sd 0.2 n 60 trials 100 mu 0.2 S {'absent': 0.0, 'present': 0.998, 'excludes_zero': 0.998, 'sd': 0.318} | C-A {'absent': 0.002, 'present': 0.934, 'excludes_zero': 0.934, 'sd': 0.432}
+sd 0.2 n 100 trials 100 mu 0 S {'absent': 0.948, 'present': 0.042, 'excludes_zero': 0.059, 'sd': 0.316} | C-A {'absent': 0.652, 'present': 0.049, 'excludes_zero': 0.049, 'sd': 0.431}
+sd 0.2 n 100 trials 100 mu 0.05 S {'absent': 0.646, 'present': 0.314, 'excludes_zero': 0.357, 'sd': 0.316} | C-A {'absent': 0.384, 'present': 0.2, 'excludes_zero': 0.2, 'sd': 0.431}
+sd 0.2 n 100 trials 100 mu 0.1 S {'absent': 0.127, 'present': 0.856, 'excludes_zero': 0.884, 'sd': 0.316} | C-A {'absent': 0.082, 'present': 0.637, 'excludes_zero': 0.637, 'sd': 0.43}
+sd 0.2 n 100 trials 100 mu 0.15 S {'absent': 0.001, 'present': 0.999, 'excludes_zero': 0.999, 'sd': 0.318} | C-A {'absent': 0.005, 'present': 0.932, 'excludes_zero': 0.932, 'sd': 0.431}
+sd 0.2 n 100 trials 100 mu 0.2 S {'absent': 0.0, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.318} | C-A {'absent': 0.0, 'present': 0.995, 'excludes_zero': 0.995, 'sd': 0.432}
+sd 0.2 n 60 trials 200 mu 0 S {'absent': 0.875, 'present': 0.046, 'excludes_zero': 0.049, 'sd': 0.274} | C-A {'absent': 0.24, 'present': 0.054, 'excludes_zero': 0.054, 'sd': 0.421}
+sd 0.2 n 60 trials 200 mu 0.05 S {'absent': 0.557, 'present': 0.268, 'excludes_zero': 0.274, 'sd': 0.275} | C-A {'absent': 0.176, 'present': 0.153, 'excludes_zero': 0.153, 'sd': 0.422}
+sd 0.2 n 60 trials 200 mu 0.1 S {'absent': 0.105, 'present': 0.78, 'excludes_zero': 0.786, 'sd': 0.276} | C-A {'absent': 0.051, 'present': 0.422, 'excludes_zero': 0.422, 'sd': 0.422}
+sd 0.2 n 60 trials 200 mu 0.15 S {'absent': 0.005, 'present': 0.982, 'excludes_zero': 0.983, 'sd': 0.277} | C-A {'absent': 0.013, 'present': 0.748, 'excludes_zero': 0.748, 'sd': 0.422}
+sd 0.2 n 60 trials 200 mu 0.2 S {'absent': 0.0, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.277} | C-A {'absent': 0.001, 'present': 0.946, 'excludes_zero': 0.946, 'sd': 0.423}
+sd 0.2 n 100 trials 200 mu 0 S {'absent': 0.988, 'present': 0.011, 'excludes_zero': 0.055, 'sd': 0.275} | C-A {'absent': 0.683, 'present': 0.048, 'excludes_zero': 0.048, 'sd': 0.421}
+sd 0.2 n 100 trials 200 mu 0.05 S {'absent': 0.766, 'present': 0.232, 'excludes_zero': 0.452, 'sd': 0.275} | C-A {'absent': 0.398, 'present': 0.209, 'excludes_zero': 0.209, 'sd': 0.421}
+sd 0.2 n 100 trials 200 mu 0.1 S {'absent': 0.152, 'present': 0.848, 'excludes_zero': 0.948, 'sd': 0.276} | C-A {'absent': 0.09, 'present': 0.662, 'excludes_zero': 0.662, 'sd': 0.422}
+sd 0.2 n 100 trials 200 mu 0.15 S {'absent': 0.002, 'present': 0.999, 'excludes_zero': 1.0, 'sd': 0.277} | C-A {'absent': 0.007, 'present': 0.941, 'excludes_zero': 0.941, 'sd': 0.422}
+sd 0.2 n 100 trials 200 mu 0.2 S {'absent': 0.0, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.278} | C-A {'absent': 0.0, 'present': 0.997, 'excludes_zero': 0.997, 'sd': 0.422}
+sd 0.2 n 150 trials 200 mu 0 S {'absent': 1.0, 'present': 0.0, 'excludes_zero': 0.053, 'sd': 0.274} | C-A {'absent': 0.902, 'present': 0.047, 'excludes_zero': 0.048, 'sd': 0.421}
+sd 0.2 n 150 trials 200 mu 0.05 S {'absent': 0.923, 'present': 0.076, 'excludes_zero': 0.596, 'sd': 0.275} | C-A {'absent': 0.593, 'present': 0.303, 'excludes_zero': 0.311, 'sd': 0.421}
+sd 0.2 n 150 trials 200 mu 0.1 S {'absent': 0.205, 'present': 0.794, 'excludes_zero': 0.993, 'sd': 0.275} | C-A {'absent': 0.118, 'present': 0.821, 'excludes_zero': 0.825, 'sd': 0.421}
+sd 0.2 n 150 trials 200 mu 0.15 S {'absent': 0.004, 'present': 0.997, 'excludes_zero': 1.0, 'sd': 0.276} | C-A {'absent': 0.004, 'present': 0.989, 'excludes_zero': 0.989, 'sd': 0.422}
+sd 0.2 n 150 trials 200 mu 0.2 S {'absent': 0.0, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.277} | C-A {'absent': 0.0, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.423}
+sd 0.4 n 60 trials 100 mu 0 S {'absent': 0.102, 'present': 0.051, 'excludes_zero': 0.051, 'sd': 0.47} | C-A {'absent': 0.009, 'present': 0.051, 'excludes_zero': 0.051, 'sd': 0.554}
+sd 0.4 n 60 trials 100 mu 0.05 S {'absent': 0.08, 'present': 0.125, 'excludes_zero': 0.125, 'sd': 0.471} | C-A {'absent': 0.007, 'present': 0.115, 'excludes_zero': 0.115, 'sd': 0.554}
+sd 0.4 n 60 trials 100 mu 0.1 S {'absent': 0.029, 'present': 0.346, 'excludes_zero': 0.346, 'sd': 0.471} | C-A {'absent': 0.005, 'present': 0.27, 'excludes_zero': 0.27, 'sd': 0.554}
+sd 0.4 n 60 trials 100 mu 0.15 S {'absent': 0.004, 'present': 0.686, 'excludes_zero': 0.686, 'sd': 0.471} | C-A {'absent': 0.0, 'present': 0.526, 'excludes_zero': 0.526, 'sd': 0.554}
+sd 0.4 n 60 trials 100 mu 0.2 S {'absent': 0.0, 'present': 0.89, 'excludes_zero': 0.89, 'sd': 0.471} | C-A {'absent': 0.001, 'present': 0.767, 'excludes_zero': 0.767, 'sd': 0.555}
+sd 0.4 n 100 trials 100 mu 0 S {'absent': 0.5, 'present': 0.056, 'excludes_zero': 0.056, 'sd': 0.47} | C-A {'absent': 0.247, 'present': 0.049, 'excludes_zero': 0.049, 'sd': 0.553}
+sd 0.4 n 100 trials 100 mu 0.05 S {'absent': 0.31, 'present': 0.188, 'excludes_zero': 0.188, 'sd': 0.471} | C-A {'absent': 0.157, 'present': 0.137, 'excludes_zero': 0.137, 'sd': 0.553}
+sd 0.4 n 100 trials 100 mu 0.1 S {'absent': 0.077, 'present': 0.551, 'excludes_zero': 0.551, 'sd': 0.472} | C-A {'absent': 0.042, 'present': 0.431, 'excludes_zero': 0.431, 'sd': 0.553}
+sd 0.4 n 100 trials 100 mu 0.15 S {'absent': 0.005, 'present': 0.881, 'excludes_zero': 0.881, 'sd': 0.471} | C-A {'absent': 0.007, 'present': 0.776, 'excludes_zero': 0.776, 'sd': 0.553}
+sd 0.4 n 100 trials 100 mu 0.2 S {'absent': 0.0, 'present': 0.987, 'excludes_zero': 0.987, 'sd': 0.472} | C-A {'absent': 0.0, 'present': 0.947, 'excludes_zero': 0.947, 'sd': 0.554}
+sd 0.4 n 60 trials 200 mu 0 S {'absent': 0.17, 'present': 0.045, 'excludes_zero': 0.045, 'sd': 0.444} | C-A {'absent': 0.007, 'present': 0.049, 'excludes_zero': 0.049, 'sd': 0.547}
+sd 0.4 n 60 trials 200 mu 0.05 S {'absent': 0.12, 'present': 0.137, 'excludes_zero': 0.137, 'sd': 0.445} | C-A {'absent': 0.011, 'present': 0.116, 'excludes_zero': 0.116, 'sd': 0.547}
+sd 0.4 n 60 trials 200 mu 0.1 S {'absent': 0.046, 'present': 0.376, 'excludes_zero': 0.376, 'sd': 0.444} | C-A {'absent': 0.004, 'present': 0.281, 'excludes_zero': 0.281, 'sd': 0.547}
+sd 0.4 n 60 trials 200 mu 0.15 S {'absent': 0.006, 'present': 0.714, 'excludes_zero': 0.714, 'sd': 0.445} | C-A {'absent': 0.002, 'present': 0.526, 'excludes_zero': 0.526, 'sd': 0.547}
+sd 0.4 n 60 trials 200 mu 0.2 S {'absent': 0.0, 'present': 0.925, 'excludes_zero': 0.925, 'sd': 0.445} | C-A {'absent': 0.001, 'present': 0.783, 'excludes_zero': 0.783, 'sd': 0.547}
+sd 0.4 n 100 trials 200 mu 0 S {'absent': 0.59, 'present': 0.054, 'excludes_zero': 0.054, 'sd': 0.444} | C-A {'absent': 0.261, 'present': 0.045, 'excludes_zero': 0.045, 'sd': 0.545}
+sd 0.4 n 100 trials 200 mu 0.05 S {'absent': 0.353, 'present': 0.207, 'excludes_zero': 0.207, 'sd': 0.445} | C-A {'absent': 0.161, 'present': 0.144, 'excludes_zero': 0.144, 'sd': 0.545}
+sd 0.4 n 100 trials 200 mu 0.1 S {'absent': 0.085, 'present': 0.617, 'excludes_zero': 0.617, 'sd': 0.444} | C-A {'absent': 0.056, 'present': 0.44, 'excludes_zero': 0.44, 'sd': 0.545}
+sd 0.4 n 100 trials 200 mu 0.15 S {'absent': 0.007, 'present': 0.914, 'excludes_zero': 0.914, 'sd': 0.444} | C-A {'absent': 0.006, 'present': 0.788, 'excludes_zero': 0.788, 'sd': 0.546}
+sd 0.4 n 100 trials 200 mu 0.2 S {'absent': 0.0, 'present': 0.994, 'excludes_zero': 0.994, 'sd': 0.446} | C-A {'absent': 0.0, 'present': 0.957, 'excludes_zero': 0.957, 'sd': 0.546}
+sd 0.4 n 150 trials 200 mu 0 S {'absent': 0.863, 'present': 0.051, 'excludes_zero': 0.051, 'sd': 0.443} | C-A {'absent': 0.617, 'present': 0.052, 'excludes_zero': 0.052, 'sd': 0.545}
+sd 0.4 n 150 trials 200 mu 0.05 S {'absent': 0.54, 'present': 0.286, 'excludes_zero': 0.286, 'sd': 0.443} | C-A {'absent': 0.375, 'present': 0.199, 'excludes_zero': 0.199, 'sd': 0.545}
+sd 0.4 n 150 trials 200 mu 0.1 S {'absent': 0.104, 'present': 0.78, 'excludes_zero': 0.781, 'sd': 0.444} | C-A {'absent': 0.088, 'present': 0.601, 'excludes_zero': 0.601, 'sd': 0.545}
+sd 0.4 n 150 trials 200 mu 0.15 S {'absent': 0.006, 'present': 0.986, 'excludes_zero': 0.986, 'sd': 0.444} | C-A {'absent': 0.01, 'present': 0.906, 'excludes_zero': 0.906, 'sd': 0.545}
+sd 0.4 n 150 trials 200 mu 0.2 S {'absent': 0.001, 'present': 1.0, 'excludes_zero': 1.0, 'sd': 0.444} | C-A {'absent': 0.0, 'present': 0.991, 'excludes_zero': 0.991, 'sd': 0.546}
+whole claim
+sd 0.2 n 60 trials 200 (0, 0, 0) {'rejected': 0.66, 'supported': 0.008, 'undecided': 0.332}
+sd 0.2 n 60 trials 200 (0.1, 0, 0) {'rejected': 0.082, 'supported': 0.31, 'undecided': 0.609}
+sd 0.2 n 60 trials 200 (0.2, 0, 0) {'rejected': 0.0, 'supported': 0.924, 'undecided': 0.076}
+sd 0.2 n 60 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.002, 'supported': 0.666, 'undecided': 0.332}
+sd 0.2 n 60 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.172, 'supported': 0.129, 'undecided': 0.7}
+sd 0.2 n 100 trials 200 (0, 0, 0) {'rejected': 0.964, 'supported': 0.009, 'undecided': 0.028}
+sd 0.2 n 100 trials 200 (0.1, 0, 0) {'rejected': 0.148, 'supported': 0.533, 'undecided': 0.319}
+sd 0.2 n 100 trials 200 (0.2, 0, 0) {'rejected': 0.0, 'supported': 0.998, 'undecided': 0.002}
+sd 0.2 n 100 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.006, 'supported': 0.897, 'undecided': 0.097}
+sd 0.2 n 100 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.455, 'supported': 0.236, 'undecided': 0.308}
+sd 0.2 n 150 trials 200 (0, 0, 0) {'rejected': 0.999, 'supported': 0.001, 'undecided': 0.0}
+sd 0.2 n 150 trials 200 (0.1, 0, 0) {'rejected': 0.205, 'supported': 0.674, 'undecided': 0.12}
+sd 0.2 n 150 trials 200 (0.2, 0, 0) {'rejected': 0.0, 'supported': 1.0, 'undecided': 0.0}
+sd 0.2 n 150 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.009, 'supported': 0.963, 'undecided': 0.028}
+sd 0.2 n 150 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.789, 'supported': 0.15, 'undecided': 0.061}
+sd 0.4 n 60 trials 200 (0, 0, 0) {'rejected': 0.003, 'supported': 0.013, 'undecided': 0.985}
+sd 0.4 n 60 trials 200 (0.1, 0, 0) {'rejected': 0.002, 'supported': 0.092, 'undecided': 0.906}
+sd 0.4 n 60 trials 200 (0.2, 0, 0) {'rejected': 0.0, 'supported': 0.47, 'undecided': 0.53}
+sd 0.4 n 60 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.0, 'supported': 0.224, 'undecided': 0.776}
+sd 0.4 n 60 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.002, 'supported': 0.049, 'undecided': 0.95}
+sd 0.4 n 100 trials 200 (0, 0, 0) {'rejected': 0.213, 'supported': 0.017, 'undecided': 0.769}
+sd 0.4 n 100 trials 200 (0.1, 0, 0) {'rejected': 0.026, 'supported': 0.181, 'undecided': 0.792}
+sd 0.4 n 100 trials 200 (0.2, 0, 0) {'rejected': 0.0, 'supported': 0.777, 'undecided': 0.223}
+sd 0.4 n 100 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.0, 'supported': 0.432, 'undecided': 0.568}
+sd 0.4 n 100 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.051, 'supported': 0.082, 'undecided': 0.868}
+sd 0.4 n 150 trials 200 (0, 0, 0) {'rejected': 0.657, 'supported': 0.013, 'undecided': 0.33}
+sd 0.4 n 150 trials 200 (0.1, 0, 0) {'rejected': 0.08, 'supported': 0.29, 'undecided': 0.63}
+sd 0.4 n 150 trials 200 (0.2, 0, 0) {'rejected': 0.001, 'supported': 0.916, 'undecided': 0.083}
+sd 0.4 n 150 trials 200 (0.1, 0.1, 0.1) {'rejected': 0.001, 'supported': 0.632, 'undecided': 0.367}
+sd 0.4 n 150 trials 200 (0.05, 0.05, 0.05) {'rejected': 0.171, 'supported': 0.137, 'undecided': 0.693}

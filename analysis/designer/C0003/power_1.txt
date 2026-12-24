@@ -1,0 +1,12 @@
+noise range                        n=24 T=120 {'noise': 1.2, 'keep': 0.7}: p_median=1.90 p_sd=0.52 above_1=0.82 below_1=0.00 has_2=0.95 part2_increases=0.53
+noise range                        n=24 T=120 {'noise': 1.2, 'keep': 0.3}: p_median=1.85 p_sd=0.56 above_1=0.65 below_1=0.00 has_2=0.97 part2_increases=0.00
+noise range                        n=24 T=120 {'noise': 1.3, 'keep': 0.7}: p_median=1.90 p_sd=0.35 above_1=1.00 below_1=0.00 has_2=0.93 part2_increases=0.97
+noise range                        n=24 T=120 {'noise': 1.3, 'keep': 0.3}: p_median=1.90 p_sd=0.40 above_1=0.97 below_1=0.00 has_2=0.97 part2_increases=0.00
+noise range                        n=24 T=120 {'noise': 1.5, 'keep': 0.7}: p_median=1.90 p_sd=0.22 above_1=1.00 below_1=0.00 has_2=0.95 part2_increases=1.00
+noise range                        n=24 T=120 {'noise': 1.5, 'keep': 0.3}: p_median=1.95 p_sd=0.25 above_1=1.00 below_1=0.00 has_2=0.93 part2_increases=0.05
+noise range                        n=24 T=120 {'noise': 2, 'keep': 0.7}: p_median=2.00 p_sd=0.14 above_1=1.00 below_1=0.00 has_2=0.97 part2_increases=1.00
+noise range                        n=24 T=120 {'noise': 2, 'keep': 0.3}: p_median=2.00 p_sd=0.15 above_1=1.00 below_1=0.00 has_2=0.95 part2_increases=1.00
+constant late noise, law true      n=24 T=120 {'late': 0.3}: p_median=2.50 p_sd=0.28 above_1=1.00 below_1=0.00 has_2=0.33 part2_increases=1.00
+constant late noise, law true      n=24 T=120 {'late': 0.6}: p_median=3.40 p_sd=0.38 above_1=1.00 below_1=0.00 has_2=0.00 part2_increases=1.00
+added noise partly late, law true  n=24 T=120 {'late_added': 0.3}: p_median=1.50 p_sd=0.18 above_1=1.00 below_1=0.00 has_2=0.35 part2_increases=1.00
+added noise partly late, law true  n=24 T=120 {'late_added': 0.6}: p_median=1.00 p_sd=0.15 above_1=0.03 below_1=0.03 has_2=0.03 part2_increases=0.58
