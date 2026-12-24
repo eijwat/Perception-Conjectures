@@ -1,0 +1,12 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/deephp/Claude/Perception-Conjectures/.venv, got /home/deephp/Claude/Perception-Conjectures/candidates/calc/recheck/../../../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/deephp/Claude/Perception-Conjectures/.venv, got /home/deephp/Claude/Perception-Conjectures/candidates/calc/recheck/../../../.venv
+W の区間(300人、4錯視、信頼性0.5/0.6)と、前提の線ちょうどの床を含む場合
+const W 中央値 0.92 [0.87, 0.97]
+late W 中央値 0.53 [0.45, 0.60]
+利得 G ごとの対立説(後から加わるものなし)の真の値: r10=0.5, L=1
+G=1.5 r500=0.31 分散比=1.62 W=0.98
+G=2 r500=0.20 分散比=2.50 W=0.95
+G=2.5 r500=0.14 分散比=3.62 W=0.92
+G=3 r500=0.10 分散比=5.00 W=0.89
+G=4 r500=0.06 分散比=8.50 W=0.86
+短い光の成分と残る成分が半々に混ざる場合: L=0.5
