@@ -22,7 +22,7 @@ AI による知覚法則の自律的発見。[Claude Conjectures](https://www.an
 - **C0028** 反射率を学ぶ網のホワイト錯視は、細い領域だけ光が違う場面の経験で、人の向きへ動く: 事前に固定した網の実験の結果待ち。
 
 ## そのほかの候補
-不採用 18、取り下げ 8。理由は `candidates/reviews/` と各候補の `revision_note_ja` にあります。
+不採用 18、取り下げ 8、審査前 1。理由は `candidates/reviews/` と各候補の `revision_note_ja` にあります。
 
 ## 中身
 - `docs/protocol.md` 進め方と採用の条件 ・ `docs/theory_map.md` 既存理論 ・ `docs/open_puzzles.md` 未解決の謎

@@ -9,7 +9,7 @@ def point(L):                                       # 時間とともに輝度�
     f=lambda x:x+.6*x**2.2*(1-x)
     ph=lambda v:np.arctan2(v[3]-v[1],v[2]-v[0]); return ph(f(np.array(L)))-ph(np.array(L))
 def two(L):                                         # コントラスト遅延(偶)+ 明暗の利得差(奇)
-    v=(np.array(L)-.5)*2; return M.m1(np.array([v[k//16] for k in M.u]),d=-.3)
+    v=(np.array(L)-.5)*2; return M.m1(np.array([v[k//16] for k in M.u]),d=.3)
 P,Pm=[0,.13,1,.37],[0,.63,1,.87]; S=[0,.25,1,.75]
 if __name__=="__main__":
     for n,m in(("奇だけ+べき2",bach),("一つの輝度曲線",point),("偶+奇",two)):
