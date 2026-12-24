@@ -20,3 +20,5 @@ https://github.com/eijwat/illusion-image-index
 連携するレポジトリーは
 https://github.com/eijwat/Perception-Conjectures
 です。
+
+進め方は HOWTO.md を読むこと
