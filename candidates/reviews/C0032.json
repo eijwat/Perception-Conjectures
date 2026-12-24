@@ -1,0 +1,83 @@
+{
+ "id": "C0032",
+ "verdict": "revise",
+ "novelty_ja": "「つり合い図形では奇の動きが必ず0になる」ことを公開データに当て、偶と奇の両方が残ると示したものは見つからなかった。ここは新しい。ただし、材料は近い所にそろっている。二つの動きの足し合わせ、明の縁と暗の縁のつり合いの崩れ、二つの錯視の打ち消し合いは、それぞれ既に提案がある。著者は、そのうち最も近い二つの研究を挙げていない。",
+ "nearest_prior": [
+  {
+   "citation": "Bach M, Atala-Gérard L (2020). The Rotating Snakes Illusion Is a Straightforward Consequence of Nonlinearity in Arrays of Standard Motion Detectors. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669520958025",
+   "difference_ja": "飽和のある運動検出器の配列。(0.25, 0.75)で正味の動きが0になる理由を対称性で述べている。対称性の議論の片方(奇だけなら0)はここにある。実測でつり合い図形が動くこととの食い違いは論じていない。査読後の版の本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Agrochao M, Tanaka R, Salazar-Gatzimas E, Clark DA (2020). Mechanism for analogous illusory motion perception in flies and humans. Proceedings of the National Academy of Sciences.",
+   "url": "https://doi.org/10.1073/pnas.2002937117",
+   "difference_ja": "【著者は挙げていない】静止した勾配の動きを、明の縁と暗の縁の検出器のつり合いの崩れで説明した。ハエでは片方を止めると向きまで変わり、人でも明か暗の動く縁への順応で変わる。本案の「奇の動き」の仕組みにほぼ当たる。要旨だけを確認。本文は開けなかった。本文に明暗を入れ替えた図の実験があれば、新しさはさらに縮む。",
+   "verified": true
+  },
+  {
+   "citation": "Kobayashi T, Watanabe E (2023). Integration of motion information in illusory motion perceived in stationary patterns. Scientific reports.",
+   "url": "https://doi.org/10.1038/s41598-023-48265-4",
+   "difference_ja": "【著者は挙げていない】錯視の動きは、局所の輝度の並びから出る速さの足し算だとする。同じ著者らの前の原稿(arXiv 2106.09979、本文の主要部を確認)では、4色の図を3色の図二つの和とし、3色の図の向きは中間の色の輝度が約0.5のところで逆転した(3人)。この逆転の位置は、偶の動きが強いことの独立した証拠になる。明暗の入れ替えによる分解はない。査読後の版は要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Atala-Gérard L, Bach M (2017). Rotating Snakes Illusion-Quantitative Analysis Reveals a Region in Luminance Space With Opposite Illusory Rotation. i-Perception.",
+   "url": "https://doi.org/10.1177/2041669517691779",
+   "difference_ja": "再解析のもとになった実験。画面は輝度を直線化。逆向きの島を見つけ、Conway らのモデルとは合わないと書いた。本文の方法と議論を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Atala-Gérard L (2018). Quantitative Analyse der Bewegungstäuschung 'Rotating Snakes' (Dissertation). Universität Freiburg.",
+   "url": "https://doi.org/10.6094/unifr/16964",
+   "difference_ja": "同じ実験の学位論文。直線化の手順と光度計での確認がある。輝度の順応の曲線を一つ作り替えれば、測定結果に「かなり近い」とも書いている。方法、結果の一部、モデルの節を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Kitaoka A (2017). The Fraser-Wilcox illusion and its extension. The Oxford Compendium of Visual Illusions, Chapter 68.",
+   "url": "https://www.psy.ritsumei.ac.jp/akitaoka/OUP-FWillusion-chapter-68.pdf",
+   "difference_ja": "元のフレーザー・ウィルコックス錯視を、向きが逆の二つの独立した錯視の打ち消し合いとみる。「二成分」という考えの先例。明暗の入れ替えの対称性では定義していない。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Mather G, Cavanagh P (2026). Pupil reflexes generate the peripheral drift illusion due to ON/OFF motion responses. Vision research.",
+   "url": "https://doi.org/10.1016/j.visres.2026.108866",
+   "difference_ja": "ONとOFFの出力は逆向きで、OFFへの偏りが錯視の向きを作るとする。奇だけの種類。要旨だけを確認。",
+   "verified": true
+  },
+  {
+   "citation": "Conway BR, Kitaoka A, Yazdanbakhsh A, Pack CC, Livingstone MS (2005). Neural basis for a powerful static motion illusion. The Journal of neuroscience : the official journal of the Society for Neuroscience.",
+   "url": "https://doi.org/10.1523/jneurosci.1084-05.2005",
+   "difference_ja": "コントラストによる反応の時間差で説明する、偶の種類。灰色より明るい側と暗い側の組を分けて測り、どちらも同じ向きの錯視に寄与した。本文の該当箇所を確認。",
+   "verified": true
+  },
+  {
+   "citation": "Backus BT, Oruç I (2005). Illusory motion from change over time in the response to contrast and luminance. Journal of vision.",
+   "url": "https://doi.org/10.1167/5.11.10",
+   "difference_ja": "輝度とコントラストへの順応で説明する。一つの曲線の時間変化で両方の成分が出うる。本文の該当箇所を確認。",
+   "verified": true
+  }
+ ],
+ "search_queries": [
+  "Europe PMC: TITLE_ABS:(\"rotating snakes\" OR \"peripheral drift\" OR \"Fraser-Wilcox\")",
+  "Europe PMC: TITLE_ABS:((\"reverse-phi\" OR \"reverse phi\") AND (ON OR OFF OR polarity) AND motion AND (model OR symmetr*))",
+  "Europe PMC: TITLE_ABS:(motion AND (\"contrast polarity\" OR \"light-dark\" OR \"ON/OFF\") AND (symmetr* OR asymmetr*) AND (Drosophila OR zebrafish OR \"natural scenes\"))",
+  "Europe PMC: TITLE_ABS:(static AND \"motion illusion\" AND (Drosophila OR zebrafish OR fish OR fly OR flies))",
+  "Europe PMC: TITLE_ABS:(motion AND (\"odd-ordered\" OR \"third-order\" OR \"triple correlation\" OR glider) AND (polarity OR contrast) AND (human OR fly OR flies))",
+  "Europe PMC: TITLE_ABS:((expansive OR accelerating) AND luminance AND nonlinearity AND (OFF OR darks OR \"dark\" ) AND visual)",
+  "Europe PMC: TITLE_ABS:(darks AND lights AND (nonlinear* OR saturat*) AND (luminance) AND cortex AND asymmetr*)",
+  "Europe PMC: EXT_ID:42341601 OR EXT_ID:43096187",
+  "Europe PMC: TITLE_ABS:(static AND illusory AND motion AND (polarity OR inverted OR \"contrast reversal\" OR \"photographic negative\") AND (snakes OR gradient OR drift))",
+  "Europe PMC: TITLE_ABS:(motion AND human AND (\"light-dark asymmetr*\" OR \"bright and dark\" OR \"triple correlations\" OR \"third-order correlations\"))",
+  "Europe PMC: AUTH:\"Clark DA\" AND TITLE_ABS:(motion AND (illusion OR correlations) AND (human OR humans))",
+  "Web: Atala-Gérard Dissertation Freiburg Rotating Snakes",
+  "Web: Rotating Snakes contrast reversal polarity symmetric asymmetric ON OFF Fraser-Wilcox types Kitaoka",
+  "Web: Rotating Snakes illusion strength as a function of contrast nulling",
+  "Web: Watanabe Kitaoka deep neural network Rotating Snakes contrast inversion polarity",
+  "Web: ON OFF luminance response expansive nonlinearity darks human motion asymmetry",
+  "Web: Mechanism for analogous illusory motion perception in flies and humans follow-up"
+ ],
+ "counterexamples_ja": "(1) 決め手の低コントラスト試験が、主張と対立理論を分けない。比が下がらないという予測は、主張から出てこない。明暗の非対称を「利得が折れ線で違う」と仮定した著者の計算でだけ下がらない。非対称を滑らかなもの(信号の2乗の項)に替えると、本物の二成分モデルでも、比は25%で100%の約0.02〜0.16倍まで落ちた(私の小さな計算。著者のモデル1の一部だけを替えた)。理由は一般的で、滑らかな系では、奇の動きはコントラストの3乗から、偶の動きは4乗から始まるため、比は必ず0へ向かう。今の棄却条件は、正しい主張も捨ててしまう。\n(2) どんな応答も偶と奇の和に書けるので、「和である」だけでは中身がない。中身は「両方が0でない」と「別々の過程から出る」の二つ。前者は公開データでほぼ示されているが、後者を示す証拠はまだない。奇だけ+べき乗(カイ二乗62)が偶+奇(68)と同じくらい合う。\n(3) 著者の偶+奇の式は、当てはまりがよいとは言えない(カイ二乗68、自由度11)。(0, 0.37)を0.77と予測し、実測は0.32だった。また、著者の計算用のモデル1では、入れ替えた対の偶の部分がつり合い図形と逆の符号になる。データではどちらも正なので、このモデルはデータの代わりにならない。\n(4) 偶の部分は対によって違う。(0.13, 0.37)の対で0.23、(0, 0.37)の対で0.02、その差は0.22±0.03(標準誤差)で、偶然とは言いにくい。\n(5) 有利な点: 輝度の直線化は確かめられた。原著の背景は毎回その図の平均の輝度なので、つり合い図形では背景も0.5になり、「周りまで入れ替わっていた保証がない」という著者の心配は、背景については小さくなる。",
+ "importance": 4,
+ "required_changes_ja": "次を直せば再審査できる。\n(a) 決め手を替える。低コントラストの比は補助に下げ、棄却条件から外す。代わりに、成分を別々に動かす実験を主にする。例: 動く明の縁だけ、または暗の縁だけへの順応(Agrochao ら 2020 が人で使った方法)。別々の過程なら、明への順応と暗への順応で、奇の部分は逆の向きに変わり、偶の部分(つり合い図形の動き)は同じ向きに同じだけ変わる。一つの輝度の曲線が元なら、つり合い図形の動きも、明と暗で逆の向きに変わる。私の小さな計算では、両者はこのとおりに分かれた(二成分のモデルではつり合い図形はほぼ不変、奇だけ+べき2では逆向きに変化)。著者自身のモデルでも先に確かめること。棄却の数値もその計算から決める。\n(b) 主文を「どちらも0でなく、別々に動かせる」に直す。「和である」だけだと、どんなデータでも成り立つ。\n(c) Agrochao ら(2020)と Kobayashi & Watanabe(2023)を加え、違いを書く。Kitaoka(2017)の「二つの独立した錯視の打ち消し合い」も、二成分の先例として明記する。\n(d) 輝度の直線化の証拠と、「奇だけで合わせるには、強く広がる曲線(べき約1.5〜3)が要るが、視覚の初期の段階はふつう圧縮型」という議論を加える。ただし、否定できるのは「変化しない一つの曲線+奇だけ」の説だけだと書く。順応で曲線が変わる説は残る。\n(e) 偶の部分が (0, 0.37) の対で消えることを、不利な点として説明する。"
+}
