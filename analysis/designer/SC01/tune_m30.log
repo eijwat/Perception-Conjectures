@@ -1,0 +1,64 @@
+
+step 200 108 s worst loss 0.129 error 0.00074 skill base 0.57 (min 0.47) grey 0.62 (min 0.51)
+  black ccw       after_ground: along -0.040 sd 0.185 raw -0.020 sd 0.233 across -0.043 | after_half: along +0.257 sd 0.088 raw +0.520 sd 0.380 across -0.035
+  black cw        after_ground: along -0.042 sd 0.183 raw -0.023 sd 0.228 across -0.043 | after_half: along +0.258 sd 0.086 raw +0.525 sd 0.382 across -0.036
+  black still_ccw after_ground: along +0.016 sd 0.063 raw +0.019 sd 0.064 across -0.008 | after_half: along +0.017 sd 0.064 raw +0.020 sd 0.067 across -0.008
+  white ccw       after_ground: along +0.355 sd 0.071 raw +0.532 sd 0.190 across +0.000 | after_half: along -0.094 sd 0.086 raw -0.094 sd 0.086 across -0.007
+  white cw        after_ground: along +0.356 sd 0.071 raw +0.533 sd 0.191 across +0.001 | after_half: along -0.096 sd 0.085 raw -0.096 sd 0.085 across -0.008
+  white still_ccw after_ground: along +0.248 sd 0.135 raw +0.294 sd 0.233 across -0.009 | after_half: along +0.235 sd 0.126 raw +0.265 sd 0.189 across -0.008
+
+step 400 314 s worst loss 0.061 error 0.00025 skill base 0.52 (min 0.43) grey 0.64 (min 0.57)
+  black ccw       after_ground: along +0.019 sd 0.102 raw +0.022 sd 0.102 across +0.031 | after_half: along +0.248 sd 0.075 raw +0.409 sd 0.237 across +0.007
+  black cw        after_ground: along +0.017 sd 0.100 raw +0.020 sd 0.100 across +0.030 | after_half: along +0.247 sd 0.077 raw +0.411 sd 0.240 across +0.007
+  black still_ccw after_ground: along -0.036 sd 0.042 raw -0.053 sd 0.094 across +0.011 | after_half: along -0.035 sd 0.043 raw -0.057 sd 0.094 across +0.009
+  white ccw       after_ground: along +0.248 sd 0.152 raw +0.345 sd 0.238 across +0.012 | after_half: along -0.061 sd 0.054 raw -0.061 sd 0.054 across +0.010
+  white cw        after_ground: along +0.246 sd 0.149 raw +0.343 sd 0.235 across +0.011 | after_half: along -0.059 sd 0.055 raw -0.058 sd 0.055 across +0.011
+  white still_ccw after_ground: along +0.203 sd 0.102 raw +0.220 sd 0.113 across +0.001 | after_half: along +0.192 sd 0.097 raw +0.206 sd 0.106 across +0.004
+
+step 600 520 s worst loss 0.010 error 0.00017 skill base 0.59 (min 0.48) grey 0.72 (min 0.63)
+  black ccw       after_ground: along -0.079 sd 0.182 raw -0.069 sd 0.197 across +0.012 | after_half: along +0.198 sd 0.120 raw +0.273 sd 0.165 across +0.001
+  black cw        after_ground: along -0.083 sd 0.179 raw -0.072 sd 0.198 across +0.010 | after_half: along +0.194 sd 0.125 raw +0.268 sd 0.172 across -0.002
+  black still_ccw after_ground: along -0.030 sd 0.029 raw -0.026 sd 0.093 across +0.007 | after_half: along -0.027 sd 0.027 raw -0.026 sd 0.088 across +0.006
+  white ccw       after_ground: along +0.244 sd 0.130 raw +0.312 sd 0.188 across +0.007 | after_half: along -0.036 sd 0.097 raw -0.036 sd 0.099 across +0.003
+  white cw        after_ground: along +0.245 sd 0.124 raw +0.313 sd 0.184 across +0.005 | after_half: along -0.035 sd 0.098 raw -0.035 sd 0.101 across +0.003
+  white still_ccw after_ground: along +0.156 sd 0.094 raw +0.160 sd 0.100 across +0.001 | after_half: along +0.153 sd 0.100 raw +0.156 sd 0.103 across +0.004
+
+step 800 726 s worst loss 0.016 error 0.00014 skill base 0.66 (min 0.57) grey 0.79 (min 0.72)
+  black ccw       after_ground: along -0.062 sd 0.161 raw -0.061 sd 0.162 across +0.015 | after_half: along +0.235 sd 0.094 raw +0.243 sd 0.124 across +0.007
+  black cw        after_ground: along -0.062 sd 0.159 raw -0.061 sd 0.161 across +0.013 | after_half: along +0.234 sd 0.094 raw +0.241 sd 0.122 across +0.006
+  black still_ccw after_ground: along -0.032 sd 0.039 raw -0.075 sd 0.096 across +0.001 | after_half: along -0.030 sd 0.037 raw -0.074 sd 0.095 across -0.001
+  white ccw       after_ground: along +0.206 sd 0.128 raw +0.256 sd 0.178 across +0.011 | after_half: along -0.037 sd 0.075 raw -0.037 sd 0.076 across +0.001
+  white cw        after_ground: along +0.205 sd 0.129 raw +0.256 sd 0.179 across +0.011 | after_half: along -0.037 sd 0.077 raw -0.037 sd 0.077 across +0.002
+  white still_ccw after_ground: along +0.165 sd 0.095 raw +0.165 sd 0.096 across +0.008 | after_half: along +0.165 sd 0.096 raw +0.165 sd 0.096 across +0.011
+
+step 1000 932 s worst loss 0.006 error 0.00013 skill base 0.69 (min 0.61) grey 0.80 (min 0.68)
+  black ccw       after_ground: along -0.073 sd 0.130 raw -0.073 sd 0.130 across +0.020 | after_half: along +0.232 sd 0.105 raw +0.234 sd 0.129 across +0.021
+  black cw        after_ground: along -0.075 sd 0.131 raw -0.075 sd 0.131 across +0.018 | after_half: along +0.231 sd 0.105 raw +0.232 sd 0.129 across +0.019
+  black still_ccw after_ground: along -0.028 sd 0.044 raw -0.083 sd 0.099 across -0.004 | after_half: along -0.026 sd 0.045 raw -0.081 sd 0.101 across -0.003
+  white ccw       after_ground: along +0.177 sd 0.127 raw +0.210 sd 0.153 across -0.008 | after_half: along -0.012 sd 0.100 raw -0.012 sd 0.100 across +0.001
+  white cw        after_ground: along +0.175 sd 0.128 raw +0.208 sd 0.155 across -0.006 | after_half: along -0.012 sd 0.100 raw -0.012 sd 0.100 across +0.001
+  white still_ccw after_ground: along +0.159 sd 0.085 raw +0.160 sd 0.086 across +0.008 | after_half: along +0.153 sd 0.085 raw +0.154 sd 0.087 across +0.008
+
+step 1200 1139 s worst loss 0.006 error 0.00012 skill base 0.72 (min 0.54) grey 0.82 (min 0.76)
+  black ccw       after_ground: along -0.067 sd 0.101 raw -0.067 sd 0.101 across +0.022 | after_half: along +0.243 sd 0.098 raw +0.240 sd 0.123 across +0.011
+  black cw        after_ground: along -0.075 sd 0.101 raw -0.075 sd 0.101 across +0.021 | after_half: along +0.240 sd 0.100 raw +0.234 sd 0.121 across +0.008
+  black still_ccw after_ground: along -0.032 sd 0.038 raw -0.110 sd 0.111 across -0.008 | after_half: along -0.029 sd 0.035 raw -0.099 sd 0.106 across -0.012
+  white ccw       after_ground: along +0.159 sd 0.128 raw +0.188 sd 0.161 across -0.021 | after_half: along -0.021 sd 0.089 raw -0.021 sd 0.089 across -0.011
+  white cw        after_ground: along +0.156 sd 0.128 raw +0.187 sd 0.165 across -0.022 | after_half: along -0.019 sd 0.087 raw -0.019 sd 0.087 across -0.012
+  white still_ccw after_ground: along +0.152 sd 0.077 raw +0.152 sd 0.079 across -0.003 | after_half: along +0.155 sd 0.082 raw +0.156 sd 0.084 across +0.001
+
+step 1400 1345 s worst loss 0.004 error 0.00011 skill base 0.74 (min 0.62) grey 0.85 (min 0.69)
+  black ccw       after_ground: along -0.072 sd 0.095 raw -0.072 sd 0.095 across +0.021 | after_half: along +0.247 sd 0.091 raw +0.242 sd 0.116 across +0.013
+  black cw        after_ground: along -0.084 sd 0.097 raw -0.084 sd 0.097 across +0.018 | after_half: along +0.245 sd 0.093 raw +0.237 sd 0.113 across +0.009
+  black still_ccw after_ground: along -0.032 sd 0.040 raw -0.117 sd 0.117 across -0.008 | after_half: along -0.030 sd 0.036 raw -0.106 sd 0.111 across -0.015
+  white ccw       after_ground: along +0.161 sd 0.128 raw +0.188 sd 0.159 across -0.020 | after_half: along -0.022 sd 0.089 raw -0.022 sd 0.089 across -0.013
+  white cw        after_ground: along +0.159 sd 0.129 raw +0.188 sd 0.162 across -0.020 | after_half: along -0.023 sd 0.086 raw -0.023 sd 0.086 across -0.013
+  white still_ccw after_ground: along +0.147 sd 0.073 raw +0.147 sd 0.074 across -0.003 | after_half: along +0.146 sd 0.080 raw +0.147 sd 0.081 across +0.001
+
+step 1600 1552 s worst loss 0.005 error 0.00011 skill base 0.73 (min 0.57) grey 0.84 (min 0.73)
+  black ccw       after_ground: along -0.069 sd 0.094 raw -0.069 sd 0.094 across +0.018 | after_half: along +0.249 sd 0.087 raw +0.242 sd 0.111 across +0.016
+  black cw        after_ground: along -0.083 sd 0.097 raw -0.083 sd 0.097 across +0.015 | after_half: along +0.248 sd 0.088 raw +0.237 sd 0.107 across +0.011
+  black still_ccw after_ground: along -0.029 sd 0.039 raw -0.118 sd 0.117 across -0.009 | after_half: along -0.030 sd 0.035 raw -0.107 sd 0.111 across -0.015
+  white ccw       after_ground: along +0.159 sd 0.130 raw +0.187 sd 0.161 across -0.023 | after_half: along -0.020 sd 0.087 raw -0.020 sd 0.087 across -0.013
+  white cw        after_ground: along +0.156 sd 0.130 raw +0.186 sd 0.164 across -0.024 | after_half: along -0.020 sd 0.085 raw -0.020 sd 0.085 across -0.012
+  white still_ccw after_ground: along +0.144 sd 0.072 raw +0.144 sd 0.073 across -0.002 | after_half: along +0.142 sd 0.080 raw +0.143 sd 0.082 across +0.002

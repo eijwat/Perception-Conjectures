@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/deep24/claude-perception-3090/analysis/designer/SC01/tune.py", line 47, in <module>
+    main(a[1], tuple(map(int, a[2].split("-"))), int(a[3]), float(a[4]), float(a[5]), a[6], list(map(int, a[7:])))
+  File "/home/deep24/claude-perception-3090/analysis/designer/SC01/tune.py", line 27, in main
+    assert min(obj.min(), gnd.min()) > -1e-6 and max(obj.max(), gnd.max()) < 1 + 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/home/deep24/claude-perception-3090/analysis/designer/SC01/tune.py", line 47, in <module>
+    main(a[1], tuple(map(int, a[2].split("-"))), int(a[3]), float(a[4]), float(a[5]), a[6], list(map(int, a[7:])))
+  File "/home/deep24/claude-perception-3090/analysis/designer/SC01/tune.py", line 27, in main
+    assert min(obj.min(), gnd.min()) > -1e-6 and max(obj.max(), gnd.max()) < 1 + 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+910001 hue   0 grey   100 worst 2.699 err 0.00462 skill +0.13   19s | b g +0.02(+0.02) b h +0.05(+0.05) bSg +0.04(+0.04) bSh +0.04(+0.04) w g +0.07(+0.07) w h +0.02(+0.02) wSg +0.04(+0.04) wSh +0.04(+0.04)
+910001 hue   0 grey   200 worst 0.093 err 0.00334 skill +0.23   37s | b g +0.07(+0.07) b h +0.12(+0.12) bSg +0.08(+0.08) bSh +0.08(+0.08) w g +0.13(+0.13) w h +0.03(+0.03) wSg +0.11(+0.11) wSh +0.11(+0.11)
+910001 hue   0 grey   400 worst 0.056 err 0.00198 skill +0.45   72s | b g +0.09(+0.09) b h +0.15(+0.15) bSg +0.07(+0.07) bSh +0.07(+0.07) w g +0.15(+0.15) w h +0.04(+0.04) wSg +0.22(+0.22) wSh +0.22(+0.22)
+910001 hue   0 grey   600 worst 0.037 err 0.00162 skill +0.55  106s | b g +0.10(+0.10) b h +0.16(+0.16) bSg +0.03(+0.03) bSh +0.03(+0.03) w g +0.15(+0.15) w h +0.02(+0.02) wSg +0.21(+0.21) wSh +0.21(+0.21)
+910001 hue   0 grey   800 worst 0.032 err 0.00140 skill +0.58  140s | b g +0.12(+0.12) b h +0.18(+0.18) bSg +0.05(+0.05) bSh +0.04(+0.04) w g +0.15(+0.15) w h -0.01(-0.01) wSg +0.22(+0.22) wSh +0.23(+0.23)
+910001 hue   0 grey  1000 worst 0.030 err 0.00123 skill +0.54  174s | b g +0.09(+0.09) b h +0.20(+0.20) bSg +0.02(+0.02) bSh +0.01(+0.01) w g +0.12(+0.12) w h -0.10(-0.10) wSg +0.25(+0.25) wSh +0.25(+0.25)

@@ -1,0 +1,54 @@
+seed -1 step 25 frames 10000 loss 0.2638 21 s 12.8 GB
+    black ccw ground size 0.002 angle 284 | ccw half   size 0.105 angle   6 | cw ground size 0.003 angle 288 | cw half   size 0.104 angle   5 | still_ccw ground size 0.027 angle 256 | still_ccw half   size 0.020 angle 270
+    white ccw ground size 0.052 angle 134 | ccw half   size 0.129 angle 174 | cw ground size 0.052 angle 135 | cw half   size 0.129 angle 173 | still_ccw ground size 0.059 angle  60 | still_ccw half   size 0.053 angle  61
+seed -1 step 50 frames 20000 loss 0.1958 43 s 12.8 GB
+    black ccw ground size 0.133 angle 338 | ccw half   size 0.308 angle 356 | cw ground size 0.133 angle 337 | cw half   size 0.306 angle 356 | still_ccw ground size 0.063 angle 319 | still_ccw half   size 0.067 angle 329
+    white ccw ground size 0.042 angle  76 | ccw half   size 0.151 angle 187 | cw ground size 0.042 angle  76 | cw half   size 0.151 angle 187 | still_ccw ground size 0.123 angle   3 | still_ccw half   size 0.116 angle   2
+seed -1 step 100 frames 40000 loss 0.1064 87 s 12.8 GB
+    black ccw ground size 0.395 angle   1 | ccw half   size 0.521 angle   0 | cw ground size 0.394 angle   1 | cw half   size 0.521 angle   0 | still_ccw ground size 0.100 angle 341 | still_ccw half   size 0.107 angle 344
+    white ccw ground size 0.393 angle  12 | ccw half   size 0.081 angle  10 | cw ground size 0.392 angle  13 | cw half   size 0.083 angle   9 | still_ccw ground size 0.097 angle  26 | still_ccw half   size 0.100 angle  24
+seed -1 step 150 frames 60000 loss 0.0738 130 s 12.8 GB
+    black ccw ground size 0.291 angle   5 | ccw half   size 0.371 angle   0 | cw ground size 0.294 angle   4 | cw half   size 0.371 angle   0 | still_ccw ground size 0.023 angle 310 | still_ccw half   size 0.025 angle 324
+    white ccw ground size 0.336 angle  20 | ccw half   size 0.029 angle 142 | cw ground size 0.333 angle  21 | cw half   size 0.025 angle 127 | still_ccw ground size 0.040 angle  70 | still_ccw half   size 0.037 angle  69
+seed -1 step 200 frames 80000 loss 0.0590 174 s 12.8 GB
+    black ccw ground size 0.245 angle  11 | ccw half   size 0.297 angle   0 | cw ground size 0.248 angle  11 | cw half   size 0.295 angle   0 | still_ccw ground size 0.018 angle 263 | still_ccw half   size 0.014 angle 275
+    white ccw ground size 0.275 angle  27 | ccw half   size 0.060 angle 177 | cw ground size 0.271 angle  28 | cw half   size 0.052 angle 175 | still_ccw ground size 0.033 angle 116 | still_ccw half   size 0.032 angle 119
+seed -1 step 300 frames 120000 loss 0.0441 259 s 12.8 GB
+    black ccw ground size 0.147 angle  27 | ccw half   size 0.253 angle   0 | cw ground size 0.147 angle  26 | cw half   size 0.250 angle   0 | still_ccw ground size 0.012 angle 231 | still_ccw half   size 0.009 angle 225
+    white ccw ground size 0.207 angle  39 | ccw half   size 0.120 angle 179 | cw ground size 0.203 angle  41 | cw half   size 0.109 angle 179 | still_ccw ground size 0.041 angle 125 | still_ccw half   size 0.042 angle 126
+seed -1 step 400 frames 160000 loss 0.0372 344 s 12.8 GB
+    black ccw ground size 0.073 angle  44 | ccw half   size 0.281 angle   0 | cw ground size 0.072 angle  44 | cw half   size 0.279 angle   0 | still_ccw ground size 0.019 angle 246 | still_ccw half   size 0.017 angle 247
+    white ccw ground size 0.276 angle  23 | ccw half   size 0.161 angle 180 | cw ground size 0.278 angle  24 | cw half   size 0.152 angle 180 | still_ccw ground size 0.036 angle 133 | still_ccw half   size 0.036 angle 133
+seed -1 step 500 frames 200000 loss 0.1050 429 s 12.8 GB
+    black ccw ground size 0.154 angle 341 | ccw half   size 0.030 angle 359 | cw ground size 0.153 angle 341 | cw half   size 0.030 angle 359 | still_ccw ground size 0.042 angle 198 | still_ccw half   size 0.040 angle 199
+    white ccw ground size 0.166 angle 172 | ccw half   size 0.145 angle 345 | cw ground size 0.172 angle 172 | cw half   size 0.145 angle 345 | still_ccw ground size 0.018 angle  81 | still_ccw half   size 0.016 angle  88
+seed -1 step 600 frames 240000 loss 0.0380 514 s 12.8 GB
+    black ccw ground size 0.319 angle 356 | ccw half   size 0.033 angle 359 | cw ground size 0.320 angle 356 | cw half   size 0.034 angle 359 | still_ccw ground size 0.036 angle 201 | still_ccw half   size 0.034 angle 202
+    white ccw ground size 0.159 angle 169 | ccw half   size 0.057 angle  10 | cw ground size 0.162 angle 169 | cw half   size 0.057 angle   9 | still_ccw ground size 0.029 angle  14 | still_ccw half   size 0.028 angle  21
+seed -1 step 700 frames 280000 loss 0.0302 599 s 12.8 GB
+    black ccw ground size 0.287 angle 350 | ccw half   size 0.053 angle 360 | cw ground size 0.290 angle 350 | cw half   size 0.057 angle 359 | still_ccw ground size 0.026 angle 197 | still_ccw half   size 0.026 angle 197
+    white ccw ground size 0.154 angle 165 | ccw half   size 0.017 angle 219 | cw ground size 0.157 angle 163 | cw half   size 0.016 angle 226 | still_ccw ground size 0.019 angle  10 | still_ccw half   size 0.020 angle  20
+seed -1 step 800 frames 320000 loss 0.0265 683 s 12.8 GB
+    black ccw ground size 0.286 angle 345 | ccw half   size 0.037 angle 360 | cw ground size 0.289 angle 345 | cw half   size 0.043 angle 359 | still_ccw ground size 0.021 angle 198 | still_ccw half   size 0.021 angle 197
+    white ccw ground size 0.120 angle 155 | ccw half   size 0.038 angle 227 | cw ground size 0.123 angle 153 | cw half   size 0.038 angle 231 | still_ccw ground size 0.014 angle  11 | still_ccw half   size 0.014 angle  22
+seed -1 step 900 frames 360000 loss 0.0231 818 s 12.8 GB
+    black ccw ground size 0.303 angle 345 | ccw half   size 0.007 angle   2 | cw ground size 0.305 angle 346 | cw half   size 0.010 angle 359 | still_ccw ground size 0.018 angle 202 | still_ccw half   size 0.018 angle 202
+    white ccw ground size 0.066 angle 118 | ccw half   size 0.022 angle 246 | cw ground size 0.072 angle 116 | cw half   size 0.023 angle 253 | still_ccw ground size 0.010 angle  11 | still_ccw half   size 0.010 angle  23
+seed -1 step 1000 frames 400000 loss 0.0220 903 s 12.8 GB
+    black ccw ground size 0.318 angle 352 | ccw half   size 0.013 angle   3 | cw ground size 0.320 angle 352 | cw half   size 0.014 angle   3 | still_ccw ground size 0.015 angle 205 | still_ccw half   size 0.015 angle 205
+    white ccw ground size 0.085 angle  60 | ccw half   size 0.013 angle 286 | cw ground size 0.091 angle  64 | cw half   size 0.014 angle 289 | still_ccw ground size 0.007 angle  13 | still_ccw half   size 0.007 angle  28
+seed -1 step 1100 frames 440000 loss 0.0204 988 s 12.8 GB
+    black ccw ground size 0.337 angle 355 | ccw half   size 0.046 angle   1 | cw ground size 0.340 angle 355 | cw half   size 0.046 angle   1 | still_ccw ground size 0.011 angle 205 | still_ccw half   size 0.012 angle 203
+    white ccw ground size 0.130 angle  38 | ccw half   size 0.007 angle 288 | cw ground size 0.134 angle  42 | cw half   size 0.007 angle 292 | still_ccw ground size 0.005 angle  18 | still_ccw half   size 0.005 angle  35
+seed -1 step 1200 frames 480000 loss 0.0192 1073 s 12.8 GB
+    black ccw ground size 0.353 angle   1 | ccw half   size 0.140 angle   1 | cw ground size 0.357 angle   1 | cw half   size 0.137 angle   0 | still_ccw ground size 0.009 angle 206 | still_ccw half   size 0.010 angle 204
+    white ccw ground size 0.181 angle  32 | ccw half   size 0.007 angle 288 | cw ground size 0.184 angle  35 | cw half   size 0.008 angle 297 | still_ccw ground size 0.004 angle  31 | still_ccw half   size 0.004 angle  52
+seed -1 step 1300 frames 520000 loss 0.0183 1158 s 12.8 GB
+    black ccw ground size 0.355 angle   5 | ccw half   size 0.197 angle   0 | cw ground size 0.360 angle   5 | cw half   size 0.193 angle   0 | still_ccw ground size 0.006 angle 210 | still_ccw half   size 0.006 angle 206
+    white ccw ground size 0.217 angle  29 | ccw half   size 0.009 angle 282 | cw ground size 0.219 angle  32 | cw half   size 0.011 angle 295 | still_ccw ground size 0.005 angle  45 | still_ccw half   size 0.005 angle  62
+seed -1 step 1400 frames 560000 loss 0.0185 1243 s 12.8 GB
+    black ccw ground size 0.348 angle  10 | ccw half   size 0.286 angle   0 | cw ground size 0.353 angle  10 | cw half   size 0.282 angle   0 | still_ccw ground size 0.002 angle 184 | still_ccw half   size 0.002 angle 171
+    white ccw ground size 0.253 angle  28 | ccw half   size 0.015 angle 276 | cw ground size 0.252 angle  31 | cw half   size 0.017 angle 287 | still_ccw ground size 0.007 angle  54 | still_ccw half   size 0.007 angle  66
+seed -1 step 1500 frames 600000 loss 0.0184 1336 s 12.8 GB
+    black ccw ground size 0.347 angle   8 | ccw half   size 0.267 angle   0 | cw ground size 0.352 angle   8 | cw half   size 0.262 angle   0 | still_ccw ground size 0.009 angle 187 | still_ccw half   size 0.009 angle 186
+    white ccw ground size 0.205 angle  39 | ccw half   size 0.028 angle 219 | cw ground size 0.209 angle  42 | cw half   size 0.026 angle 225 | still_ccw ground size 0.003 angle  23 | still_ccw half   size 0.003 angle  53
