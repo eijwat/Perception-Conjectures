@@ -6,8 +6,10 @@ join items i on i.image_sha256=f.sha256 join picture_labels l on l.picture=p.pic
 labels=c.execute("select label,count(*) from picture_labels group by 1 order by 2 desc limit 12").fetchall();print(labels)
 per=re.compile(r'appear|seem|look[s ]|perceiv|perceptual|illusor|見え|感じ|apparent',re.I)
 flag={r[0] for r in c.execute("select item_id from item_flags where flag='no_ai_input'")}
+bad={r[0] for r in c.execute("select distinct f.picture from item_flags g join items i on i.id=g.item_id join picture_files f on f.sha256=i.image_sha256 where g.flag='no_ai_input'")}
 best={}
 for p,t,d,a,s in c.execute(q):
+    if p in bad: continue  # AI に入れない約束の作品
     d=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',d))).strip()
     if per.search(d) and 60<len(d) and len(d)>len(best.get(p,('','','',''))[1]): best[p]=(t or '',d,a or '',s)
 seen=set();U=[]
