@@ -3,3 +3,4 @@ data
 __pycache__/
 *.pyc
 analysis/designer/C0028/runs/.lock
+.venv-flyvis/
