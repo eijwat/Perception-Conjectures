@@ -1,5 +1,6 @@
 import numpy as np,glob
-D=[np.load(f) for f in sorted(glob.glob('data/analysis/same1/n*.npz'))];nm=list(D[0]['names']);F=np.stack([d['flow'] for d in D]).astype(float);n=len(F);F-=F[:,:1];F[:,:,1]*=-1
+import sys;lo,hi=(int(x) for x in sys.argv[1:3]) if len(sys.argv)>2 else (0,50)
+D=[np.load(f) for f in sorted(glob.glob('data/analysis/same1/n*.npz'))[lo:hi]];nm=list(D[0]['names']);F=np.stack([d['flow'] for d in D]).astype(float);n=len(F);F-=F[:,:1];F[:,:,1]*=-1
 dy,dx=np.load('data/analysis/same1/rc.npy').T;r=np.hypot(dx,dy);m=(r>=.14*r.max())&(r<=.98*r.max());th=np.arctan2(dy,dx);e=(dx/np.maximum(r,1),dy/np.maximum(r,1))
 Cs=[16,48,80,128,175,207,239];o=[nm.index(f'ring{c}o') for c in Cs];q=[nm.index(f'ring{c}m') for c in Cs]
 rad=F[:,:,0]*e[0]+F[:,:,1]*e[1];tan=-F[:,:,0]*e[1]+F[:,:,1]*e[0]
