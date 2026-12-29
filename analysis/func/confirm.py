@@ -19,4 +19,4 @@ if 'flow' in Z[0]:
     print('副6 局所の大きさ',S(x,loc),'輪でのそろい',S(x,coh),'そろえた相関',part(x[:,None],y,loc).round(2),part(x[:,None],y,coh).round(2),'検算',abs(abs(d.mean(1))-y).max())
 print('参考 誤差と W',S(l,Wn[:,0]),'むらのなさとの一番強い機能',[(K[j],round(float(v),2)) for v,j in sorted(((R(M[:,j],y),j) for j in range(len(K))),key=lambda a:-abs(a[0]))[:5]])
 if not old:
-    L8=np.r_[L,l];W8=np.r_[WW[:,0],Wn[:,0]];g=np.argsort(L8)[:40];print('■計画3 80個のよい40個 誤差とW',S(L8[g],W8[g]),'80個全体(参考)',S(L8,W8),'よい40個で 向 と |W|(参考)',S(np.r_[tab([f'n{i}' for i in list(range(4,24))+list(range(44,64))],L)[1][:,K.index('speed2 向')],x)[g],abs(W8[g])))
+    L8=np.r_[L,l];W8=np.r_[WW[:,0],Wn[:,0]];g=np.argsort(L8)[:40];print('■計画3 80個のよい40個 誤差とW',S(L8[g],W8[g]),'80個全体(参考)',S(L8,W8),'よい40個で 向 と |W|(参考)',S(np.r_[tab([f'n{i}' for i in list(range(4,24))+list(range(44,64))],L)[1][:,K.index('speed2 向')],x][g],abs(W8[g])))
