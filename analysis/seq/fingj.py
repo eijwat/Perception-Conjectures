@@ -10,3 +10,7 @@ code=sum(np.roll(R,-j,1)*4**j for j in range(3));Fm=np.zeros((120,64));[np.add.a
 h=np.random.default_rng(1).permutation(120);a,b=h[:60],h[60:];C=np.zeros((n,n))
 for x,y in ((a,b),(b,a)): W=np.linalg.solve(Fm[x].T@Fm[x]+.3*np.eye(64),Fm[x].T@E[:,x].T);pr=(Fm[y]@W).T;C+=np.corrcoef(pr,E[:,y])[:n,n:]/2
 print('指紋: 自分の表で当てる',np.median(np.diag(C)).round(2),'よその表で',np.median(C[~np.eye(n,dtype=bool)]).round(2),'自分が一番',(C.argmax(0)==np.arange(n)).mean().round(2),'(でたらめなら',round(1/n,2),')')
+g1=set(range(4,24))|set(range(44,64));G=np.array(['公開' if q[0]=='p' else '前40' if int(q[1:]) in g1 else '新40' for q in N])
+for g in ('公開','前40','新40'):
+    i=G==g
+    if i.sum()>2: t=np.triu_indices(i.sum(),1);print('組',g,i.sum(),'錯視',np.median(np.corrcoef(E[i])[t]).round(2),*[f'動き{k} {np.median(np.corrcoef(v[i])[t]):.2f}' for k,v in V.items()])
