@@ -17,5 +17,5 @@ with torch.no_grad():
         if q[0]=='p': nv=NetworkView(f'flow/0000/{i:03d}');net=nv.init_network(network=net).cuda()
         else: c=torch.load(f'new/{i:04d}/chkpts/chkpt_00021',map_location='cuda',weights_only=False);recover_network(net,c)
         A=[]
-        for b in range(0,len(X),100): x=X[b:b+100][:,None,None];y=net.simulate(x.expand(-1,2,-1,-1),.02,initial_state=net.fade_in_state(2.0,.02,x[:,0]));A.append(g(y[:,-1]).cpu().numpy())
+        for b in range(0,len(X),35): x=X[b:b+35][:,None,None];y=net.simulate(x.expand(-1,2,-1,-1),.02,initial_state=net.fade_in_state(2.0,.02,x[:,0]));A.append(g(y[:,-1]).cpu().numpy())
         y=net.simulate(X4,.02,initial_state=net.fade_in_state(1.0,.02,X4[:,0]))[:,12:];np.savez(o,A=np.concatenate(A).reshape(2,-1,8),P=g(y).mean(1).cpu().numpy());print(q,round(time.time()-t,1),flush=True)
