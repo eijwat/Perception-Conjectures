@@ -34,3 +34,6 @@
 | `recompute.py` | `networks.csv` だけから主な数字と図を作り直す |
 
 大きいので入れていない物(49番の外付けHDD、`data/analysis/`): 機能を測った答え(`func/`、117MB)、育てた網の重み(`same_new/`、480MB)。公開の50個の網は FlyVis の配布元にあります。
+
+## 論文の原稿
+`paper/manuscript.md`(もと)、`manuscript.docx`、`manuscript.pdf`。`sh paper/build.sh` で作り直す。
