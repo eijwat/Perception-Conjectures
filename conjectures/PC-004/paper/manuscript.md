@@ -1,8 +1,8 @@
 ---
-title: "雲状模様の動きの向きを正しく答えるコネクトーム網ほど、静止図形への錯視の応答も大きい"
-subtitle: "Connectome-constrained networks that report motion direction more accurately respond more strongly to a static motion illusion"
+title: "実際の動きを正しく答えるコネクトーム網ほど、静止図形の錯視も大きい"
+subtitle: "Connectome-constrained networks that report real motion more accurately show larger illusory motion in static patterns"
 author: "Eiji Watanabe(著者名・所属は投稿前に確認)"
-date: "草稿 第2版 2026年12月30日"
+date: "草稿 第3版 2026年12月30日"
 lang: ja
 ---
 
