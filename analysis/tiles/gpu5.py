@@ -18,5 +18,5 @@ with torch.no_grad():
         if q[0]=='p': nv=NetworkView(f'flow/0000/{i:03d}');net=nv.init_network(network=net).cuda()
         else: c=torch.load(f'new/{i:04d}/chkpts/chkpt_00021',map_location='cuda',weights_only=False);recover_network(net,c)
         A=[]
-        for b in range(0,len(Rr),20): x=torch.tensor(.1+.8*Rr[b:b+20][:,fr][:,:,col].astype('f4')).cuda()[:,:,None].repeat_interleave(4,1);A.append(act(x,4*(F-2*per)))
+        for b in range(0,len(Rr),12): x=torch.tensor(.1+.8*Rr[b:b+12][:,fr][:,:,col].astype('f4')).cuda()[:,:,None].repeat_interleave(4,1);A.append(act(x,4*(F-2*per)))
         np.savez(o,A=np.concatenate(A),P=act(X4.repeat_interleave(4,1),48));print(q,round(time.time()-t,1),flush=True)

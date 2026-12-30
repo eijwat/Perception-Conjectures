@@ -1,0 +1,9 @@
+import numpy as np,glob,os,sys
+D='data/analysis/tiles/';Z=np.load(D+'tiles.npz');R,mir,zero,chir,rep=[Z[k] for k in ('R','mir','zero','chir','rep')];MM=np.load(D+'model2.npz');M,P=MM['M'].astype(float),MM['P']
+fs=sorted(glob.glob(D+'t5/*.npz'));ang=np.radians(np.arange(6)*60+10);DD=np.stack([np.cos(ang),np.sin(ang)])
+w=1<<np.arange(16);code=lambda X:(X.reshape(len(X),16).astype(int)*w).sum(1);canon=lambda X:np.min([code(np.roll(X,(i,j),(1,2))) for i in range(4) for j in range(4)],0);inv=np.searchsorted(rep,canon(1-R));fl=int(np.searchsorted(rep,canon(np.array([[[c=='#' for c in r] for r in ('##..','.##.','..##','#..#')]]))[0]));st=lambda i:' '.join(''.join('#' if v else '.' for v in r) for r in R[i])
+def sig(p): z=np.load(p);Q=DD@z['P'];Q=Q/np.maximum(np.linalg.norm(Q,axis=0),1e-9);v=(z['A']*Q[0]).sum(1);return (v-v[mir])/2
+Q=np.stack([sig(p) for p in fs]);Q/=Q[:,[fl]];m=Q.mean(0);c=chir&(np.arange(len(rep))<mir);ag=np.maximum((Q>0).sum(0),(Q<0).sum(0));n=len(fs)
+b=(M[:,c]@m[c])/(M[:,c]**2).sum(1);r2=1-((m[c]-b[:,None]*M[:,c])**2).sum(1)/(m[c]**2).sum();k=r2.argmax();mo=b[k]*M[k];print('網',n,'模型の当てる割合',r2.max().round(3),'定数(まわり,遅れ,速い成分,まわりの遅れ,暗の重み,直流ぬき)',P[k],'ゼロ組だけ',np.corrcoef(mo[c&zero],m[c&zero])[0,1].round(3),'網どうしの似かた 全部',np.median(np.corrcoef(Q[:,c])[np.triu_indices(n,1)]).round(3),'ゼロ組',np.median(np.corrcoef(Q[:,c&zero])[np.triu_indices(n,1)]).round(3))
+res=m-mo;sel=c&(ag>=n-1)&(abs(m)>=.1)&((m*mo<0)|(abs(mo)<=abs(m)/5));print('拾った数',sel.sum());[print(st(i),f'網 {m[i]:+.2f} 模型 {mo[i]:+.2f} そろい {ag[i]}/{n} 反転図 {m[inv[i]]:+.2f} 二点ゼロ {zero[i]}') for i in sorted(np.where(sel)[0],key=lambda i:-abs(m[i]))[:30]]
+print('--- 網と模型の差が大きい順');[print(st(i),f'網 {m[i]:+.2f} 模型 {mo[i]:+.2f} そろい {ag[i]}/{n} 反転図 {m[inv[i]]:+.2f}') for i in sorted(np.where(c)[0],key=lambda i:-abs(res[i]))[:16]]
