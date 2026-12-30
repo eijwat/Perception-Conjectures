@@ -1,0 +1,7 @@
+import numpy as np,glob,os
+L=[l.split('|') for l in np.load('data/analysis/tiles/flip2_stim.npz')['label']];fs=sorted(glob.glob('data/analysis/tiles/flip2c/*.npz'));N=[os.path.basename(p)[:-4] for p in fs];g1=set(range(4,24))|set(range(44,64));G=np.array(['公開' if q[0]=='p' else '前40' if int(q[1:]) in g1 else '新40' for q in N]);ang=np.radians(np.arange(6)*60+10);DD=np.stack([np.cos(ang),np.sin(ang)]);m=np.array([float(l[3]) for l in L]);print('網',len(N))
+def sg(p,k): z=np.load(p);P=DD@z['P'];P=P/np.maximum(np.linalg.norm(P,axis=0),1e-9);return m*(z['A'][:,k]*P[0,k]).sum(1)
+for nm,k in (('T4+T5',slice(0,8)),('T4',slice(0,4)),('T5',slice(4,8))):
+    V=np.stack([sg(p,k) for p in fs]);g=lambda H,c:V[:,[i for i,l in enumerate(L) if l[0]==H and l[1]==c]].mean(1);b=np.max([abs(g(H,'なし')) for H in '12346'],0);ok=b>1e-3;f={H:g(H,'全体')/np.maximum(b,1e-9) for H in '12346'};p={H:g(H,'なし')/np.maximum(b,1e-9) for H in '12346'}
+    print('■',nm,'使える網',ok.sum(),'1) 60msで前',(f['3'][ok]>0).mean().round(3),{q:(f['3'][ok&(G==q)]>0).mean().round(3) for q in ('公開','前40','新40')},'2) 大きさ中央',np.median(f['3'][ok]).round(3),'3) 反転 60>20',(f['3']>f['1'])[ok].mean().round(3),'ふつう 20>60',(p['1']>p['3'])[ok].mean().round(3))
+    for H in '12346': print(f'   {int(H)*20:3d}ms ふつう {np.median(p[H][ok]):+.3f} 毎回反転 {np.median((g(H,"毎回")/np.maximum(b,1e-9))[ok]):+.3f} でたらめ反転 {np.median(f[H][ok]):+.3f} 前の網 {(f[H][ok]>0).mean():.2f}',{q:np.median(f[H][ok&(G==q)]).round(3) for q in ('公開','前40','新40')})
