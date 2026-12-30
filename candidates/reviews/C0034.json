@@ -1,0 +1,31 @@
+{
+  "id": "C0034",
+  "verdict": "owner_decision",
+  "importance": 2,
+  "reviewer_note_ja": "正式な審査はしていない。エイジさんの判断で記録した(2026-12-30)。重要度2は仮説AIの見積もりで、ハエと別の網でも出れば3〜4。",
+  "novelty_ja": "重要度は仮説AIの見積もりで、正式な審査はしていない。調べた範囲では、独立に育った網やハエの個体で、錯視の量と動きの向きの正しさを比べた研究は見つからなかった。検索は浅い。",
+  "nearest_prior": [
+    {
+      "citation": "He ら 2020",
+      "url": "https://doi.org/10.1167/iovs.61.8.43",
+      "difference_ja": "人56人。錯視の輪そのものを回して感度を測り、錯視の量は打ち消す速さで測った(rho = −0.12)。どちらの測り方もちがうので、反証とは扱わない"
+    },
+    {
+      "citation": "Watanabe 2026(FlyVis の錯視)",
+      "url": "https://arxiv.org/abs/2612.02908",
+      "difference_ja": "同じ網での錯視を示した。機能ごとの成績との相関は扱っていない"
+    },
+    {
+      "citation": "Kirubeswaran & Storrs 2023(PredNet)",
+      "url": "https://arxiv.org/abs/2301.07455",
+      "difference_ja": "動画の予測がうまい網ほど錯視の動きが少ない、わずかな逆の傾向。測ったのは予測の点数で、向きの正しさではない"
+    }
+  ],
+  "counterexamples_ja": "PredNet のわずかな逆の傾向はまだ片づいていない。つくりのちがう網をまたぐと成り立たない(Rosario ら 2026 では、多くの網が本物の回転を正しく答えるが、蛇の回転を出さない)。",
+  "search_queries": [
+    "illusory motion strength slow speed discrimination individual differences",
+    "rotating snakes slow motion threshold observers",
+    "Drosophila inter-individual optomotor stationary illusion T4 T5",
+    "optical flow illusory motion strength direction accuracy across training seeds"
+  ]
+}
