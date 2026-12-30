@@ -1,5 +1,7 @@
 # AGE02 下書き: 動きの少ない世界で学習を続けると、錯視はどうなるか
 
+**この下書きは古い。今の案は PLAN.md。**
+
 2026-12-26。**下書き。固定していない。学習は一度も走らせていない。** 先行研究(docs/checks/low_motion_prior.md)は、書いた時点でまだ無く、反映していない。
 
 ## 1. ソースを読んで分かったこと(FlyVis の solver.py、objectives.py、sintel.py、analysis/same/train.py)
