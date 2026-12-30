@@ -20,6 +20,10 @@ https://github.com/eijwat/illusion-image-index
 品質重視とします。数を満たすために採用の条件をゆるめません。
 その過程で仮説はリストされてもOKです。
 
+仮説を証明するためのプロジェクトではありません。
+仮説が生成できたら目的達成で、証明は人の実験が絡むので実験の提案だけやり、
+実験実行は別のプロジェクトです。
+
 連携するレポジトリーは
 https://github.com/eijwat/Perception-Conjectures
 です。
