@@ -1,5 +1,5 @@
-import numpy as np
-Z=[np.load(f'data/analysis/func/flip_{w}.npz') for w in range(4)];f=np.concatenate([z['f'] for z in Z]);c=Z[0]['rc'];dy,dx=c[:,0],c[:,1];r=np.hypot(dx,dy);m=(r>=.35*r.max())&(r<=.98*r.max());th=np.degrees(np.arctan2(dy,dx))%360
+import numpy as np,glob
+Z=[np.load(q) for q in sorted(glob.glob('data/analysis/func/flip_*.npz'))];f=np.stack([z['f'] for z in Z]);c=Z[0]['rc'];dy,dx=c[:,0],c[:,1];r=np.hypot(dx,dy);m=(r>=.35*r.max())&(r<=.98*r.max());th=np.degrees(np.arctan2(dy,dx))%360
 t=((f[:,:,0]*-dy-f[:,:,1]*dx)/np.maximum(r,1)).reshape(len(f),2,3,3,-1);q=lambda v:(np.median(v).round(4),'正',int((v>0).sum()))
 for a,N in enumerate((18,12)):
     z=t[:,a];sn,mi,al=z[:,:,0],z[:,:,1],z[:,:,2]
